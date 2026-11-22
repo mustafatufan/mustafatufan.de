@@ -9,7 +9,7 @@
     "ui_eco": "Než začnete tisknout, myslete prosím na životní prostředí.",
     "ui_more_languages": "Další jazyky",
 
-    "headline": "Senior softwarový inženýr | Backend a full stack vývojář | Java, Kotlin, Spring Boot, Python",
+    "headline": "Senior softwarový inženýr | Backend a full stack vývojář | Java, Kotlin, Spring Boot, Python, SQL | Vývoj s podporou AI",
     "country_germany": "Německo",
     "country_turkey": "Turecko",
     "country_estonia": "Estonsko",
@@ -24,7 +24,7 @@
     "status_avail_text": "ihned, práce na místě, hybridně nebo na dálku",
 
     "h_summary": "Profil",
-    "summary": "Senior softwarový inženýr s více než 10 lety zkušeností jako backend vývojář v Javě a Kotlinu a full stack inženýr ve fintechu, bankovnictví, pojišťovnictví a kryptoměnách, s magisterským titulem z financí. Hlavní technologie: Java, Kotlin, Python, Spring Boot a SQL. V Allianz jsem dodal regulatorní projekty penzijního spoření a ochrany dat, ve start-upu pro investice do kryptoměn jsem pracoval zároveň jako softwarový inženýr a jediný datový analytik a udržoval jsem obchodní systém napojený na burzu Borsa Istanbul. Vyvíjím a provozuji vlastní projekty v produkci, mimo jiné SoloChance.org s více než 5 miliony požadavků měsíčně a 40 000 unikátními uživateli. Denně používám vývoj s podporou AI (Claude Code, GitHub Copilot, Gemini, ChatGPT) a výsledky vždy ověřuji v oficiální dokumentaci.",
+    "summary": "Senior softwarový inženýr s více než 10 lety zkušeností jako backend vývojář v Javě a Kotlinu a full stack inženýr ve fintechu, bankovnictví, pojišťovnictví a kryptoměnách, s magisterským titulem z financí. Hlavní technologie: Java, Kotlin, Python, Spring Boot a SQL. V Allianz jsem realizoval regulatorní projekty penzijního spoření a ochrany dat, ve start-upu pro investice do kryptoměn jsem pracoval zároveň jako softwarový inženýr a jediný datový analytik a udržoval jsem obchodní systém napojený na burzu Borsa Istanbul. Vyvíjím a provozuji vlastní projekty v produkci, mimo jiné SoloChance.org s více než 5 miliony požadavků měsíčně a 40 000 unikátními uživateli. Denně používám vývoj s podporou AI (Claude Code, GitHub Copilot, Gemini, ChatGPT) a výsledky vždy ověřuji v oficiální dokumentaci.",
 
     "h_skills": "Dovednosti",
     "sk_prog_label": "Programovací jazyky:",
@@ -65,9 +65,9 @@
     "in_production": "v produkci",
 
     "j1_b1": "Vývoj a údržba backendových služeb pro produkty soukromého penzijního spoření a pojištění v Javě, Spring Bootu, JPA, Hibernate a PL/SQL ve scrumovém týmu.",
-    "j1_b2": "Dodání Test Data Management (TDM), velkého projektu ochrany dat vyžadovaného zákonem KVKK (turecká obdoba GDPR): maskování a anonymizace všech produkčních dat na všech testovacích serverech v koordinaci se všemi odděleními společnosti.",
-    "j1_b3": "Dodání Temlik, regulatorního byznys procesu, který klientům soukromého penzijního spoření umožňuje použít naspořené prostředky jako zástavu na úvěrových trzích.",
-    "j1_b4": "Dodání Kısmen Ödeme (částečná výplata), regulatorního byznys procesu, který klientům soukromého penzijního spoření umožňuje částečný výběr prostředků.",
+    "j1_b2": "Realizace Test Data Management (TDM), velkého projektu ochrany dat vyžadovaného zákonem KVKK (turecká obdoba GDPR): maskování a anonymizace všech produkčních dat na všech testovacích serverech v koordinaci se všemi odděleními společnosti.",
+    "j1_b3": "Realizace Temlik, regulatorního byznys procesu, který klientům soukromého penzijního spoření umožňuje použít naspořené prostředky jako zástavu na úvěrových trzích.",
+    "j1_b4": "Realizace Kısmen Ödeme (částečná výplata), regulatorního byznys procesu, který klientům soukromého penzijního spoření umožňuje částečný výběr prostředků.",
     "j1_b5": "Centralizace služeb pro souhlasy s komunikací, které byly roztroušené v několika projektech.",
 
     "j2_b1": "Backendový (Kotlin, mikroslužby ve Spring Bootu) a frontendový (Flutter) vývoj mnoha klíčových a nejpoužívanějších funkcí aplikace pro investování do kryptoměn, například upozornění na portfolio a ceny, grafů portfolia a výkonnosti a sekce zpráv.",
@@ -83,7 +83,7 @@
 
     "j5_b1": "Údržba [[infleks_trade|Infleks Trade]], obchodního systému, který v reálném čase odesílá pokyny na burzu Borsa Istanbul.",
     "j5_b2": "Vývoj účetních a klientských modulů [[infleks_operation|Infleks Operation]] a [[infleks_wealth|Infleks Wealth Management]] jako jediný vývojář těchto modulů v týmu a údržba modulů fondů a derivátů.",
-    "j5_note": "Vítěz interní soutěže o nový firemní slogan, který nahradil slogan používaný od roku 2004 sloganem <i>Innovation for Finance</i>",
+    "j5_note": "Vítěz interní soutěže o nový firemní slogan: <i>Innovation for Finance</i> nahradil slogan používaný od roku 2004.",
 
     "j6_b1": "Vývoj a vydání aplikací pro Android, mobilních her a vývojářských nástrojů během několika stáží.",
 
@@ -140,12 +140,12 @@
     "b_h_basics": "Začněme tím základním",
     "b_basics": "Respektuji a vítám rozmanitost ve všech podobách. U kolegy mi nejvíc záleží na pracovní morálce, zvídavosti a ochotě spolupracovat. Pracoval jsem v multikulturních týmech v Istanbulu, Izmiru, Tartu a Tallinnu a upřímně mě baví pohledy, které s sebou různorodé prostředí přináší.",
     "b_h_workplace": "Co očekávám od svého příštího pracoviště",
-    "b_workplace": "Hledám stabilní pracovní prostředí, kde se mohu naplno věnovat práci a soustředit se na skvělé výsledky. Můj plán je jasný: přes den se věnovat své roli a večery investovat do intenzivního studia němčiny. Chci ve firmě růst, získat důvěru výsledky a vybudovat si v Německu dlouhodobou kariéru. Bylo by pro mě opravdu ideální projít celou tuto cestu, od prvního dne až do chvíle, kdy budu moci požádat o občanství (nejméně pět let ode dneška), s jedinou firmou.",
+    "b_workplace": "Hledám stabilní pracovní prostředí, kde se mohu naplno věnovat práci a soustředit se na skvělé výsledky. Můj plán je jasný: přes den se věnovat své roli a večery investovat do intenzivního studia němčiny. Chci ve firmě růst, získat důvěru výsledky a vybudovat si v Německu dlouhodobou kariéru. Bylo by pro mě opravdu ideální projít celou tuto cestu, od prvního dne až do chvíle, kdy budu moci požádat o občanství (nejdříve za pět let), s jedinou firmou.",
     "b_h_work": "Jak pracuji",
     "b_work": "Řídím se stoicismem v osobním i pracovním životě. Když se něco pokazí, udělám všechno pro to, abych to napravil. Když je ale něco opravdu mimo moji kontrolu, přesunu pozornost tam, kde mohu skutečně něco změnit. Nemohu říct, že jsem ranní ptáče nebo noční sova, a nemám vyhraněnou preferenci mezi prací na dálku a v kanceláři. Mohu ale říct, že chci být tam, kde jsem nejvíc potřeba a kde mohu být nejvíc užitečný.",
     "b_h_hobbies": "Moje tři hlavní koníčky",
     "b_h1": "1. Solo těžba Bitcoinu",
-    "b_p1": "Solo těžbě Bitcoinu se jako koníčku věnuji od raných dob tohoto oboru, takže patřím k prvním nadšencům v této úzké oblasti. Vytvořil jsem a spravuji [[solochance|SoloChance.org]], jeden z prvních referenčních a výpočetních webů věnovaných solo těžbě. Doma mi také běží několik open source těžebních zařízení. Je to fascinující koníček, ve kterém se potkává zábava, technika, matematika a čisté štěstí. Rád si o něm popovídám, pokud vás zajímá víc.",
+    "b_p1": "Solo těžbě Bitcoinu se jako koníčku věnuji od raných dob tohoto oboru, takže patřím k prvním nadšencům v této úzké oblasti. Vytvořil jsem a spravuji [[solochance|SoloChance.org]], jeden z prvních referenčních a výpočetních webů věnovaných solo těžbě. Doma mi také běží několik open source těžebních zařízení. Je to fascinující koníček, ve kterém se potkávají zábava, technika, matematika a čisté štěstí. Rád si o něm popovídám, pokud vás zajímá víc.",
     "b_h2": "2. Auta",
     "b_p2": "Když jsem si pořídil první auto, uvědomil jsem si, kolik charakteru automobilový design ztratil oproti autům, mezi kterými jsem jako dítě vyrůstal. To ve mně probudilo hluboký zájem o youngtimery, tedy auta vyráběná zhruba mezi lety 1990 a 2018. Zkoumáním těchto modelů trávím hodně času a jedna z věcí, na které se v Německu těším nejvíc, je konečně mít své vysněné BMW nebo Audi. Kolo na Nürburgringu mám stále na seznamu přání. K tomu všemu jsem velký fanoušek a pravidelný hráč Gran Turismo 7.",
     "b_h3": "3. Astronomie a věda",

@@ -9,7 +9,7 @@
     "ui_eco": "Ajattele ympäristöä ennen tulostamista.",
     "ui_more_languages": "Lisää kieliä",
 
-    "headline": "Senior ohjelmistokehittäjä | Backend- ja full stack -kehittäjä | Java, Kotlin, Spring Boot, Python",
+    "headline": "Senior ohjelmistokehittäjä | Backend- ja full stack -kehittäjä | Java, Kotlin, Spring Boot, Python, SQL | Tekoälyavusteinen kehitys",
     "country_germany": "Saksa",
     "country_turkey": "Turkki",
     "country_estonia": "Viro",
@@ -74,7 +74,7 @@
     "j2_b2": "Integroin EveryPayn luottokorttimaksut, Contisin krypto-Visa-debitkortin sekä Customer.io- ja Mixpanel-seurannan.",
     "j2_b3": "Toimin kehittäjän roolin ohella yrityksen ainoana data-analyytikkona: hankin täyden tuntemuksen tuotteen tietokannasta, toimitin automatisoituja raportteja sekä visualisoin ja esittelin tulokset tuotetiimeille ja ylimmälle johdolle.",
     "j2_b4": "Rakensin petosten tunnistamiseen kyselyjä ja raportteja, jotka paljastivat useita viisinumeroisia petoksia ja yhden kuusinumeroisen.",
-    "j2_note": "Tein yritykselle [[video|videotuotannon]] kuvauksineen ja leikkauksineen COVID-19:n alkuaikoina.",
+    "j2_note": "Tein yritykselle [[video|videotuotannon]] kuvauksineen ja leikkauksineen COVID-19-pandemian alkuaikoina.",
 
     "j3_b1": "Kehitin räätälöityjä Odoo ERP -moduuleja Pythonilla ja JavaScriptillä virolaisille rakennus- ja valmistusalan yrityksille.",
 
@@ -83,7 +83,7 @@
 
     "j5_b1": "Ylläpidin [[infleks_trade|Infleks Trade]] -kaupankäyntijärjestelmää, joka lähettää toimeksiantoja reaaliajassa Borsa Istanbul -pörssiin.",
     "j5_b2": "Kehitin [[infleks_operation|Infleks Operation]]- ja [[infleks_wealth|Infleks Wealth Management]] -tuotteiden kirjanpito- ja asiakasmoduulit tiimin ainoana näiden moduulien kehittäjänä sekä ylläpidin rahasto- ja johdannaismoduuleja.",
-    "j5_note": "Voitin yrityksen sisäisen kilpailun uudesta sloganista; vuodesta 2004 käytetty slogan vaihdettiin muotoon <i>Innovation for Finance</i>",
+    "j5_note": "Voitin yrityksen sisäisen kilpailun uudesta sloganista; vuodesta 2004 käytetty slogan vaihdettiin muotoon <i>Innovation for Finance</i>.",
 
     "j6_b1": "Kehitin ja julkaisin Android-sovelluksia, mobiilipelejä ja kehitystyökaluja useissa harjoitteluissa.",
 
@@ -140,7 +140,7 @@
     "b_h_basics": "Aloitetaan perusasioista",
     "b_basics": "Kunnioitan ja arvostan monimuotoisuutta sen kaikissa muodoissa. Työkaverissa minulle tärkeintä ovat työmoraali, uteliaisuus ja halu tehdä yhteistyötä. Olen työskennellyt monikulttuurisissa tiimeissä Istanbulissa, Izmirissä, Tartossa ja Tallinnassa, ja nautin aidosti näkökulmista, joita monimuotoiset ympäristöt tuovat.",
     "b_h_workplace": "Mitä odotan seuraavalta työpaikaltani",
-    "b_workplace": "Etsin vakaata työympäristöä, jossa voin sitoutua täysin ja keskittyä tekemään erinomaista työtä. Suunnitelmani on selvä: päivisin omistaudun työlleni ja illat käytän saksan intensiiviseen opiskeluun. Haluan kasvaa yrityksen sisällä, ansaita luottamuksen tuloksilla ja rakentaa pitkän uran Saksassa. Minulle olisi todella ihanteellista kulkea koko tämä matka ensimmäisestä päivästä siihen asti, kun voin hakea kansalaisuutta (vähintään viisi vuotta tästä hetkestä), yhdessä ja samassa yrityksessä.",
+    "b_workplace": "Etsin vakaata työympäristöä, jossa voin sitoutua täysin ja keskittyä tekemään erinomaista työtä. Suunnitelmani on selvä: päivisin omistaudun työlleni ja illat käytän saksan intensiiviseen opiskeluun. Haluan kasvaa yrityksen sisällä, ansaita luottamuksen tuloksilla ja rakentaa pitkän uran Saksassa. Minulle olisi todella ihanteellista kulkea koko tämä matka ensimmäisestä päivästä siihen asti, kun voin hakea kansalaisuutta (aikaisintaan viiden vuoden kuluttua), yhdessä ja samassa yrityksessä.",
     "b_h_work": "Miten työskentelen",
     "b_work": "Noudatan stoalaisuutta sekä yksityis- että työelämässä. Kun jokin menee pieleen, teen kaikkeni korjatakseni sen. Mutta kun jokin on aidosti hallintani ulkopuolella, siirrän huomioni sinne, missä voin oikeasti vaikuttaa. En voi sanoa olevani aamuihminen tai yökukkuja, eikä minulla ole vahvaa mieltymystä etä- tai lähityöhön. Sen voin sanoa, että haluan olla siellä, missä minua eniten tarvitaan ja missä saan eniten aikaan.",
     "b_h_hobbies": "Kolme tärkeintä harrastustani",

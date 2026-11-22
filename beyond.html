@@ -44,125 +44,117 @@
     <meta property="og:title" content="Mustafa Tufan - Jenseits des Lebenslaufs">
     <meta property="og:description" content="Hobbys, Interessen und die Person hinter dem Code.">
     <meta property="og:url" content="https://mustafatufan.de/beyond.html">
-    <meta property="og:image" content="https://mustafatufan.de/images/me.jpeg">
+    <meta property="og:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="mustafatufan.de in white on navy">
     <meta property="og:site_name" content="Mustafa Tufan">
     <meta property="og:locale" content="de_DE">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link href="assets/fontawesome-free-6.7.2-web/css/fontawesome.css" rel="stylesheet">
-    <link href="assets/fontawesome-free-6.7.2-web/css/brands.css" rel="stylesheet">
-    <link href="assets/fontawesome-free-6.7.2-web/css/solid.css" rel="stylesheet">
+    <link rel="preload" href="fonts/Poppins-Regular-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Poppins-Medium-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/png" href="images/icon.png"/>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
     <title>Mustafa Tufan - Jenseits des Lebenslaufs</title>
 
 </head>
 
 <body>
-<div class="container content-width">
+<div class="page mt-prose">
 
-    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 py-2 mb-2 border-bottom d-print-none">
-        <div>
-            <a class="btn btn-sm btn-outline-secondary border border-dark" href="./">
-                <i class="fas fa-arrow-left fa-fw"></i> Zurück zum Lebenslauf
-            </a>
+    <nav class="mt-toolbar">
+        <div class="mt-toolbar-group">
+            <a class="mt-btn" href="./">Zurück zum Lebenslauf</a>
         </div>
-        <div class="d-flex gap-1 ms-auto">
-            <a href="beyond.html" class="btn btn-sm btn-dark" style="width:70px" lang="de" hreflang="de">🇩🇪 DE</a>
-            <a href="en/beyond.html" class="btn btn-sm btn-outline-secondary border border-dark" style="width:70px" lang="en" hreflang="en">🇬🇧 EN</a>
-            <div class="dropdown">
-                <button class="btn btn-sm btn-outline-secondary border border-dark dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Weitere Sprachen"><i class="fas fa-globe fa-fw"></i></button>
-                <ul class="dropdown-menu dropdown-menu-end lang-menu">
-                    <li><a class="dropdown-item" href="es/beyond.html" lang="es" hreflang="es">🇪🇸 Español</a></li>
-                    <li><a class="dropdown-item" href="fr/beyond.html" lang="fr" hreflang="fr">🇫🇷 Français</a></li>
-                    <li><a class="dropdown-item" href="pt/beyond.html" lang="pt" hreflang="pt">🇵🇹 Português</a></li>
-                    <li><a class="dropdown-item" href="tr/beyond.html" lang="tr" hreflang="tr">🇹🇷 Türkçe</a></li>
-                    <li><a class="dropdown-item" href="it/beyond.html" lang="it" hreflang="it">🇮🇹 Italiano</a></li>
-                    <li><a class="dropdown-item" href="pl/beyond.html" lang="pl" hreflang="pl">🇵🇱 Polski</a></li>
-                    <li><a class="dropdown-item" href="nl/beyond.html" lang="nl" hreflang="nl">🇳🇱 Nederlands</a></li>
-                    <li><a class="dropdown-item" href="ro/beyond.html" lang="ro" hreflang="ro">🇷🇴 Română</a></li>
-                    <li><a class="dropdown-item" href="el/beyond.html" lang="el" hreflang="el">🇬🇷 Ελληνικά</a></li>
-                    <li><a class="dropdown-item" href="hu/beyond.html" lang="hu" hreflang="hu">🇭🇺 Magyar</a></li>
-                    <li><a class="dropdown-item" href="cs/beyond.html" lang="cs" hreflang="cs">🇨🇿 Čeština</a></li>
-                    <li><a class="dropdown-item" href="sv/beyond.html" lang="sv" hreflang="sv">🇸🇪 Svenska</a></li>
-                    <li><a class="dropdown-item" href="bg/beyond.html" lang="bg" hreflang="bg">🇧🇬 Български</a></li>
-                    <li><a class="dropdown-item" href="da/beyond.html" lang="da" hreflang="da">🇩🇰 Dansk</a></li>
-                    <li><a class="dropdown-item" href="fi/beyond.html" lang="fi" hreflang="fi">🇫🇮 Suomi</a></li>
-                    <li><a class="dropdown-item" href="sk/beyond.html" lang="sk" hreflang="sk">🇸🇰 Slovenčina</a></li>
-                    <li><a class="dropdown-item" href="hr/beyond.html" lang="hr" hreflang="hr">🇭🇷 Hrvatski</a></li>
-                    <li><a class="dropdown-item" href="lt/beyond.html" lang="lt" hreflang="lt">🇱🇹 Lietuvių</a></li>
-                    <li><a class="dropdown-item" href="sl/beyond.html" lang="sl" hreflang="sl">🇸🇮 Slovenščina</a></li>
-                    <li><a class="dropdown-item" href="lv/beyond.html" lang="lv" hreflang="lv">🇱🇻 Latviešu</a></li>
-                    <li><a class="dropdown-item" href="et/beyond.html" lang="et" hreflang="et">🇪🇪 Eesti</a></li>
-                    <li><a class="dropdown-item" href="ga/beyond.html" lang="ga" hreflang="ga">🇮🇪 Gaeilge</a></li>
-                    <li><a class="dropdown-item" href="mt/beyond.html" lang="mt" hreflang="mt">🇲🇹 Malti</a></li>
+        <div class="mt-toolbar-group lang-switch">
+            <a class="mt-btn" href="beyond.html" lang="de" hreflang="de" title="Deutsch" aria-current="true"><span>DE<span aria-hidden="true"> · 🇩🇪</span></span></a>
+            <a class="mt-btn" href="en/beyond.html" lang="en" hreflang="en" title="English"><span>EN<span aria-hidden="true"> · 🇬🇧</span></span></a>
+            <details class="lang-more">
+                <summary class="mt-btn" aria-label="Weitere Sprachen">+23</summary>
+                <ul class="lang-menu">
+                    <li><a href="es/beyond.html" lang="es" hreflang="es"><span class="lang-code"><span class="lang-letters">ES</span><span aria-hidden="true"> · 🇪🇸</span></span>Español</a></li>
+                    <li><a href="fr/beyond.html" lang="fr" hreflang="fr"><span class="lang-code"><span class="lang-letters">FR</span><span aria-hidden="true"> · 🇫🇷</span></span>Français</a></li>
+                    <li><a href="pt/beyond.html" lang="pt" hreflang="pt"><span class="lang-code"><span class="lang-letters">PT</span><span aria-hidden="true"> · 🇵🇹</span></span>Português</a></li>
+                    <li><a href="tr/beyond.html" lang="tr" hreflang="tr"><span class="lang-code"><span class="lang-letters">TR</span><span aria-hidden="true"> · 🇹🇷</span></span>Türkçe</a></li>
+                    <li><a href="it/beyond.html" lang="it" hreflang="it"><span class="lang-code"><span class="lang-letters">IT</span><span aria-hidden="true"> · 🇮🇹</span></span>Italiano</a></li>
+                    <li><a href="pl/beyond.html" lang="pl" hreflang="pl"><span class="lang-code"><span class="lang-letters">PL</span><span aria-hidden="true"> · 🇵🇱</span></span>Polski</a></li>
+                    <li><a href="nl/beyond.html" lang="nl" hreflang="nl"><span class="lang-code"><span class="lang-letters">NL</span><span aria-hidden="true"> · 🇳🇱</span></span>Nederlands</a></li>
+                    <li><a href="ro/beyond.html" lang="ro" hreflang="ro"><span class="lang-code"><span class="lang-letters">RO</span><span aria-hidden="true"> · 🇷🇴</span></span>Română</a></li>
+                    <li><a href="el/beyond.html" lang="el" hreflang="el"><span class="lang-code"><span class="lang-letters">EL</span><span aria-hidden="true"> · 🇬🇷</span></span>Ελληνικά</a></li>
+                    <li><a href="hu/beyond.html" lang="hu" hreflang="hu"><span class="lang-code"><span class="lang-letters">HU</span><span aria-hidden="true"> · 🇭🇺</span></span>Magyar</a></li>
+                    <li><a href="cs/beyond.html" lang="cs" hreflang="cs"><span class="lang-code"><span class="lang-letters">CS</span><span aria-hidden="true"> · 🇨🇿</span></span>Čeština</a></li>
+                    <li><a href="sv/beyond.html" lang="sv" hreflang="sv"><span class="lang-code"><span class="lang-letters">SV</span><span aria-hidden="true"> · 🇸🇪</span></span>Svenska</a></li>
+                    <li><a href="bg/beyond.html" lang="bg" hreflang="bg"><span class="lang-code"><span class="lang-letters">BG</span><span aria-hidden="true"> · 🇧🇬</span></span>Български</a></li>
+                    <li><a href="da/beyond.html" lang="da" hreflang="da"><span class="lang-code"><span class="lang-letters">DA</span><span aria-hidden="true"> · 🇩🇰</span></span>Dansk</a></li>
+                    <li><a href="fi/beyond.html" lang="fi" hreflang="fi"><span class="lang-code"><span class="lang-letters">FI</span><span aria-hidden="true"> · 🇫🇮</span></span>Suomi</a></li>
+                    <li><a href="sk/beyond.html" lang="sk" hreflang="sk"><span class="lang-code"><span class="lang-letters">SK</span><span aria-hidden="true"> · 🇸🇰</span></span>Slovenčina</a></li>
+                    <li><a href="hr/beyond.html" lang="hr" hreflang="hr"><span class="lang-code"><span class="lang-letters">HR</span><span aria-hidden="true"> · 🇭🇷</span></span>Hrvatski</a></li>
+                    <li><a href="lt/beyond.html" lang="lt" hreflang="lt"><span class="lang-code"><span class="lang-letters">LT</span><span aria-hidden="true"> · 🇱🇹</span></span>Lietuvių</a></li>
+                    <li><a href="sl/beyond.html" lang="sl" hreflang="sl"><span class="lang-code"><span class="lang-letters">SL</span><span aria-hidden="true"> · 🇸🇮</span></span>Slovenščina</a></li>
+                    <li><a href="lv/beyond.html" lang="lv" hreflang="lv"><span class="lang-code"><span class="lang-letters">LV</span><span aria-hidden="true"> · 🇱🇻</span></span>Latviešu</a></li>
+                    <li><a href="et/beyond.html" lang="et" hreflang="et"><span class="lang-code"><span class="lang-letters">ET</span><span aria-hidden="true"> · 🇪🇪</span></span>Eesti</a></li>
+                    <li><a href="ga/beyond.html" lang="ga" hreflang="ga"><span class="lang-code"><span class="lang-letters">GA</span><span aria-hidden="true"> · 🇮🇪</span></span>Gaeilge</a></li>
+                    <li><a href="mt/beyond.html" lang="mt" hreflang="mt"><span class="lang-code"><span class="lang-letters">MT</span><span aria-hidden="true"> · 🇲🇹</span></span>Malti</a></li>
                 </ul>
-            </div>
+            </details>
         </div>
-    </div>
+    </nav>
 
-    <div class="row ms-1 me-1">
-        <div class="col">
-            <h1 class="display-5 fw-bold">Jenseits des Lebenslaufs</h1>
-            <hr class="my-1 mb-3">
-            <p class="text-justify">
-                Bei der Personalauswahl geht es nicht nur um fachliche Fähigkeiten. Jemanden zu finden, der wirklich zur Teamkultur passt, ist genauso wichtig, und ich weiß, dass das einer der schwierigsten Teile des Prozesses ist. Genau deshalb habe ich diese Seite erstellt. Hier finden Sie die nicht-berufliche, persönliche Seite von mir: meine Interessen, Werte und wie ich jenseits des Codes bin. Ich hoffe, es hilft Ihnen, ein vollständigeres Bild zu bekommen.
-            </p>
+    <main>
+        <h1 class="mt-name">Jenseits des Lebenslaufs</h1>
+        <p>
+            Bei der Personalauswahl geht es nicht nur um fachliche Fähigkeiten. Jemanden zu finden, der wirklich zur Teamkultur passt, ist genauso wichtig, und ich weiß, dass das einer der schwierigsten Teile des Prozesses ist. Genau deshalb habe ich diese Seite erstellt. Hier finden Sie meine nicht berufliche, persönliche Seite: meine Interessen, Werte und wie ich jenseits des Codes bin. Ich hoffe, es hilft Ihnen, ein vollständigeres Bild zu bekommen.
+        </p>
 
-            <h3 class="fw-bold mt-4">Beginnen wir mit den Grundlagen</h3>
-            <hr class="my-1 mb-3">
-            <p class="text-justify">
-                Ich respektiere und begrüße Vielfalt in jeder Form. Was mir bei einem Kollegen am wichtigsten ist, sind Arbeitsmoral, Neugier und die Bereitschaft zur Zusammenarbeit. Ich habe in multikulturellen Teams in Istanbul, Izmir, Tartu und Tallinn gearbeitet und genieße die Perspektiven, die vielfältige Umgebungen mit sich bringen, wirklich sehr.
-            </p>
-            <h3 class="fw-bold mt-4">Was ich von meinem nächsten Arbeitsplatz erwarte</h3>
-            <hr class="my-1 mb-3">
-            <p class="text-justify">
-                Ich suche ein stabiles Arbeitsumfeld, in dem ich mich voll engagieren und darauf konzentrieren kann, großartige Arbeit zu leisten. Mein Plan ist klar: mich tagsüber meiner Rolle zu widmen und abends intensiv Deutsch zu lernen. Ich möchte im Unternehmen wachsen, Vertrauen durch Ergebnisse aufbauen und eine langfristige Karriere in Deutschland gestalten. Es wäre für mich wirklich ideal, diesen gesamten Weg vom ersten Tag an bis zur Einbürgerung (mindestens fünf Jahre ab jetzt) mit einem einzigen Unternehmen zu gehen.
-            </p>
-            <h3 class="fw-bold mt-4">Wie ich arbeite</h3>
-            <hr class="my-1 mb-3">
-            <p class="text-justify">
-                Ich praktiziere Stoizismus, sowohl in meinem privaten als auch in meinem beruflichen Leben. Wenn etwas schiefgeht, tue ich alles, was ich kann, um es in Ordnung zu bringen. Aber wenn etwas wirklich außerhalb meiner Kontrolle liegt, verlagere ich meinen Fokus dorthin, wo ich tatsächlich etwas bewirken kann. Ich kann nicht sagen, dass ich ein Morgenmensch oder eine Nachteule bin, und ich habe keine starke Präferenz für Remote- oder Präsenzarbeit. Was ich sagen kann, ist, dass ich dort sein möchte, wo ich am meisten gebraucht werde und die größte Wirkung erzielen kann.
-            </p>
-            <h3 class="fw-bold mt-4">Meine drei wichtigsten Hobbys</h3>
-            <hr class="my-1 mb-3">
+        <h2 class="mt-heading">Beginnen wir mit den Grundlagen</h2>
+        <p>
+            Ich respektiere und begrüße Vielfalt in jeder Form. Was mir bei Kolleginnen und Kollegen am wichtigsten ist, sind Arbeitsmoral, Neugier und die Bereitschaft zur Zusammenarbeit. Ich habe in multikulturellen Teams in Istanbul, Izmir, Tartu und Tallinn gearbeitet und genieße die Perspektiven, die vielfältige Umgebungen mit sich bringen, wirklich sehr.
+        </p>
+        <h2 class="mt-heading">Was ich von meinem nächsten Arbeitsplatz erwarte</h2>
+        <p>
+            Ich suche ein stabiles Arbeitsumfeld, in dem ich mich voll engagieren und darauf konzentrieren kann, großartige Arbeit zu leisten. Mein Plan ist klar: mich tagsüber meiner Rolle zu widmen und abends intensiv Deutsch zu lernen. Ich möchte im Unternehmen wachsen, Vertrauen durch Ergebnisse aufbauen und eine langfristige Karriere in Deutschland gestalten. Es wäre für mich wirklich ideal, diesen gesamten Weg vom ersten Tag an bis zur Einbürgerung (frühestens in fünf Jahren) mit einem einzigen Unternehmen zu gehen.
+        </p>
+        <h2 class="mt-heading">Wie ich arbeite</h2>
+        <p>
+            Ich praktiziere Stoizismus, sowohl in meinem privaten als auch in meinem beruflichen Leben. Wenn etwas schiefgeht, tue ich alles, was ich kann, um es in Ordnung zu bringen. Aber wenn etwas wirklich außerhalb meiner Kontrolle liegt, verlagere ich meinen Fokus dorthin, wo ich tatsächlich etwas bewirken kann. Ich kann nicht sagen, dass ich ein Morgenmensch oder eine Nachteule bin, und ich habe keine starke Präferenz für Remote- oder Präsenzarbeit. Was ich sagen kann, ist, dass ich dort sein möchte, wo ich am meisten gebraucht werde und die größte Wirkung erzielen kann.
+        </p>
+        <h2 class="mt-heading">Meine drei wichtigsten Hobbys</h2>
 
-            <h5 class="fw-bold">1. Bitcoin-Solo-Mining</h5>
-            <p class="text-justify">
-                Ich betreibe Bitcoin-Solo-Mining als Hobby seit den Anfängen dieses Bereichs, was mich zu einem der frühesten Enthusiasten in dieser Nische macht. Ich habe <a href="https://SoloChance.org">SoloChance.org</a> aufgebaut und betreue es bis heute: eine der ersten Referenz- und Berechnungswebseiten, die dem Solo-Mining gewidmet sind. Außerdem betreibe ich zu Hause mehrere Open-Source-Mining-Geräte. Es ist ein faszinierendes Hobby, bei dem Spaß, Technik, Mathematik und pures Glück aufeinandertreffen. Ich würde mich gerne darüber unterhalten, wenn Sie neugierig sind, mehr zu erfahren.
-            </p>
+        <h3 class="mt-subheading">1. Bitcoin-Solo-Mining</h3>
+        <p>
+            Ich betreibe Bitcoin-Solo-Mining als Hobby seit den Anfängen dieses Bereichs, was mich zu einem der frühesten Enthusiasten in dieser Nische macht. Ich habe <a class="mt-link" href="https://SoloChance.org">SoloChance.org</a> aufgebaut und betreue es bis heute: eine der ersten Referenz- und Berechnungswebseiten, die dem Solo-Mining gewidmet sind. Außerdem betreibe ich zu Hause mehrere Open-Source-Mining-Geräte. Es ist ein faszinierendes Hobby, bei dem Spaß, Technik, Mathematik und pures Glück aufeinandertreffen. Ich unterhalte mich gerne darüber, wenn Sie mehr erfahren möchten.
+        </p>
 
-            <h5 class="fw-bold">2. Autos</h5>
-            <p class="text-justify">
-                Als ich mein erstes Auto bekam, wurde mir bewusst, wie viel Charakter das Autodesign im Vergleich zu den Autos meiner Kindheit verloren hat. Das weckte ein tiefes Interesse an Youngtimern, den Autos, die ungefähr zwischen 1990 und 2018 gebaut wurden. Ich verbringe viel Zeit damit, diese Modelle zu recherchieren, und eines der Dinge, auf die ich mich in Deutschland am meisten freue, ist endlich meinen Traum-BMW oder -Audi zu bekommen. Eine Runde auf dem Nürburgring steht noch auf meiner Bucket-List. Darüber hinaus bin ich ein großer Gran-Turismo-7-Fan und regelmäßiger Spieler.
-            </p>
+        <h3 class="mt-subheading">2. Autos</h3>
+        <p>
+            Als ich mein erstes Auto bekam, wurde mir bewusst, wie viel Charakter das Autodesign im Vergleich zu den Autos meiner Kindheit verloren hat. Das weckte ein tiefes Interesse an Youngtimern, den Autos, die ungefähr zwischen 1990 und 2018 gebaut wurden. Ich verbringe viel Zeit damit, diese Modelle zu recherchieren, und eines der Dinge, auf die ich mich in Deutschland am meisten freue, ist, endlich meinen Traum-BMW oder -Audi zu bekommen. Eine Runde auf dem Nürburgring steht noch auf meiner Bucket-List. Darüber hinaus bin ich ein großer Gran-Turismo-7-Fan und regelmäßiger Spieler.
+        </p>
 
-            <h5 class="fw-bold">3. Astronomie und Wissenschaft</h5>
-            <p class="text-justify">
-                Hätte ich unter den richtigen Umständen aufwachsen können, wäre ich höchstwahrscheinlich Wissenschaftler geworden. Die Neugier hat mich nie verlassen. Ich besitze ein Teleskop mit einer Astronomiekamera, und ich habe den Mond, Mars, Jupiter und Saturn selbst beobachtet und fotografiert. Wenn ich ein Buch wählen müsste, das die Menschheit leiten soll, wäre es wahrscheinlich Carl Sagans <i>Cosmos</i>. In mir brennt ein großes Feuer, wenn es darum geht zu verstehen, wie Dinge funktionieren. Ich will nicht glauben. Ich will wissen.
-            </p>
-            <h3 class="fw-bold mt-4">Meine Verbindung zu Deutschland</h3>
-            <hr class="my-1 mb-3">
-            <p class="text-justify">
-                Deutschland war Teil der Geschichte meiner Familie, lange bevor es Teil meiner eigenen wurde. Mein Vater wuchs in Arnsberg auf, wo sich seine Eltern mehr als 20 Jahre zuvor niedergelassen hatten. Als er 16 war, beschlossen sie, in die Türkei zurückzukehren, ohne je die deutsche Staatsbürgerschaft erhalten zu haben, und als Minderjähriger hatte er keine andere Wahl, als mitzugehen. Er bekam nie die Möglichkeit zurückzukehren, da ihm Visahürden im Weg standen. Ich bin mit den Geschichten meines Vaters, meiner Tante und meines Onkels aufgewachsen: wie schön ihr Leben in Deutschland war und wie sehr sie sich gewünscht hätten, bleiben, zurückkehren oder auch nur zu Besuch kommen zu können.
-            </p>
-            <p class="text-justify">
-                Der Umzug nach Deutschland ist für mich nicht nur eine Karriereentscheidung. Es ist etwas, womit meine Familie seit Generationen verbunden ist, eine Geschichte, die unvollendet blieb. Es ist eine Geschichte, die ich fortsetzen möchte.
-            </p>
+        <h3 class="mt-subheading">3. Astronomie und Wissenschaft</h3>
+        <p>
+            Hätte ich unter den richtigen Umständen aufwachsen können, wäre ich höchstwahrscheinlich Wissenschaftler geworden. Die Neugier hat mich nie verlassen. Ich besitze ein Teleskop mit einer Astronomiekamera, und ich habe den Mond, Mars, Jupiter und Saturn selbst beobachtet und fotografiert. Wenn ich ein Buch wählen müsste, das die Menschheit leiten soll, wäre es wahrscheinlich Carl Sagans <i>Cosmos</i>. In mir brennt ein großes Feuer, wenn es darum geht zu verstehen, wie Dinge funktionieren. Ich will nicht glauben. Ich will wissen.
+        </p>
+        <h2 class="mt-heading">Meine Verbindung zu Deutschland</h2>
+        <p>
+            Deutschland war Teil der Geschichte meiner Familie, lange bevor es Teil meiner eigenen wurde. Mein Vater wuchs in Arnsberg auf, wo sich seine Eltern mehr als 20 Jahre zuvor niedergelassen hatten. Als er 16 war, beschlossen sie, in die Türkei zurückzukehren, ohne je die deutsche Staatsbürgerschaft erhalten zu haben, und als Minderjähriger hatte er keine andere Wahl, als mitzugehen. Er bekam nie die Möglichkeit zurückzukehren, da ihm Visahürden im Weg standen. Ich bin mit den Geschichten meines Vaters, meiner Tante und meines Onkels aufgewachsen: wie schön ihr Leben in Deutschland war und wie sehr sie sich gewünscht hätten, bleiben, zurückkehren oder auch nur zu Besuch kommen zu können.
+        </p>
+        <p>
+            Der Umzug nach Deutschland ist für mich nicht nur eine Karriereentscheidung. Es ist etwas, womit meine Familie seit Generationen verbunden ist, eine Geschichte, die unvollendet blieb. Es ist eine Geschichte, die ich fortsetzen möchte.
+        </p>
 
-        </div>
-    </div>
-
-    <footer class="footer text-center d-print-none mt-5">
-        <div class="container">
-            <p class="text-muted">Mustafa Tufan &copy; 2019 - 2026</p>
-        </div>
-    </footer>
+    </main>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<footer class="mt-band mt-footer" data-theme="back">
+    <a class="mt-domain" href="./">mustafatufan.de</a>
+    <p>&copy; 2019 - 2026 Mustafa Tufan</p>
+</footer>
+
+<script src="js/menu.js" defer></script>
 
 </body>
 

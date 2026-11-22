@@ -9,7 +9,7 @@
     "ui_eco": "Molimo, prije ispisa pomislite na okoliš.",
     "ui_more_languages": "Više jezika",
 
-    "headline": "Senior softverski inženjer | Backend i full stack developer | Java, Kotlin, Spring Boot, Python",
+    "headline": "Senior softverski inženjer | Backend i full stack developer | Java, Kotlin, Spring Boot, Python, SQL | Razvoj uz pomoć AI-ja",
     "country_germany": "Njemačka",
     "country_turkey": "Turska",
     "country_estonia": "Estonija",
@@ -24,7 +24,7 @@
     "status_avail_text": "odmah, za rad na lokaciji, hibridno ili na daljinu",
 
     "h_summary": "Profil",
-    "summary": "Senior softverski inženjer s više od 10 godina iskustva kao backend developer u Javi i Kotlinu te full stack inženjer u fintechu, bankarstvu, osiguranju i kriptovalutama, uz magisterij iz financija. Glavne tehnologije: Java, Kotlin, Python, Spring Boot i SQL. U Allianzu sam isporučio regulatorne projekte mirovinske štednje i zaštite podataka, u start-upu za ulaganje u kriptovalute radio sam istodobno kao softverski inženjer i jedini podatkovni analitičar te održavao sustav za trgovanje povezan s burzom Borsa Istanbul. Razvijam i održavam vlastite projekte u produkciji, među njima SoloChance.org s više od 5 milijuna zahtjeva mjesečno i 40.000 jedinstvenih korisnika. Svakodnevno se koristim razvojem uz pomoć umjetne inteligencije (Claude Code, GitHub Copilot, Gemini, ChatGPT) i rezultate uvijek provjeravam u službenoj dokumentaciji.",
+    "summary": "Senior softverski inženjer s više od 10 godina iskustva kao backend developer u Javi i Kotlinu te full stack inženjer u fintechu, bankarstvu, osiguranju i kriptovalutama, uz magisterij iz financija. Glavne tehnologije: Java, Kotlin, Python, Spring Boot i SQL. U Allianzu sam realizirao regulatorne projekte mirovinske štednje i zaštite podataka, u start-upu za ulaganje u kriptovalute radio sam istodobno kao softverski inženjer i jedini podatkovni analitičar te održavao sustav za trgovanje povezan s burzom Borsa Istanbul. Razvijam i održavam vlastite projekte u produkciji, među njima SoloChance.org s više od 5 milijuna zahtjeva mjesečno i 40.000 jedinstvenih korisnika. Svakodnevno se koristim razvojem uz pomoć umjetne inteligencije (Claude Code, GitHub Copilot, Gemini, ChatGPT) i rezultate uvijek provjeravam u službenoj dokumentaciji.",
 
     "h_skills": "Vještine",
     "sk_prog_label": "Programski jezici:",
@@ -65,9 +65,9 @@
     "in_production": "u produkciji",
 
     "j1_b1": "Razvoj i održavanje backend servisa za proizvode privatne mirovinske štednje i osiguranja u Javi, Spring Bootu, JPA-u, Hibernateu i PL/SQL-u u Scrum timu.",
-    "j1_b2": "Isporuka projekta Test Data Management (TDM), velikog projekta zaštite podataka koji propisuje KVKK (turski pandan GDPR-u): maskiranje i anonimizacija svih produkcijskih podataka na svim testnim poslužiteljima, u koordinaciji sa svim odjelima tvrtke.",
-    "j1_b3": "Isporuka projekta Temlik, regulatornog poslovnog procesa koji klijentima privatne mirovinske štednje omogućuje da ušteđevinu koriste kao kolateral na kreditnim tržištima.",
-    "j1_b4": "Isporuka projekta Kısmen Ödeme (djelomična isplata), regulatornog poslovnog procesa koji klijentima privatne mirovinske štednje omogućuje djelomično podizanje sredstava.",
+    "j1_b2": "Realizacija projekta Test Data Management (TDM), velikog projekta zaštite podataka koji propisuje KVKK (turski pandan GDPR-u): maskiranje i anonimizacija svih produkcijskih podataka na svim testnim poslužiteljima, u koordinaciji sa svim odjelima tvrtke.",
+    "j1_b3": "Realizacija projekta Temlik, regulatornog poslovnog procesa koji klijentima privatne mirovinske štednje omogućuje da ušteđevinu koriste kao kolateral na kreditnim tržištima.",
+    "j1_b4": "Realizacija projekta Kısmen Ödeme (djelomična isplata), regulatornog poslovnog procesa koji klijentima privatne mirovinske štednje omogućuje djelomično podizanje sredstava.",
     "j1_b5": "Centralizacija servisa za privole za komunikaciju koji su bili raspršeni po više projekata.",
 
     "j2_b1": "Backend (Kotlin, Spring Boot mikroservisi) i frontend (Flutter) razvoj mnogih ključnih i najkorištenijih funkcija aplikacije za ulaganje u kriptovalute, poput obavijesti o portfelju i cijenama, grafova portfelja i uspješnosti te odjeljka s vijestima.",
@@ -82,8 +82,8 @@
     "j4_b2": "Refaktoriranje legacy projekata kao član Scrum tima.",
 
     "j5_b1": "Održavanje sustava [[infleks_trade|Infleks Trade]], sustava za trgovanje koji u stvarnom vremenu šalje naloge na burzu Borsa Istanbul.",
-    "j5_b2": "Razvoj računovodstvenih i korisničkih modula sustava [[infleks_operation|Infleks Operation]] i [[infleks_wealth|Infleks Wealth Management]] kao jedini developer tih modula u timu te održavanje modula za fondove i izvedenice.",
-    "j5_note": "Pobjednik internog natječaja za novi slogan tvrtke, kojim je slogan korišten od 2004. zamijenjen sloganom <i>Innovation for Finance</i>",
+    "j5_b2": "Razvoj računovodstvenih i klijentskih modula sustava [[infleks_operation|Infleks Operation]] i [[infleks_wealth|Infleks Wealth Management]] kao jedini developer tih modula u timu te održavanje modula za fondove i izvedenice.",
+    "j5_note": "Pobjednik internog natječaja za novi slogan tvrtke, kojim je slogan korišten od 2004. zamijenjen sloganom <i>Innovation for Finance</i>.",
 
     "j6_b1": "Razvoj i objava Android aplikacija, mobilnih igara i razvojnih alata tijekom više stručnih praksi.",
 
@@ -136,11 +136,11 @@
     "b_desc": "Hobiji, interesi i osoba iza koda.",
     "b_keywords": "Kulturna usklađenost, hobiji, interesi, osobno",
     "b_back": "Natrag na životopis",
-    "b_intro": "Zapošljavanje nije samo pitanje tehničkih vještina. Pronaći nekoga tko se uistinu uklapa u kulturu tima jednako je važno, a znam da je to jedan od najtežih dijelova procesa. Upravo sam zato izradio ovu stranicu. Ovdje ćete pronaći moju neprofesionalnu, osobnu stranu: moje interese, vrijednosti i kakav sam izvan koda. Nadam se da će vam pomoći da steknete potpuniju sliku.",
+    "b_intro": "Zapošljavanje nije samo pitanje tehničkih vještina. Pronaći nekoga tko se uistinu uklapa u kulturu tima jednako je važno, a znam da je to jedan od najtežih dijelova procesa. Upravo sam zato izradio ovu stranicu. Ovdje ćete pronaći moju izvanposlovnu, osobnu stranu: moje interese, vrijednosti i kakav sam izvan koda. Nadam se da će vam pomoći da steknete potpuniju sliku.",
     "b_h_basics": "Krenimo od osnova",
-    "b_basics": "Poštujem i cijenim različitost u svim oblicima. Kod kolege mi je najvažnija radna etika, znatiželja i spremnost na suradnju. Radio sam u multikulturnim timovima u Istanbulu, Izmiru, Tartuu i Tallinnu i iskreno uživam u perspektivama koje donose raznolika okruženja.",
+    "b_basics": "Poštujem i cijenim različitost u svim oblicima. Kod kolege su mi najvažnije radna etika, znatiželja i spremnost na suradnju. Radio sam u multikulturnim timovima u Istanbulu, Izmiru, Tartuu i Tallinnu i iskreno uživam u perspektivama koje donose raznolika okruženja.",
     "b_h_workplace": "Što očekujem od sljedećeg radnog mjesta",
-    "b_workplace": "Tražim stabilno radno okruženje u kojem se mogu potpuno posvetiti poslu i usredotočiti na vrhunski rad. Moj je plan jasan: danju se posvetiti svojoj ulozi, a večeri uložiti u intenzivno učenje njemačkog. Želim rasti unutar tvrtke, steći povjerenje rezultatima i izgraditi dugoročnu karijeru u Njemačkoj. Za mene bi doista bilo idealno cijeli taj put, od prvog dana do stjecanja prava na državljanstvo (najmanje pet godina od sada), proći u jednoj tvrtki.",
+    "b_workplace": "Tražim stabilno radno okruženje u kojem se mogu potpuno posvetiti poslu i usredotočiti na vrhunski rad. Moj je plan jasan: danju se posvetiti svojoj ulozi, a večeri uložiti u intenzivno učenje njemačkog. Želim rasti unutar tvrtke, steći povjerenje rezultatima i izgraditi dugoročnu karijeru u Njemačkoj. Za mene bi doista bilo idealno cijeli taj put, od prvog dana do stjecanja prava na državljanstvo (najranije za pet godina), proći u jednoj tvrtki.",
     "b_h_work": "Kako radim",
     "b_work": "Prakticiram stoicizam i u privatnom i u poslovnom životu. Kad nešto pođe po zlu, činim sve što mogu da to ispravim. No kad je nešto doista izvan moje kontrole, usmjeravam pozornost onamo gdje stvarno mogu nešto promijeniti. Ne mogu reći da sam jutarnji tip ili noćna ptica i nemam izraženu sklonost radu na daljinu ili u uredu. Mogu reći da želim biti ondje gdje sam najpotrebniji i gdje mogu najviše pridonijeti.",
     "b_h_hobbies": "Moja tri glavna hobija",
@@ -149,8 +149,8 @@
     "b_h2": "2. Automobili",
     "b_p2": "Kad sam dobio prvi automobil, shvatio sam koliko je automobilski dizajn izgubio karaktera u usporedbi s automobilima uz koje sam odrastao. To je probudilo dubok interes za youngtimere, automobile proizvedene otprilike između 1990. i 2018. Mnogo vremena provodim istražujući te modele, a jedna od stvari kojima se u Njemačkoj najviše veselim jest konačno nabaviti BMW ili Audi iz snova. Krug na Nürburgringu još je na mojem popisu želja. Povrh svega, velik sam obožavatelj i redovit igrač Gran Turisma 7.",
     "b_h3": "3. Astronomija i znanost",
-    "b_p3": "Da sam odrastao u pravim okolnostima, najvjerojatnije bih postao znanstvenik. Znatiželja me nikad nije napustila. Imam teleskop s astronomskom kamerom i sam sam promatrao i fotografirao Mjesec, Mars, Jupiter i Saturn. Kad bih morao odabrati jednu knjigu koja bi vodila čovječanstvo, vjerojatno bi to bio <i>Kozmos</i> Carla Sagana. U meni gori velika vatra kad je riječ o razumijevanju toga kako stvari funkcioniraju. Ne želim vjerovati. Želim znati.",
+    "b_p3": "Da sam odrastao u pravim okolnostima, najvjerojatnije bih postao znanstvenik. Znatiželja me nikad nije napustila. Imam teleskop s astronomskom kamerom i osobno sam promatrao i fotografirao Mjesec, Mars, Jupiter i Saturn. Kad bih morao odabrati jednu knjigu koja bi vodila čovječanstvo, vjerojatno bi to bio <i>Kozmos</i> Carla Sagana. U meni gori velika vatra kad je riječ o razumijevanju toga kako stvari funkcioniraju. Ne želim vjerovati. Želim znati.",
     "b_h_germany": "Moja veza s Njemačkom",
-    "b_germany1": "Njemačka je dio priče moje obitelji mnogo prije nego što je postala dio moje. Moj je otac odrastao u Arnsbergu, gdje su se njegovi roditelji nastanili više od 20 godina ranije. Kad mu je bilo 16 godina, odlučili su se vratiti u Tursku a da nikada nisu stekli njemačko državljanstvo, a on kao maloljetnik nije imao drugog izbora nego poći s njima. Zbog viznih prepreka nikad nije dobio priliku vratiti se. Odrastao sam slušajući priče svojeg oca, tete i strica o tome kako je lijep bio njihov život u Njemačkoj i koliko su željeli da su mogli ostati, vratiti se ili barem doći u posjet.",
-    "b_germany2": "Preseljenje u Njemačku za mene nije samo poslovna odluka. To je nešto s čime je moja obitelj povezana generacijama, priča koja je ostala nedovršena. To je priča koju želim nastaviti."
+    "b_germany1": "Njemačka je bila dio priče moje obitelji mnogo prije nego što je postala dio moje. Moj je otac odrastao u Arnsbergu, gdje su se njegovi roditelji nastanili više od 20 godina ranije. Kad mu je bilo 16 godina, odlučili su se vratiti u Tursku a da nikada nisu stekli njemačko državljanstvo, a on kao maloljetnik nije imao drugog izbora nego poći s njima. Zbog viznih prepreka nikad nije dobio priliku vratiti se. Odrastao sam slušajući priče svojeg oca, tete i strica o tome kako je lijep bio njihov život u Njemačkoj i koliko su željeli da su mogli ostati, vratiti se ili barem doći u posjet.",
+    "b_germany2": "Preseljenje u Njemačku za mene nije samo odluka o karijeri. To je nešto s čime je moja obitelj povezana generacijama, priča koja je ostala nedovršena. To je priča koju želim nastaviti."
 }

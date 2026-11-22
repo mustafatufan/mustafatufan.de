@@ -9,7 +9,7 @@
     "ui_eco": "Pirms drukāšanas, lūdzu, padomājiet par vidi.",
     "ui_more_languages": "Citas valodas",
 
-    "headline": "Vecākais programmatūras inženieris | Backend un full stack izstrādātājs | Java, Kotlin, Spring Boot, Python",
+    "headline": "Vecākais programmatūras inženieris | Backend un full stack izstrādātājs | Java, Kotlin, Spring Boot, Python, SQL | MI atbalstīta izstrāde",
     "country_germany": "Vācija",
     "country_turkey": "Turcija",
     "country_estonia": "Igaunija",
@@ -74,7 +74,7 @@
     "j2_b2": "EveryPay kredītkaršu maksājumu, Contis kripto Visa debetkartes un Customer.io un Mixpanel izsekošanas integrēšana.",
     "j2_b3": "Līdztekus inženiera lomai biju vienīgais datu analītiķis uzņēmumā: pilnībā pārzināju produkta datubāzi, sagatavoju automatizētus pārskatus, vizualizēju un prezentēju rezultātus produktu komandām un augstākajai vadībai.",
     "j2_b4": "Krāpšanas atklāšanas vaicājumi un pārskati, kas atklāja vairākus piecciparu summu krāpšanas gadījumus un vienu sešciparu summas gadījumu.",
-    "j2_note": "COVID-19 pirmajās dienās izveidoju uzņēmumam [[video|video]], ieskaitot filmēšanu un montāžu.",
+    "j2_note": "COVID-19 pandēmijas sākumā izveidoju uzņēmumam [[video|video]], ieskaitot filmēšanu un montāžu.",
 
     "j3_b1": "Pielāgotu Odoo ERP moduļu izstrāde Python un JavaScript valodā Igaunijas būvniecības un ražošanas uzņēmumiem.",
 
@@ -83,14 +83,14 @@
 
     "j5_b1": "[[infleks_trade|Infleks Trade]] uzturēšana: tirdzniecības sistēma, kas reāllaikā sūta rīkojumus uz biržu Borsa Istanbul.",
     "j5_b2": "[[infleks_operation|Infleks Operation]] un [[infleks_wealth|Infleks Wealth Management]] grāmatvedības un klientu moduļu izstrāde kā vienīgajam šo moduļu izstrādātājam komandā, kā arī fondu un atvasināto instrumentu moduļu uzturēšana.",
-    "j5_note": "Uzvarēju iekšējā konkursā par jaunu uzņēmuma saukli; kopš 2004. gada lietoto saukli nomainīja <i>Innovation for Finance</i>",
+    "j5_note": "Uzvarēju iekšējā konkursā par jaunu uzņēmuma saukli; kopš 2004. gada lietoto saukli nomainīja <i>Innovation for Finance</i>.",
 
     "j6_b1": "Android lietotņu, mobilo spēļu un izstrādes rīku izstrāde un publicēšana vairākās praksēs.",
 
     "h_projects": "Personīgie projekti",
     "p1_what": "solo ieguves izredžu kalkulators",
     "p1_b1": "Aprēķina solo ieguves izredzes kriptovalūtu ieguvējiem, izmantojot ērtu lietotāja saskarni un publisku REST API; vairāk nekā 5 miljoni pieprasījumu mēnesī un 40 000 unikālu lietotāju.",
-    "p1_b2": "Populārākais rīks mājas un hobija ieguvēju vidū, lai aprēķinātu savas izredzes attiecībā pret tīkla pašreizējo hashrate un iespējamos ienākumus; pieminēts [[youtube|simtiem YouTube video]].",
+    "p1_b2": "Populārākais rīks mājas un hobija ieguvēju vidū, lai aprēķinātu savas izredzes attiecībā pret tīkla pašreizējo hashrate un iespējamos ienākumus; pieminēts [[youtube|simtos YouTube video]].",
     "p2_what": "Bitcoin Cash ieguves pūli",
     "p2_b1": "bch.ee Parasite Pool bloka atradēju papildus proporcionālajām izmaksām atalgo ar 1 BCH bonusu un atbalsta jebkuru SHA-256 aparatūru; daļas (shares) tiek uzskaitītas par visu raundu.",
     "p2_b2": "bitcoincash.ee Pool ir pasaulē pirmais spēliskotais kriptovalūtu ieguves pūls, kas atradis bloku: daļas sacenšas tiešraides Best 13 līderu sarakstā, 13 augstākās grūtības daļas sadala atlīdzību, un visas izmaksas notiek bez uzticēšanās trešajai pusei (trustless) paša bloka coinbase darījumā.",
@@ -136,11 +136,11 @@
     "b_desc": "Hobiji, intereses un cilvēks aiz koda.",
     "b_keywords": "Kultūras atbilstība, hobiji, intereses, personīgi",
     "b_back": "Atpakaļ uz CV",
-    "b_intro": "Darbinieku atlase nav tikai par tehniskajām prasmēm. Atrast cilvēku, kurš patiesi iederas komandas kultūrā, ir tikpat svarīgi, un es zinu, ka tā ir viena no grūtākajām procesa daļām. Tieši tāpēc izveidoju šo lapu. Šeit atradīsiet manu neprofesionālo, personīgo pusi: manas intereses, vērtības un to, kāds esmu ārpus koda. Ceru, ka tā palīdzēs gūt pilnīgāku priekšstatu.",
+    "b_intro": "Darbinieku atlasē svarīgas ir ne tikai tehniskās prasmes. Atrast cilvēku, kurš patiesi iederas komandas kultūrā, ir tikpat svarīgi, un es zinu, ka tā ir viena no grūtākajām procesa daļām. Tieši tāpēc izveidoju šo lapu. Šeit atradīsiet manu ar darbu nesaistīto, personīgo pusi: manas intereses, vērtības un to, kāds esmu ārpus koda. Ceru, ka tā palīdzēs gūt pilnīgāku priekšstatu.",
     "b_h_basics": "Sāksim ar pamatiem",
     "b_basics": "Es cienu un atzinīgi vērtēju daudzveidību visās tās izpausmēs. Kolēģī man vissvarīgākā ir darba ētika, zinātkāre un vēlme sadarboties. Esmu strādājis multikulturālās komandās Stambulā, Izmirā, Tartu un Tallinā, un man patiesi patīk skatījumi, ko sniedz daudzveidīga vide.",
     "b_h_workplace": "Ko sagaidu no nākamās darbavietas",
-    "b_workplace": "Meklēju stabilu darba vidi, kurā varu pilnībā iesaistīties un koncentrēties uz izcilu darbu. Mans plāns ir skaidrs: dienā veltīt sevi savam amatam, bet vakarus ieguldīt intensīvā vācu valodas apguvē. Vēlos augt uzņēmumā, izpelnīties uzticību ar rezultātiem un veidot ilgtermiņa karjeru Vācijā. Man patiešām būtu ideāli visu šo ceļu, no pirmās dienas līdz brīdim, kad varēšu pretendēt uz pilsonību (vismaz pieci gadi no šī brīža), noiet vienā uzņēmumā.",
+    "b_workplace": "Meklēju stabilu darba vidi, kurā varu pilnībā iesaistīties un koncentrēties uz izcilu darbu. Mans plāns ir skaidrs: dienā veltīt sevi savam amatam, bet vakarus ieguldīt intensīvā vācu valodas apguvē. Vēlos augt uzņēmumā, izpelnīties uzticību ar rezultātiem un veidot ilgtermiņa karjeru Vācijā. Man patiešām būtu ideāli visu šo ceļu, no pirmās dienas līdz brīdim, kad varēšu pretendēt uz pilsonību (ne agrāk kā pēc pieciem gadiem), noiet vienā uzņēmumā.",
     "b_h_work": "Kā es strādāju",
     "b_work": "Stoicismu praktizēju gan personīgajā, gan profesionālajā dzīvē. Kad kaut kas noiet greizi, daru visu iespējamo, lai to labotu. Bet, ja kaut kas patiešām nav manā kontrolē, pievēršu uzmanību tam, kur tiešām varu kaut ko mainīt. Nevaru teikt, ka esmu cīrulis vai pūce, un man nav izteiktas izvēles starp attālinātu darbu un darbu birojā. Varu teikt tikai to, ka vēlos būt tur, kur esmu visvairāk vajadzīgs un kur varu dot vislielāko ieguldījumu.",
     "b_h_hobbies": "Mani trīs galvenie hobiji",

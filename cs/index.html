@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" style="--print-font-size:8.6pt">
 
 <head>
 
@@ -44,7 +44,10 @@
     <meta property="og:title" content="Mustafa Tufan - Senior softwarový inženýr">
     <meta property="og:description" content="Senior softwarový inženýr s více než 10 lety zkušeností ve fintechu, bankovnictví a pojišťovnictví. Java, Kotlin, Python, Spring Boot.">
     <meta property="og:url" content="https://mustafatufan.de/cs/">
-    <meta property="og:image" content="https://mustafatufan.de/images/me.jpeg">
+    <meta property="og:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="mustafatufan.de in white on navy">
     <meta property="og:site_name" content="Mustafa Tufan">
     <meta property="og:locale" content="cs_CZ">
 
@@ -53,14 +56,14 @@
     <meta name="twitter:site" content="@_mustafatufan">
     <meta name="twitter:title" content="Mustafa Tufan - Senior softwarový inženýr">
     <meta name="twitter:description" content="Senior softwarový inženýr s více než 10 lety zkušeností ve fintechu, bankovnictví a pojišťovnictví. Java, Kotlin, Python, Spring Boot.">
-    <meta name="twitter:image" content="https://mustafatufan.de/images/me.jpeg">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/fontawesome.css" rel="stylesheet">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/brands.css" rel="stylesheet">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/solid.css" rel="stylesheet">
+    <meta name="twitter:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <link rel="preload" href="../fonts/Poppins-Regular-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/Poppins-Medium-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="icon" type="image/png" href="../images/icon.png"/>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
     <title>Mustafa Tufan - Senior softwarový inženýr | Životopis</title>
 
     <!-- Structured Data -->
@@ -120,100 +123,90 @@
 </head>
 
 <body>
-<div class="container content-width">
+<div class="page">
 
-    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 py-2 mb-4 border-bottom d-print-none">
-        <div class="d-flex align-items-center gap-2 flex-wrap">
-            <a class="btn btn-sm btn-primary border border-dark" href="../pdf/Mustafa_Tufan_CV_CS.pdf">
-                <i class="fas fa-file-pdf fa-fw"></i> Stáhnout PDF
-            </a>
-            <a class="btn btn-sm btn-outline-secondary border border-dark" href="beyond.html">
-                <i class="fas fa-user fa-fw"></i> Víc než životopis
-            </a>
-            <small class="text-success d-none d-lg-inline ms-1">
-                <i class="fas fa-tree fa-fw"></i> Než začnete tisknout, myslete prosím na životní prostředí.
-            </small>
+    <nav class="mt-toolbar">
+        <div class="mt-toolbar-group">
+            <a class="mt-btn mt-btn-primary" href="../pdf/Mustafa_Tufan_CV_CS.pdf"><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1V15.08M6.28 9.36L12 15.08L17.72 9.36" stroke-linejoin="round"/><path d="M1 16.84V23H23V16.84" stroke-linejoin="round"/></svg>Stáhnout PDF</a>
+            <a class="mt-btn" href="beyond.html">Víc než životopis</a>
+            <span class="mt-note eco-note">Než začnete tisknout, myslete prosím na životní prostředí.</span>
         </div>
-        <div class="d-flex gap-1 ms-auto">
-            <a href="../" class="btn btn-sm btn-outline-secondary border border-dark" style="width:70px" lang="de" hreflang="de">🇩🇪 DE</a>
-            <a href="../en/" class="btn btn-sm btn-outline-secondary border border-dark" style="width:70px" lang="en" hreflang="en">🇬🇧 EN</a>
-            <div class="dropdown">
-                <button class="btn btn-sm btn-dark dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Další jazyky">🇨🇿 CS</button>
-                <ul class="dropdown-menu dropdown-menu-end lang-menu">
-                    <li><a class="dropdown-item" href="../es/" lang="es" hreflang="es">🇪🇸 Español</a></li>
-                    <li><a class="dropdown-item" href="../fr/" lang="fr" hreflang="fr">🇫🇷 Français</a></li>
-                    <li><a class="dropdown-item" href="../pt/" lang="pt" hreflang="pt">🇵🇹 Português</a></li>
-                    <li><a class="dropdown-item" href="../tr/" lang="tr" hreflang="tr">🇹🇷 Türkçe</a></li>
-                    <li><a class="dropdown-item" href="../it/" lang="it" hreflang="it">🇮🇹 Italiano</a></li>
-                    <li><a class="dropdown-item" href="../pl/" lang="pl" hreflang="pl">🇵🇱 Polski</a></li>
-                    <li><a class="dropdown-item" href="../nl/" lang="nl" hreflang="nl">🇳🇱 Nederlands</a></li>
-                    <li><a class="dropdown-item" href="../ro/" lang="ro" hreflang="ro">🇷🇴 Română</a></li>
-                    <li><a class="dropdown-item" href="../el/" lang="el" hreflang="el">🇬🇷 Ελληνικά</a></li>
-                    <li><a class="dropdown-item" href="../hu/" lang="hu" hreflang="hu">🇭🇺 Magyar</a></li>
-                    <li><a class="dropdown-item active" aria-current="page" href="./" lang="cs" hreflang="cs">🇨🇿 Čeština</a></li>
-                    <li><a class="dropdown-item" href="../sv/" lang="sv" hreflang="sv">🇸🇪 Svenska</a></li>
-                    <li><a class="dropdown-item" href="../bg/" lang="bg" hreflang="bg">🇧🇬 Български</a></li>
-                    <li><a class="dropdown-item" href="../da/" lang="da" hreflang="da">🇩🇰 Dansk</a></li>
-                    <li><a class="dropdown-item" href="../fi/" lang="fi" hreflang="fi">🇫🇮 Suomi</a></li>
-                    <li><a class="dropdown-item" href="../sk/" lang="sk" hreflang="sk">🇸🇰 Slovenčina</a></li>
-                    <li><a class="dropdown-item" href="../hr/" lang="hr" hreflang="hr">🇭🇷 Hrvatski</a></li>
-                    <li><a class="dropdown-item" href="../lt/" lang="lt" hreflang="lt">🇱🇹 Lietuvių</a></li>
-                    <li><a class="dropdown-item" href="../sl/" lang="sl" hreflang="sl">🇸🇮 Slovenščina</a></li>
-                    <li><a class="dropdown-item" href="../lv/" lang="lv" hreflang="lv">🇱🇻 Latviešu</a></li>
-                    <li><a class="dropdown-item" href="../et/" lang="et" hreflang="et">🇪🇪 Eesti</a></li>
-                    <li><a class="dropdown-item" href="../ga/" lang="ga" hreflang="ga">🇮🇪 Gaeilge</a></li>
-                    <li><a class="dropdown-item" href="../mt/" lang="mt" hreflang="mt">🇲🇹 Malti</a></li>
+        <div class="mt-toolbar-group lang-switch">
+            <a class="mt-btn" href="../" lang="de" hreflang="de" title="Deutsch"><span>DE<span aria-hidden="true"> · 🇩🇪</span></span></a>
+            <a class="mt-btn" href="../en/" lang="en" hreflang="en" title="English"><span>EN<span aria-hidden="true"> · 🇬🇧</span></span></a>
+            <a class="mt-btn" href="./" lang="cs" hreflang="cs" title="Čeština" aria-current="true"><span>CS<span aria-hidden="true"> · 🇨🇿</span></span></a>
+            <details class="lang-more">
+                <summary class="mt-btn" aria-label="Další jazyky">+22</summary>
+                <ul class="lang-menu">
+                    <li><a href="../es/" lang="es" hreflang="es"><span class="lang-code"><span class="lang-letters">ES</span><span aria-hidden="true"> · 🇪🇸</span></span>Español</a></li>
+                    <li><a href="../fr/" lang="fr" hreflang="fr"><span class="lang-code"><span class="lang-letters">FR</span><span aria-hidden="true"> · 🇫🇷</span></span>Français</a></li>
+                    <li><a href="../pt/" lang="pt" hreflang="pt"><span class="lang-code"><span class="lang-letters">PT</span><span aria-hidden="true"> · 🇵🇹</span></span>Português</a></li>
+                    <li><a href="../tr/" lang="tr" hreflang="tr"><span class="lang-code"><span class="lang-letters">TR</span><span aria-hidden="true"> · 🇹🇷</span></span>Türkçe</a></li>
+                    <li><a href="../it/" lang="it" hreflang="it"><span class="lang-code"><span class="lang-letters">IT</span><span aria-hidden="true"> · 🇮🇹</span></span>Italiano</a></li>
+                    <li><a href="../pl/" lang="pl" hreflang="pl"><span class="lang-code"><span class="lang-letters">PL</span><span aria-hidden="true"> · 🇵🇱</span></span>Polski</a></li>
+                    <li><a href="../nl/" lang="nl" hreflang="nl"><span class="lang-code"><span class="lang-letters">NL</span><span aria-hidden="true"> · 🇳🇱</span></span>Nederlands</a></li>
+                    <li><a href="../ro/" lang="ro" hreflang="ro"><span class="lang-code"><span class="lang-letters">RO</span><span aria-hidden="true"> · 🇷🇴</span></span>Română</a></li>
+                    <li><a href="../el/" lang="el" hreflang="el"><span class="lang-code"><span class="lang-letters">EL</span><span aria-hidden="true"> · 🇬🇷</span></span>Ελληνικά</a></li>
+                    <li><a href="../hu/" lang="hu" hreflang="hu"><span class="lang-code"><span class="lang-letters">HU</span><span aria-hidden="true"> · 🇭🇺</span></span>Magyar</a></li>
+                    <li><a href="../sv/" lang="sv" hreflang="sv"><span class="lang-code"><span class="lang-letters">SV</span><span aria-hidden="true"> · 🇸🇪</span></span>Svenska</a></li>
+                    <li><a href="../bg/" lang="bg" hreflang="bg"><span class="lang-code"><span class="lang-letters">BG</span><span aria-hidden="true"> · 🇧🇬</span></span>Български</a></li>
+                    <li><a href="../da/" lang="da" hreflang="da"><span class="lang-code"><span class="lang-letters">DA</span><span aria-hidden="true"> · 🇩🇰</span></span>Dansk</a></li>
+                    <li><a href="../fi/" lang="fi" hreflang="fi"><span class="lang-code"><span class="lang-letters">FI</span><span aria-hidden="true"> · 🇫🇮</span></span>Suomi</a></li>
+                    <li><a href="../sk/" lang="sk" hreflang="sk"><span class="lang-code"><span class="lang-letters">SK</span><span aria-hidden="true"> · 🇸🇰</span></span>Slovenčina</a></li>
+                    <li><a href="../hr/" lang="hr" hreflang="hr"><span class="lang-code"><span class="lang-letters">HR</span><span aria-hidden="true"> · 🇭🇷</span></span>Hrvatski</a></li>
+                    <li><a href="../lt/" lang="lt" hreflang="lt"><span class="lang-code"><span class="lang-letters">LT</span><span aria-hidden="true"> · 🇱🇹</span></span>Lietuvių</a></li>
+                    <li><a href="../sl/" lang="sl" hreflang="sl"><span class="lang-code"><span class="lang-letters">SL</span><span aria-hidden="true"> · 🇸🇮</span></span>Slovenščina</a></li>
+                    <li><a href="../lv/" lang="lv" hreflang="lv"><span class="lang-code"><span class="lang-letters">LV</span><span aria-hidden="true"> · 🇱🇻</span></span>Latviešu</a></li>
+                    <li><a href="../et/" lang="et" hreflang="et"><span class="lang-code"><span class="lang-letters">ET</span><span aria-hidden="true"> · 🇪🇪</span></span>Eesti</a></li>
+                    <li><a href="../ga/" lang="ga" hreflang="ga"><span class="lang-code"><span class="lang-letters">GA</span><span aria-hidden="true"> · 🇮🇪</span></span>Gaeilge</a></li>
+                    <li><a href="../mt/" lang="mt" hreflang="mt"><span class="lang-code"><span class="lang-letters">MT</span><span aria-hidden="true"> · 🇲🇹</span></span>Malti</a></li>
                 </ul>
-            </div>
+            </details>
         </div>
-    </div>
+    </nav>
 
     <main class="resume">
 
-        <header class="resume-header">
+        <header class="resume-header mt-header">
             <div class="header-text">
-            <div class="name-row">
-                <h1 class="resume-name">Mustafa Tufan</h1>
-                <div class="social d-print-none">
-                    <a href="https://www.linkedin.com/in/mustafatufan" aria-label="LinkedIn"><i class="fab fa-linkedin fa-fw h4 text-dark"></i></a>
-                    <a href="https://github.com/mustafatufan" aria-label="GitHub"><i class="fab fa-github fa-fw h4 text-dark"></i></a>
-                    <a href="https://x.com/_mustafatufan/all" aria-label="X"><i class="fab fa-x-twitter fa-fw h4 text-dark"></i></a>
-                    <a href="https://gitlab.com/mustafatufan" aria-label="GitLab"><i class="fab fa-gitlab fa-fw h4 text-dark"></i></a>
-                    <a href="https://hub.docker.com/u/mustafatufan" aria-label="Docker Hub"><i class="fab fa-docker fa-fw h4 text-dark"></i></a>
-                    <a href="https://www.hackerrank.com/mustafatufan" aria-label="HackerRank"><i class="fab fa-hackerrank fa-fw h4 text-dark"></i></a>
-                    <a href="https://medium.com/@mustafatufan" aria-label="Medium"><i class="fab fa-medium fa-fw h4 text-dark"></i></a>
-                    <span class="social-handle font-monospace">/mustafatufan</span>
+                <div class="mt-nameblock">
+                    <h1 class="resume-name mt-name">Mustafa Tufan</h1>
+                    <p class="headline mt-title"><span class="title-part">Senior softwarový inženýr |</span> <span class="title-part">Backend a full stack vývojář</span><br><span class="title-part">Java, Kotlin, Spring Boot, Python, SQL |</span> <span class="title-part">Vývoj s podporou AI</span></p>
                 </div>
+                <div class="contact-rows">
+                <ul class="contact mt-contact">
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.62" y="1" width="12.76" height="22" rx="2.64"/><path d="M10.24 19.48H13.76"/></svg><a href="tel:+4916095750531">+49 160 95750531</a></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.08" width="22" height="15.84" rx="1.76" stroke-linejoin="round"/><path d="M2.1 5.84L12 12L21.9 5.84" stroke-linejoin="round"/></svg><a href="mailto:kontakt@mustafatufan.de">kontakt@mustafatufan.de</a></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23L6.27 13.728A7.48 7.48 0 1 1 17.73 13.728Z" stroke-linejoin="round"/><circle cx="12" cy="8.92" r="2.64"/></svg><span>47057 Duisburg, Německo</span></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><ellipse cx="12" cy="12" rx="4.4" ry="11"/><path d="M1 12H23"/></svg><a href="https://mustafatufan.de/cs/">mustafatufan.de/cs</a></li>
+                </ul>
+                <ul class="contact mt-contact contact-print">
+                    <li><a href="https://www.linkedin.com/in/mustafatufan">linkedin.com/in/mustafatufan</a></li>
+                    <li><a href="https://github.com/mustafatufan">github.com/mustafatufan</a></li>
+                </ul>
+                </div>
+                <p class="social no-print">
+                    <a href="https://www.linkedin.com/in/mustafatufan">LinkedIn</a>
+                    <a href="https://github.com/mustafatufan">GitHub</a>
+                    <a href="https://www.hackerrank.com/mustafatufan">HackerRank</a>
+                    <a href="https://medium.com/@mustafatufan">Medium</a>
+                    <span class="social-handle">/mustafatufan</span>
+                </p>
+                <p class="status"><b>Pracovní povolení v Německu:</b> Chancenkarte (karta příležitostí), vízový sponzoring není potřeba</p>
+                <p class="status"><b>Dostupnost:</b> ihned, práce na místě, hybridně nebo na dálku</p>
             </div>
-            <p class="headline">Senior softwarový inženýr | Backend a full stack vývojář | Java, Kotlin, Spring Boot, Python</p>
-            <ul class="contact">
-                <li><i class="fas fa-home fa-fw" aria-hidden="true"></i>47057 Duisburg, Německo</li>
-                <li><i class="fas fa-phone fa-fw" aria-hidden="true"></i><a href="tel:+4916095750531">+49 160 95750531</a></li>
-                <li><i class="fas fa-envelope fa-fw" aria-hidden="true"></i><a href="mailto:kontakt@mustafatufan.de">kontakt@mustafatufan.de</a></li>
-            </ul>
-            <ul class="contact d-none d-print-flex">
-                <li><a href="https://www.linkedin.com/in/mustafatufan">linkedin.com/in/mustafatufan</a></li>
-                <li><a href="https://github.com/mustafatufan">github.com/mustafatufan</a></li>
-                <li><a href="https://mustafatufan.de/cs/">mustafatufan.de/cs</a></li>
-            </ul>
-            <p class="status"><b>Pracovní povolení v Německu:</b> Chancenkarte (karta příležitostí), vízový sponzoring není potřeba</p>
-            <p class="status"><b>Dostupnost:</b> ihned, práce na místě, hybridně nebo na dálku</p>
-            </div>
-            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo-print d-none d-print-block">
+            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo mt-photo" width="190" height="190">
         </header>
 
-        <section class="summary-row">
-            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo d-print-none">
-            <div class="summary-text">
-                <h2>Profil</h2>
-                <p class="text-justify">
-                    Senior softwarový inženýr s více než 10 lety zkušeností jako backend vývojář v Javě a Kotlinu a full stack inženýr ve fintechu, bankovnictví, pojišťovnictví a kryptoměnách, s magisterským titulem z financí. Hlavní technologie: Java, Kotlin, Python, Spring Boot a SQL. V Allianz jsem dodal regulatorní projekty penzijního spoření a ochrany dat, ve start-upu pro investice do kryptoměn jsem pracoval zároveň jako softwarový inženýr a jediný datový analytik a udržoval jsem obchodní systém napojený na burzu Borsa Istanbul. Vyvíjím a provozuji vlastní projekty v produkci, mimo jiné SoloChance.org s více než 5 miliony požadavků měsíčně a 40 000 unikátními uživateli. Denně používám vývoj s podporou AI (Claude Code, GitHub Copilot, Gemini, ChatGPT) a výsledky vždy ověřuji v oficiální dokumentaci.
-                </p>
-            </div>
+        <section>
+            <h2 class="mt-heading">Profil</h2>
+            <p>
+                Senior softwarový inženýr s více než 10 lety zkušeností jako backend vývojář v Javě a Kotlinu a full stack inženýr ve fintechu, bankovnictví, pojišťovnictví a kryptoměnách, s magisterským titulem z financí. Hlavní technologie: Java, Kotlin, Python, Spring Boot a SQL. V Allianz jsem realizoval regulatorní projekty penzijního spoření a ochrany dat, ve start-upu pro investice do kryptoměn jsem pracoval zároveň jako softwarový inženýr a jediný datový analytik a udržoval jsem obchodní systém napojený na burzu Borsa Istanbul. Vyvíjím a provozuji vlastní projekty v produkci, mimo jiné SoloChance.org s více než 5 miliony požadavků měsíčně a 40 000 unikátními uživateli. Denně používám vývoj s podporou AI (Claude Code, GitHub Copilot, Gemini, ChatGPT) a výsledky vždy ověřuji v oficiální dokumentaci.
+            </p>
         </section>
 
         <section>
-            <h2>Dovednosti</h2>
+            <h2 class="mt-heading">Dovednosti</h2>
             <ul class="skills">
                 <li><b>Programovací jazyky:</b> Java, Kotlin, Python, SQL, PL/SQL, TypeScript, JavaScript, Dart, C/C++</li>
                 <li><b>Backend:</b> Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, Microservices, WebSocket, Multithreading</li>
@@ -229,248 +222,239 @@
         </section>
 
         <section>
-            <h2>Pracovní zkušenosti <small class="text-muted d-print-none">(10+ let)</small></h2>
+            <h2 class="mt-heading">Pracovní zkušenosti <span class="no-print">(10+ let)</span></h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Senior softwarový inženýr</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">02/2023 - 08/2026 <span class="entry-duration">(3 roky 6 měsíců)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Senior softwarový inženýr</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">02/2023 - 08/2026 <span class="entry-duration mt-entry-duration">(3 roky 6 měsíců)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.allianz.com" class="fw-bold">Allianz</a>, <span class="text-muted">Izmir, Turecko</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.allianz.com">Allianz</a>, <span>Izmir, Turecko</span></p>
+                <ul>
                     <li>Vývoj a údržba backendových služeb pro produkty soukromého penzijního spoření a pojištění v Javě, Spring Bootu, JPA, Hibernate a PL/SQL ve scrumovém týmu.</li>
-                    <li>Dodání Test Data Management (TDM), velkého projektu ochrany dat vyžadovaného zákonem KVKK (turecká obdoba GDPR): maskování a anonymizace všech produkčních dat na všech testovacích serverech v koordinaci se všemi odděleními společnosti.</li>
-                    <li>Dodání Temlik, regulatorního byznys procesu, který klientům soukromého penzijního spoření umožňuje použít naspořené prostředky jako zástavu na úvěrových trzích.</li>
-                    <li>Dodání Kısmen Ödeme (částečná výplata), regulatorního byznys procesu, který klientům soukromého penzijního spoření umožňuje částečný výběr prostředků.</li>
+                    <li>Realizace Test Data Management (TDM), velkého projektu ochrany dat vyžadovaného zákonem KVKK (turecká obdoba GDPR): maskování a anonymizace všech produkčních dat na všech testovacích serverech v koordinaci se všemi odděleními společnosti.</li>
+                    <li>Realizace Temlik, regulatorního byznys procesu, který klientům soukromého penzijního spoření umožňuje použít naspořené prostředky jako zástavu na úvěrových trzích.</li>
+                    <li>Realizace Kısmen Ödeme (částečná výplata), regulatorního byznys procesu, který klientům soukromého penzijního spoření umožňuje částečný výběr prostředků.</li>
                     <li>Centralizace služeb pro souhlasy s komunikací, které byly roztroušené v několika projektech.</li>
                 </ul>
-                <p class="entry-tech"><b>Obor a technologie:</b> Pojišťovnictví, Penzijní spoření, Ochrana dat, Java, Spring Boot, JPA, Hibernate, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence</p>
+                <p class="entry-tech mt-entry-tech"><b>Obor a technologie:</b> Pojišťovnictví, Penzijní spoření, Ochrana dat, Java, Spring Boot, JPA, Hibernate, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Softwarový inženýr &amp; datový analytik</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">09/2019 - 12/2022 <span class="entry-duration">(3 roky 4 měsíce)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Softwarový inženýr &amp; datový analytik</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">09/2019 - 12/2022 <span class="entry-duration mt-entry-duration">(3 roky 4 měsíce)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.changeinvest.com/" class="fw-bold">Change</a>, <span class="text-muted">Tallinn, Estonsko</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.changeinvest.com/">Change</a>, <span>Tallinn, Estonsko</span></p>
+                <ul>
                     <li>Backendový (Kotlin, mikroslužby ve Spring Bootu) a frontendový (Flutter) vývoj mnoha klíčových a nejpoužívanějších funkcí aplikace pro investování do kryptoměn, například upozornění na portfolio a ceny, grafů portfolia a výkonnosti a sekce zpráv.</li>
                     <li>Integrace plateb kreditní kartou EveryPay, krypto debetní karty Visa od Contis a trackingu v Customer.io a Mixpanelu.</li>
                     <li>Vedle inženýrské role jediný datový analytik ve firmě: úplná znalost produktové databáze, automatizované reporty a vizualizace a prezentace výsledků produktovým týmům a vrcholovému vedení.</li>
                     <li>Dotazy a reporty pro odhalování podvodů, které odkryly několik podvodů v pěticiferné výši a jeden v šesticiferné.</li>
                 </ul>
-                <p class="entry-tech"><b>Obor a technologie:</b> Fintech, Kryptoměny, Kotlin, Dart, TypeScript, Python, Spring Boot, Gradle, Flutter, RESTful API, Microservices, BLoC, PostgreSQL, Redshift, TDD, Code Review, Scrum, Agile, Git, Docker, Sentry, Customer.io API, Mixpanel API, Metabase, Airflow</p>
-                <p class="entry-note d-print-none">
-                    Vytvoření <a href="https://www.youtube.com/watch?v=4i90WbdHafo">videoprodukce</a> pro firmu včetně natáčení a střihu v prvních dnech pandemie COVID-19.
+                <p class="entry-tech mt-entry-tech"><b>Obor a technologie:</b> Fintech, Kryptoměny, Kotlin, Dart, TypeScript, Python, Spring Boot, Gradle, Flutter, RESTful API, Microservices, BLoC, PostgreSQL, Redshift, TDD, Code Review, Scrum, Agile, Git, Docker, Sentry, Customer.io API, Mixpanel API, Metabase, Airflow</p>
+                <p class="entry-note no-print">
+                    Vytvoření <a class="mt-link" href="https://www.youtube.com/watch?v=4i90WbdHafo">videoprodukce</a> pro firmu včetně natáčení a střihu v prvních dnech pandemie COVID-19.
                 </p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Softwarový inženýr</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">05/2019 - 08/2019 <span class="entry-duration">(4 měsíce)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Softwarový inženýr</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">05/2019 - 08/2019 <span class="entry-duration mt-entry-duration">(4 měsíce)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://avalah.ee" class="fw-bold">Avatud Lahendused</a>, <span class="text-muted">Tartu, Estonsko</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://avalah.ee">Avatud Lahendused</a>, <span>Tartu, Estonsko</span></p>
+                <ul>
                     <li>Vývoj zakázkových modulů Odoo ERP v Pythonu a JavaScriptu pro estonské stavební a výrobní firmy.</li>
                 </ul>
-                <p class="entry-tech"><b>Obor a technologie:</b> ERP, Python, JavaScript, Odoo, PostgreSQL, Kanban, Git, Docker, Sentry</p>
+                <p class="entry-tech mt-entry-tech"><b>Obor a technologie:</b> ERP, Python, JavaScript, Odoo, PostgreSQL, Kanban, Git, Docker, Sentry</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Softwarový inženýr</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">07/2018 - 04/2019 <span class="entry-duration">(10 měsíců)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Softwarový inženýr</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">07/2018 - 04/2019 <span class="entry-duration mt-entry-duration">(10 měsíců)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.allianz.com" class="fw-bold">Allianz</a>, <span class="text-muted">Izmir, Turecko</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.allianz.com">Allianz</a>, <span>Izmir, Turecko</span></p>
+                <ul>
                     <li>Samostatný vývoj Allianz Messenger Client, závislosti, kterou ostatní projekty používají k odesílání SMS a e-mailů.</li>
                     <li>Refaktoring legacy projektů jako člen scrumového týmu.</li>
                 </ul>
-                <p class="entry-tech"><b>Obor a technologie:</b> Pojišťovnictví, Java, Spring Boot, JPA, Hibernate, EJB, Oracle ADF, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence, Oracle WebLogic</p>
+                <p class="entry-tech mt-entry-tech"><b>Obor a technologie:</b> Pojišťovnictví, Java, Spring Boot, JPA, Hibernate, EJB, Oracle ADF, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence, Oracle WebLogic</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Softwarový inženýr</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">03/2016 - 06/2018 <span class="entry-duration">(2 roky 4 měsíce)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Softwarový inženýr</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">03/2016 - 06/2018 <span class="entry-duration mt-entry-duration">(2 roky 4 měsíce)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.infina.com.tr/index_en.html" class="fw-bold">Infina</a>, <span class="text-muted">Istanbul, Turecko</span></p>
-                <ul class="text-justify">
-                    <li>Údržba <a href="https://www.infina.com.tr/infleks-trade-en.html">Infleks Trade</a>, obchodního systému, který v reálném čase odesílá pokyny na burzu Borsa Istanbul.</li>
-                    <li>Vývoj účetních a klientských modulů <a href="https://www.infina.com.tr/infleks-operasyon-en.html">Infleks Operation</a> a <a href="https://www.infina.com.tr/infleks-varlik-en.html">Infleks Wealth Management</a> jako jediný vývojář těchto modulů v týmu a údržba modulů fondů a derivátů.</li>
+                <p class="entry-org mt-entry-org"><a href="https://www.infina.com.tr/index_en.html">Infina</a>, <span>Istanbul, Turecko</span></p>
+                <ul>
+                    <li>Údržba <a class="mt-link" href="https://www.infina.com.tr/infleks-trade-en.html">Infleks Trade</a>, obchodního systému, který v reálném čase odesílá pokyny na burzu Borsa Istanbul.</li>
+                    <li>Vývoj účetních a klientských modulů <a class="mt-link" href="https://www.infina.com.tr/infleks-operasyon-en.html">Infleks Operation</a> a <a class="mt-link" href="https://www.infina.com.tr/infleks-varlik-en.html">Infleks Wealth Management</a> jako jediný vývojář těchto modulů v týmu a údržba modulů fondů a derivátů.</li>
                 </ul>
-                <p class="entry-tech"><b>Obor a technologie:</b> Fintech, Burza, Investiční bankovnictví, Java, Spring Boot, JSP, JSF, PrimeFaces, JasperReports, Eclipse Rich Client Platform, JUnit, SAX Parser, Apache Maven, Apache Ant, Multithreading, SOAP, Sybase, MSSQL, PL/SQL, Oracle TimesTen, Scrum, Agile, Kanban, Git, CVS, Hudson, Jenkins, CI/CD, Apache Tomcat, WildFly</p>
-                <p class="entry-note d-print-none">
-                    Vítěz interní soutěže o nový firemní slogan, který nahradil slogan používaný od roku 2004 sloganem <i>Innovation for Finance</i>
+                <p class="entry-tech mt-entry-tech"><b>Obor a technologie:</b> Fintech, Burza, Investiční bankovnictví, Java, Spring Boot, JSP, JSF, PrimeFaces, JasperReports, Eclipse Rich Client Platform, JUnit, SAX Parser, Apache Maven, Apache Ant, Multithreading, SOAP, Sybase, MSSQL, PL/SQL, Oracle TimesTen, Scrum, Agile, Kanban, Git, CVS, Hudson, Jenkins, CI/CD, Apache Tomcat, WildFly</p>
+                <p class="entry-note no-print">
+                    Vítěz interní soutěže o nový firemní slogan: <i>Innovation for Finance</i> nahradil slogan používaný od roku 2004.
                 </p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Stáže v softwarovém inženýrství</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2012 - 2015</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Stáže v softwarovém inženýrství</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2012 - 2015</p>
                 </div>
-                <p class="entry-org"><b>Emeltek</b>, <a href="http://www.netix.com.tr" class="fw-bold">Netix</a>, <a href="https://dreamharvesters.com" class="fw-bold">Dream Harvesters</a></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><b>Emeltek</b>, <a href="http://www.netix.com.tr">Netix</a>, <a href="https://dreamharvesters.com">Dream Harvesters</a></p>
+                <ul>
                     <li>Vývoj a vydání aplikací pro Android, mobilních her a vývojářských nástrojů během několika stáží.</li>
                 </ul>
             </article>
         </section>
 
         <section>
-            <h2>Osobní projekty</h2>
+            <h2 class="mt-heading">Osobní projekty</h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://SoloChance.org">SoloChance.org</a><span class="entry-what">, kalkulačka šancí při solo těžbě</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2024 - dosud <span class="entry-duration">(v produkci)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://SoloChance.org">SoloChance.org</a><span class="entry-what mt-entry-what">, kalkulačka šancí při solo těžbě</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2024 - dosud <span class="entry-duration mt-entry-duration">(v produkci)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Počítá šance solo těžby pro těžaře kryptoměn přes uživatelsky přívětivý frontend a veřejné REST API, s více než 5 miliony požadavků měsíčně a 40 000 unikátními uživateli.</li>
-                    <li>Nejoblíbenější nástroj mezi domácími a hobby těžaři pro výpočet šancí vůči aktuálnímu hashrate sítě a možných výnosů, zmiňovaný ve <a href="https://www.youtube.com/results?search_query=%22solochance.org%22">stovkách videí na YouTube</a>.</li>
+                    <li>Nejoblíbenější nástroj mezi domácími a hobby těžaři pro výpočet šancí vůči aktuálnímu hashrate sítě a možných výnosů, zmiňovaný ve <a class="mt-link" href="https://www.youtube.com/results?search_query=%22solochance.org%22">stovkách videí na YouTube</a>.</li>
                 </ul>
-                <p class="entry-tech"><b>Technologie:</b> Java 17, Spring Boot, RESTful API, HTML, CSS, JavaScript, Docker, DigitalOcean</p>
+                <p class="entry-tech mt-entry-tech"><b>Technologie:</b> Java 17, Spring Boot, RESTful API, HTML, CSS, JavaScript, Docker, DigitalOcean</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://bch.ee">bch.ee Parasite Pool</a> &amp; <a href="https://bitcoincash.ee">bitcoincash.ee Pool</a><span class="entry-what">, těžební pooly Bitcoin Cash</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2026 - dosud <span class="entry-duration">(v produkci)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://bch.ee">bch.ee Parasite Pool</a> &amp; <a href="https://bitcoincash.ee">bitcoincash.ee Pool</a><span class="entry-what mt-entry-what">, těžební pooly Bitcoin Cash</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2026 - dosud <span class="entry-duration mt-entry-duration">(v produkci)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>bch.ee Parasite Pool odměňuje nálezce bloku bonusem 1 BCH nad rámec proporcionálních výplat a podporuje jakýkoli hardware SHA-256 s účtováním sharů za celé kolo.</li>
                     <li>bitcoincash.ee Pool je první gamifikovaný krypto těžební pool na světě, který našel blok: shary soutěží v živém žebříčku Best 13, 13 sharů s nejvyšší obtížností si rozdělí odměnu a všechny výplaty probíhají bez nutnosti důvěry (trustless) přímo v coinbase transakci daného bloku.</li>
                     <li>Pooly dohromady našly 17 bloků BCH a rozdělily více než 53 BCH (zhruba 10 000 EUR k listopadu 2026) aktivní komunitě více než 100 uživatelů.</li>
                     <li>Postaveno na open source těžebním softwaru v C/C++, tedy na stacku, který jsem si osvojil bez předchozích zkušeností a rychle dostal do produkce, včetně produktových a obchodních rozhodnutí vedle těch inženýrských.</li>
                 </ul>
-                <p class="entry-tech"><b>Technologie:</b> C/C++, Java 21, Spring Boot, PostgreSQL, Flyway, Docker, Linux, Nginx, DigitalOcean</p>
+                <p class="entry-tech mt-entry-tech"><b>Technologie:</b> C/C++, Java 21, Spring Boot, PostgreSQL, Flyway, Docker, Linux, Nginx, DigitalOcean</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://testnetcasino.com">TestnetCasino.com</a><span class="entry-what">, Testnet4 faucet ve stylu kasina bez skutečných peněz</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2026 - dosud <span class="entry-duration">(v produkci)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://testnetcasino.com">TestnetCasino.com</a><span class="entry-what mt-entry-what">, Testnet4 faucet ve stylu kasina bez skutečných peněz</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2026 - dosud <span class="entry-duration mt-entry-duration">(v produkci)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Faucet pro Testnet4 mince Bitcoinu a Bitcoin Cash pojatý jako kasino se šesti výherními automaty, živým ruletovým stolem a dvěma pokerovými stoly No-Limit Texas Hold'em. Bez skutečných peněz a bez vkladů.</li>
                     <li>Hry provably fair se zveřejněnými hashi seedů, které si může kdokoli ověřit, podvojná účetní kniha, přihlášení pomocí passkey a peněženky, ruleta a poker v reálném čase přes WebSocket a izolovaná služba pro výběry chráněná kill switchem.</li>
                 </ul>
-                <p class="entry-tech"><b>Technologie:</b> Java 21, Spring Boot, Spring Security, WebSocket, PixiJS, PostgreSQL, Testcontainers, Docker, DigitalOcean, Cloudflare</p>
+                <p class="entry-tech mt-entry-tech"><b>Technologie:</b> Java 21, Spring Boot, Spring Security, WebSocket, PixiJS, PostgreSQL, Testcontainers, Docker, DigitalOcean, Cloudflare</p>
             </article>
         </section>
 
         <section>
-            <h2>Vzdělání</h2>
+            <h2 class="mt-heading">Vzdělání</h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Magisterský titul (M.S.), Kapitálové trhy a burza</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2017 - 2019</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Magisterský titul (M.S.), Kapitálové trhy a burza</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2017 - 2019</p>
                 </div>
-                <p class="entry-org"><a href="https://www.marmara.edu.tr/en" class="fw-bold">Marmarská univerzita</a>, <span class="text-muted">Istanbul, Turecko</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.marmara.edu.tr/en">Marmarská univerzita</a>, <span>Istanbul, Turecko</span></p>
+                <ul>
                     <li>Předměty: právo kapitálového trhu, finanční ekonometrie, finanční matematika, investiční analýza a správa portfolia, trhy derivátů a řízení rizik, finanční trhy a instituce, účetnictví a finanční výkaznictví.</li>
-                    <li class="small">
-                        <span class="text-muted">Uznání v Německu:</span>
-                        <a href="https://mustafatufan.de/pdf/Anabin_Marmara_University_Master_Capital_Markets_Stock_Exchange.pdf">rovnocennost podle Anabin</a> je k dispozici.
+                    <li class="entry-extra">
+                        <span class="label">Uznání v Německu:</span>
+                        <a class="mt-link" href="https://mustafatufan.de/pdf/Anabin_Marmara_University_Master_Capital_Markets_Stock_Exchange.pdf">rovnocennost podle Anabin</a> je k dispozici.
                     </li>
                 </ul>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Bakalářský titul (B.S.), Softwarové inženýrství</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2010 - 2015</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Bakalářský titul (B.S.), Softwarové inženýrství</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2010 - 2015</p>
                 </div>
-                <p class="entry-org"><a href="http://www.firat.edu.tr/en" class="fw-bold">Univerzita Fırat</a>, <span class="text-muted">Elazig, Turecko</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="http://www.firat.edu.tr/en">Univerzita Fırat</a>, <span>Elazig, Turecko</span></p>
+                <ul>
                     <li>Předměty: algoritmy a datové struktury, objektově orientované programování, systémy řízení databází, operační systémy, návrh a architektura softwaru, webové programování, informační bezpečnost, síťové systémy, statistika a pravděpodobnost, umělá inteligence. Součástí byly dvě povinné stáže a rozšířený program odborné praxe na pracovišti.</li>
-                    <li class="small">
-                        <span class="text-muted">Uznání v Německu:</span>
+                    <li class="entry-extra">
+                        <span class="label">Uznání v Německu:</span>
                         rovnocennost ZAB byla získána a lze ji na požádání doložit.
                     </li>
-                    <li class="small">
-                        <span class="text-muted">Organizátor a účastník akce</span>
+                    <li class="entry-extra">
+                        <span class="label">Organizátor a účastník akce</span>
                         Global Game Jam Elazig:
-                        <a href="http://web.archive.org/web/20160424200215/http://archive.globalgamejam.org/sites/2012/ggj-elazig">2012</a>,
-                        <a href="http://web.archive.org/web/20201130083655/http://2013.globalgamejam.org/sites/2013/ggj-elazig">2013</a>,
-                        <a href="https://globalgamejam.org/2014/jam-sites/ggj-elazig">2014</a>
+                        <a class="mt-link" href="http://web.archive.org/web/20160424200215/http://archive.globalgamejam.org/sites/2012/ggj-elazig">2012</a>,
+                        <a class="mt-link" href="http://web.archive.org/web/20201130083655/http://2013.globalgamejam.org/sites/2013/ggj-elazig">2013</a>,
+                        <a class="mt-link" href="https://globalgamejam.org/2014/jam-sites/ggj-elazig">2014</a>
                     </li>
-                    <li class="small">
-                        <span class="text-muted">Odborná publikace o Androidu v turečtině:</span>
-                        <a href="https://www.researchgate.net/publication/358738737_Acik_kaynak_mobil_isletim_sistemi_Android_Isletim_Sistemi">FEEB 2011, Açık kaynak mobil işletim sistemi: Android İşletim Sistemi</a>
+                    <li class="entry-extra">
+                        <span class="label">Odborná publikace o Androidu v turečtině:</span>
+                        <a class="mt-link" href="https://www.researchgate.net/publication/358738737_Acik_kaynak_mobil_isletim_sistemi_Android_Isletim_Sistemi">FEEB 2011, Açık kaynak mobil işletim sistemi: Android İşletim Sistemi</a>
                     </li>
                 </ul>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Informační technologie, programování databází</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2006 - 2010</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Informační technologie, programování databází</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2006 - 2010</p>
                 </div>
-                <p class="entry-org"><b>Anatolská technická střední škola Gaziemir</b>, <span class="text-muted">Izmir, Turecko</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><b>Anatolská technická střední škola Gaziemir</b>, <span>Izmir, Turecko</span></p>
+                <ul>
                     <li>Čtyřletý program střední odborné technické školy se zaměřením na programování databází.</li>
-                    <li class="small">
-                        <span class="text-muted">215. místo mezi více než 10 000 studenty IT v celostátních přijímacích zkouškách na vysoké školy v Turecku.</span>
+                    <li class="entry-extra">
+                        <span class="label">215. místo mezi více než 10 000 studenty IT v celostátních přijímacích zkouškách na vysoké školy v Turecku.</span>
                     </li>
                 </ul>
             </article>
         </section>
 
         <section>
-            <h2>Pracovní povolení a osobní údaje</h2>
-            <ul class="text-justify plain-list">
+            <h2 class="mt-heading">Pracovní povolení a osobní údaje</h2>
+            <ul class="plain-list">
                 <li>Do Německa jsem se přestěhoval v září 2026 na základě Chancenkarte (karty příležitostí). K práci není potřeba vízový sponzoring.</li>
                 <li>Moje němčina je zatím na úrovni začátečníka; mým cílem je dosáhnout B1 do dubna 2027 a B2 do října 2027.</li>
                 <li>Moje plány v Německu jsou dlouhodobé a pevné: jsem rozhodnutý zůstat, pracovat, přispívat, začlenit se, poznat německý způsob života a nakonec získat občanství.</li>
                 <li>Datum narození: 13. listopadu 1992. Řidičský průkaz: skupina B (od roku 2012).</li>
-                <li>Zájmy: solo těžba Bitcoinu, auta, astronomie a věda. Více na <a href="https://mustafatufan.de/cs/beyond.html">mustafatufan.de/cs/beyond.html</a>.</li>
+                <li>Zájmy: solo těžba Bitcoinu, auta, astronomie a věda. Více na <a class="mt-link" href="https://mustafatufan.de/cs/beyond.html">mustafatufan.de/cs/beyond.html</a>.</li>
             </ul>
         </section>
 
-        <section class="d-print-none">
-            <h2>Reference</h2>
-            <p class="plain">Na vyžádání.</p>
+        <section class="no-print">
+            <h2 class="mt-heading">Reference</h2>
+            <p>Na vyžádání.</p>
         </section>
 
-        <section class="d-print-none">
-            <h2>Klíčová slova</h2>
-            <p class="plain text-muted small">10 let zkušeností, Senior, Java vývojář, Full stack vývojář, Backend inženýr, Product Engineer, Data Engineer, Datový analytik, Forward Deployed Engineer</p>
+        <section class="no-print">
+            <h2 class="mt-heading">Klíčová slova</h2>
+            <p class="mt-small">10 let zkušeností, Senior, Java vývojář, Full stack vývojář, Backend inženýr, Product Engineer, Data Engineer, Datový analytik, Forward Deployed Engineer</p>
         </section>
 
     </main>
 
-    <footer class="footer text-center d-print-none mt-4">
-        <div class="container">
-            <img src="../images/icon_domain.svg" alt="Mustafa Tufan" class="rounded img-fluid m-2" data-bs-toggle="tooltip"
-                 data-bs-html="true" data-bs-placement="right"
-                 title="<i class=&quot;fas fa-code fa-fw&quot;></i><span class=&quot;font-monospace&quot;> s </span><i class=&quot;fas fa-heart fa-fw&quot;></i><span class=&quot;font-monospace&quot;> &amp; </span><i class=&quot;fas fa-coffee fa-fw&quot;></i>"
-                 style="max-height:156px; max-width: 156px">
-            <p class="text-muted">Tisknutelný web se životopisem &copy; 2019 - 2026 Mustafa Tufan</p>
-            <a class="github-button" href="https://github.com/mustafatufan/mustafatufan.github.io" data-size="large"
-               aria-label="Star mustafatufan/mustafatufan.github.io on GitHub">Dát hvězdičku na GitHubu</a>
-        </div>
-    </footer>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-<script async defer src="https://buttons.github.io/buttons.js"></script>
-<script src="../js/tooltip.js"></script>
+<footer class="mt-band mt-footer" data-theme="back">
+    <a class="mt-domain" href="./">mustafatufan.de</a>
+    <p>&copy; 2019 - 2026 Mustafa Tufan</p>
+</footer>
+
+<script src="../js/menu.js" defer></script>
 
 </body>
 

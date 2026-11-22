@@ -9,7 +9,7 @@
     "ui_eco": "Nyomtatás előtt kérjük, gondoljon a környezetre.",
     "ui_more_languages": "További nyelvek",
 
-    "headline": "Senior szoftverfejlesztő | Backend és full stack fejlesztő | Java, Kotlin, Spring Boot, Python",
+    "headline": "Senior szoftverfejlesztő | Backend és full stack fejlesztő | Java, Kotlin, Spring Boot, Python, SQL | MI-vel támogatott fejlesztés",
     "country_germany": "Németország",
     "country_turkey": "Törökország",
     "country_estonia": "Észtország",
@@ -73,8 +73,8 @@
     "j2_b1": "Backend (Kotlin, Spring Boot mikroszolgáltatások) és frontend (Flutter) fejlesztés egy kriptobefektetési alkalmazás számos kritikus, leggyakrabban használt funkcióján, például a portfólió- és árfolyamértesítéseken, a portfólió- és teljesítménygrafikonokon és a hírek részen.",
     "j2_b2": "Az EveryPay hitelkártyás fizetés, a Contis kripto Visa betéti kártya, valamint a Customer.io és a Mixpanel követés integrálása.",
     "j2_b3": "A fejlesztői szerep mellett a cég egyetlen adatelemzője: a termékadatbázis teljes ismerete, automatizált riportok, valamint az eredmények vizualizálása és bemutatása a termékcsapatoknak és a felső vezetésnek.",
-    "j2_b4": "Csalásfelderítő lekérdezések és riportok, amelyek több ötszámjegyű és egy hatszámjegyű csalást tártak fel.",
-    "j2_note": "[[video|Videóprodukció]] készítése a cégnek forgatással és vágással együtt, a COVID-19 első napjaiban.",
+    "j2_b4": "Csalásfelderítő lekérdezések és riportok, amelyek több öt számjegyű és egy hat számjegyű csalást tártak fel.",
+    "j2_note": "[[video|Videóprodukció]] készítése a cégnek forgatással és vágással együtt, a COVID-19-járvány kezdetén.",
 
     "j3_b1": "Egyedi Odoo ERP modulok fejlesztése Python és JavaScript nyelven észt építőipari és gyártó cégek számára.",
 
@@ -83,7 +83,7 @@
 
     "j5_b1": "Az [[infleks_trade|Infleks Trade]] karbantartása: kereskedési rendszer, amely valós idejű megbízásokat küld a Borsa Istanbul tőzsdére.",
     "j5_b2": "Az [[infleks_operation|Infleks Operation]] és az [[infleks_wealth|Infleks Wealth Management]] könyvelési és ügyfélmoduljainak fejlesztése a csapatban e modulok egyedüli fejlesztőjeként, valamint a befektetési alapok és a származtatott eszközök moduljainak karbantartása.",
-    "j5_note": "Megnyertem a cég új szlogenjére kiírt belső pályázatot; a 2004 óta használt szlogent az <i>Innovation for Finance</i> váltotta fel",
+    "j5_note": "Megnyertem a cég új szlogenjére kiírt belső pályázatot; a 2004 óta használt szlogent az <i>Innovation for Finance</i> váltotta fel.",
 
     "j6_b1": "Android-alkalmazások, mobiljátékok és fejlesztőeszközök fejlesztése és kiadása több szakmai gyakorlat során.",
 
@@ -140,7 +140,7 @@
     "b_h_basics": "Kezdjük az alapokkal",
     "b_basics": "Tisztelem és örömmel fogadom a sokszínűséget annak minden formájában. Egy kollégában a munkamorál, a kíváncsiság és az együttműködési készség a legfontosabb számomra. Multikulturális csapatokban dolgoztam Isztambulban, Izmirben, Tartuban és Tallinnban, és őszintén élvezem azokat a nézőpontokat, amelyeket a sokszínű környezet hoz magával.",
     "b_h_workplace": "Mit várok a következő munkahelyemtől",
-    "b_workplace": "Olyan stabil munkakörnyezetet keresek, ahol teljesen el tudok köteleződni, és arra összpontosíthatok, hogy kiváló munkát végezzek. A tervem világos: napközben a munkámnak szentelem magam, az estéimet pedig intenzív némettanulásra fordítom. Szeretnék a cégen belül fejlődni, eredményekkel bizalmat kiérdemelni és hosszú távú karriert építeni Németországban. Valóban az lenne számomra az ideális, ha ezt az egész utat az első naptól addig, amíg jogosulttá válok az állampolgárságra (mostantól legalább öt év), egyetlen cégnél járhatnám végig.",
+    "b_workplace": "Olyan stabil munkakörnyezetet keresek, ahol teljesen el tudok köteleződni, és arra összpontosíthatok, hogy kiváló munkát végezzek. A tervem világos: napközben a munkámnak szentelem magam, az estéimet pedig intenzív némettanulásra fordítom. Szeretnék a cégen belül fejlődni, eredményekkel bizalmat kiérdemelni és hosszú távú karriert építeni Németországban. Valóban az lenne számomra az ideális, ha ezt az egész utat az első naptól addig, amíg jogosulttá válok az állampolgárságra (leghamarabb öt év múlva), egyetlen cégnél járhatnám végig.",
     "b_h_work": "Hogyan dolgozom",
     "b_work": "A sztoicizmust gyakorlom a magánéletemben és a munkámban is. Ha valami rosszul sül el, mindent megteszek, hogy helyrehozzam. Ha viszont valami tényleg kívül esik az irányításomon, oda fordítom a figyelmemet, ahol valóban tehetek valamit. Nem mondhatom, hogy korán kelő típus vagy éjjeli bagoly lennék, és nincs erős preferenciám a távmunka vagy az irodai munka mellett. Azt viszont elmondhatom, hogy ott szeretnék lenni, ahol a legnagyobb szükség van rám és ahol a legtöbbet tudom hozzátenni.",
     "b_h_hobbies": "A három legfontosabb hobbim",

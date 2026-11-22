@@ -9,7 +9,7 @@
     "ui_eco": "Prieš spausdindami pagalvokite apie aplinką.",
     "ui_more_languages": "Daugiau kalbų",
 
-    "headline": "Vyresnysis programinės įrangos inžinierius | Backend ir full stack programuotojas | Java, Kotlin, Spring Boot, Python",
+    "headline": "Vyresnysis programinės įrangos inžinierius | Backend ir full stack programuotojas | Java, Kotlin, Spring Boot, Python, SQL | DI padedamas programavimas",
     "country_germany": "Vokietija",
     "country_turkey": "Turkija",
     "country_estonia": "Estija",
@@ -74,7 +74,7 @@
     "j2_b2": "EveryPay mokėjimų kredito kortele, Contis kripto Visa debeto kortelės ir Customer.io bei Mixpanel sekimo integravimas.",
     "j2_b3": "Šalia inžinieriaus pareigų buvau vienintelis įmonės duomenų analitikas: puikiai išmaniau produkto duomenų bazę, rengiau automatizuotas ataskaitas, vizualizavau ir pristačiau rezultatus produkto komandoms ir aukščiausio lygio vadovams.",
     "j2_b4": "Sukčiavimo aptikimo užklausos ir ataskaitos, atskleidusios kelis penkiaženklių sumų sukčiavimo atvejus ir vieną šešiaženklės sumos atvejį.",
-    "j2_note": "Pirmosiomis COVID-19 dienomis įmonei sukūriau [[video|vaizdo įrašą]], įskaitant filmavimą ir montavimą.",
+    "j2_note": "COVID-19 pandemijos pradžioje įmonei sukūriau [[video|vaizdo įrašą]], įskaitant filmavimą ir montavimą.",
 
     "j3_b1": "Pritaikytų Odoo ERP modulių kūrimas Python ir JavaScript kalbomis Estijos statybų ir gamybos įmonėms.",
 
@@ -83,7 +83,7 @@
 
     "j5_b1": "[[infleks_trade|Infleks Trade]] priežiūra: tai prekybos sistema, realiuoju laiku siunčianti pavedimus į Borsa Istanbul biržą.",
     "j5_b2": "[[infleks_operation|Infleks Operation]] ir [[infleks_wealth|Infleks Wealth Management]] apskaitos ir klientų modulių kūrimas (buvau vienintelis šių modulių programuotojas komandoje), taip pat fondų ir išvestinių finansinių priemonių modulių priežiūra.",
-    "j5_note": "Laimėjau vidinį konkursą naujam įmonės šūkiui sukurti; nuo 2004 m. naudotą šūkį pakeitė <i>Innovation for Finance</i>",
+    "j5_note": "Laimėjau vidinį konkursą naujam įmonės šūkiui sukurti; nuo 2004 m. naudotą šūkį pakeitė <i>Innovation for Finance</i>.",
 
     "j6_b1": "Android programėlių, mobiliųjų žaidimų ir programavimo įrankių kūrimas ir publikavimas per kelias praktikas.",
 
@@ -140,7 +140,7 @@
     "b_h_basics": "Pradėkime nuo pagrindų",
     "b_basics": "Gerbiu ir vertinu įvairovę visomis jos formomis. Kolegoje man svarbiausia darbo etika, smalsumas ir noras bendradarbiauti. Dirbau daugiakultūrėse komandose Stambule, Izmire, Tartu ir Taline ir nuoširdžiai džiaugiuosi požiūriais, kuriuos atneša įvairi aplinka.",
     "b_h_workplace": "Ko tikiuosi iš kitos darbovietės",
-    "b_workplace": "Ieškau stabilios darbo aplinkos, kurioje galėčiau visiškai atsiduoti ir susitelkti į puikų darbą. Mano planas aiškus: dieną atsiduoti savo pareigoms, o vakarus skirti intensyviam vokiečių kalbos mokymuisi. Noriu augti įmonėje, pasitikėjimą užsitarnauti rezultatais ir kurti ilgalaikę karjerą Vokietijoje. Man būtų išties idealu visą šį kelią, nuo pirmos dienos iki tol, kol įgysiu teisę į pilietybę (mažiausiai penkeri metai nuo dabar), nueiti vienoje įmonėje.",
+    "b_workplace": "Ieškau stabilios darbo aplinkos, kurioje galėčiau visiškai atsiduoti ir susitelkti į puikų darbą. Mano planas aiškus: dieną atsiduoti savo pareigoms, o vakarus skirti intensyviam vokiečių kalbos mokymuisi. Noriu augti įmonėje, pasitikėjimą užsitarnauti rezultatais ir kurti ilgalaikę karjerą Vokietijoje. Man būtų išties idealu visą šį kelią, nuo pirmos dienos iki tol, kol įgysiu teisę į pilietybę (anksčiausiai po penkerių metų), nueiti vienoje įmonėje.",
     "b_h_work": "Kaip dirbu",
     "b_work": "Vadovaujuosi stoicizmu ir asmeniniame, ir profesiniame gyvenime. Kai kas nors nepavyksta, darau viską, ką galiu, kad tai ištaisyčiau. Tačiau kai kas nors tikrai nuo manęs nepriklauso, dėmesį nukreipiu ten, kur iš tiesų galiu ką nors pakeisti. Negaliu sakyti, kad esu vyturys ar pelėda, ir neturiu stiprios nuomonės dėl nuotolinio ar biuro darbo. Galiu pasakyti tik tiek, kad noriu būti ten, kur esu labiausiai reikalingas ir kur galiu duoti daugiausia naudos.",
     "b_h_hobbies": "Trys pagrindiniai mano pomėgiai",
@@ -151,6 +151,6 @@
     "b_h3": "3. Astronomija ir mokslas",
     "b_p3": "Jei būčiau augęs tinkamomis aplinkybėmis, greičiausiai būčiau tapęs mokslininku. Smalsumas niekada manęs neapleido. Turiu teleskopą su pritvirtinta astronomine kamera ir pats stebėjau bei fotografavau Mėnulį, Marsą, Jupiterį ir Saturną. Jei reikėtų pasirinkti vieną knygą, kuri vestų žmoniją, tai tikriausiai būtų Carlo Sagano <i>Kosmosas</i>. Manyje dega didelė ugnis, kai kalbama apie supratimą, kaip viskas veikia. Nenoriu tikėti. Noriu žinoti.",
     "b_h_germany": "Mano ryšys su Vokietija",
-    "b_germany1": "Vokietija buvo mano šeimos istorijos dalis gerokai anksčiau, nei tapo manosios dalimi. Mano tėvas užaugo Arnsberge, kur jo tėvai buvo įsikūrę daugiau kaip prieš 20 metų. Kai jam buvo 16, jie nusprendė grįžti į Turkiją, taip ir negavę Vokietijos pilietybės, o jis, būdamas nepilnametis, neturėjo kito pasirinkimo, tik vykti kartu. Dėl vizų kliūčių jis taip ir negavo galimybės sugrįžti. Užaugau klausydamasis tėvo, tetos ir dėdės pasakojimų apie tai, koks gražus buvo jų gyvenimas Vokietijoje ir kaip jie norėjo, kad būtų galėję likti, sugrįžti ar bent apsilankyti.",
+    "b_germany1": "Vokietija buvo mano šeimos istorijos dalis gerokai anksčiau, nei tapo manosios dalimi. Mano tėvas užaugo Arnsberge, kur jo tėvai buvo įsikūrę daugiau kaip 20 metų anksčiau. Kai jam buvo 16, jie nusprendė grįžti į Turkiją, taip ir negavę Vokietijos pilietybės, o jis, būdamas nepilnametis, neturėjo kito pasirinkimo, tik vykti kartu. Dėl vizų kliūčių jis taip ir negavo galimybės sugrįžti. Užaugau klausydamasis tėvo, tetos ir dėdės pasakojimų apie tai, koks gražus buvo jų gyvenimas Vokietijoje ir kaip jie norėjo, kad būtų galėję likti, sugrįžti ar bent apsilankyti.",
     "b_germany2": "Persikėlimas į Vokietiją man nėra vien karjeros sprendimas. Tai dalykas, su kuriuo mano šeima susijusi ištisas kartas, istorija, kuri liko nebaigta. Tai istorija, kurią noriu tęsti."
 }

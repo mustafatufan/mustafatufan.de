@@ -1,7 +1,7 @@
 > A perfect resume did not exi...
 
 <p align="center">
-	<img width="192" height="192" src="https://mustafatufan.de/images/icon_domain.svg">
+	<img width="340" src="https://mustafatufan.de/og-mustafatufan-de.png" alt="mustafatufan.de">
 </p>
 
 ---
@@ -21,7 +21,7 @@ The language menu shows German first, then English, then the other languages by 
 
 Spanish (`es`), French (`fr`), Portuguese (`pt`), Turkish (`tr`), Italian (`it`), Polish (`pl`), Dutch (`nl`), Romanian (`ro`), Greek (`el`), Hungarian (`hu`), Czech (`cs`), Swedish (`sv`), Bulgarian (`bg`), Danish (`da`), Finnish (`fi`), Slovak (`sk`), Croatian (`hr`), Lithuanian (`lt`), Slovene (`sl`), Latvian (`lv`), Estonian (`et`), Irish (`ga`), Maltese (`mt`).
 
-- German and English each have a button of their own. The other languages are in the menu next to them.
+- German and English each have a button of their own, showing the two-letter code, a middle dot and the flag (`DE · 🇩🇪`). The other languages are in the menu next to them, and the language of the page gets a button while it is open.
 - Each page names all its translations in the `hreflang` links of its `<head>`. `x-default` points to the German page.
 - All languages share the same stylesheet, script, images and icons.
 - Links that end up in the printed PDF are absolute (`https://mustafatufan.de/...`), because a PDF cannot resolve relative links.
@@ -61,11 +61,26 @@ A change to the structure of the page goes into the template once and reaches ev
 2. Add the language to `LANGS` in `build.py`. Its position there is its position in the menu.
 3. Run `python3 build.py --pdf`.
 
+## Design
+The design follows the brand kit in `mustafa-tufan-brand-kit/`: the business card at another size. Read its `README.md` and `Sites.md` before changing anything visual.
+
+- Two faces: a page is white, the footer band is navy. No other ground, no gradient, no shadow, no rounded corner.
+- One typeface, Poppins, in two weights: Medium (500) names things, Regular (400) says things. No bold, no italics.
+- One ornament: the short bar under the name and under each section heading.
+- One column, centred in the window. The running text of the sections (profile, bullet points, skills, tech stack, Beyond the Resume) is justified, on screen and in the PDFs. The header, the headings and the heads of the entries are left-aligned; only the footer band has centred text.
+- Five icons (phone, mail, pin, web, download) as inline SVG. Profile links are words.
+
+`css/style.css` has three parts: the tokens of the kit, the kit's `components/bundle.css` unchanged, and the rules of this site. To take a newer kit, replace the first two parts.
+
+Poppins has no Greek, no Cyrillic and no Maltese `ħ`. The Greek, Bulgarian and Maltese pages are therefore set in the system face as a whole (`SYSTEM_FACE` in `build.py`), so that a page is never set in two faces.
+
 ## Tech Stack
-- Bootstrap 5.3
-- Font Awesome 6.7
-- Vanilla JavaScript (no jQuery)
+- Plain CSS, no framework
+- Poppins 4.004 served from `fonts/` (SIL Open Font License, see `fonts/OFL.txt`), Latin and Latin Extended subsets
+- A few lines of vanilla JavaScript that close the language menu. The menu works without them
 - Python 3 for the build (standard library only)
+
+The pages load nothing from other servers: no CDN, no web font service.
 
 ## Rules
 - Printable
@@ -78,7 +93,9 @@ Fork and complete [Github Pages setup](https://help.github.com/en/articles/confi
 
 Change information as yours: `/src/i18n/*.json`, then run `python3 build.py --pdf`
 
-Change website icon: `/images/icon.png`
+Change website icon: `/favicon.svg`, `/favicon-32.png`, `/apple-touch-icon.png` and the `icon-*.png` files named in `/site.webmanifest`
+
+Change link preview image: `/og-mustafatufan-de.png`
 
 Change resume photo: `/images/me.jpeg`
 
@@ -89,19 +106,22 @@ Change resume photo: `/images/me.jpeg`
 - Scale: **Default** (100)
 - Headers and footers: **off**
 
-Every resume prints on A4 in two pages. German and English print at 9pt. A language whose text runs longer gets the largest smaller size with which it still fits, down to 8pt, and that size is stored in `src/print.json`. If a language does not fit even at 8pt, the export stops and names it: shorten its texts.
+Every resume prints on A4 in two pages. The print size is 9pt at most. A language that needs more room gets the largest smaller size with which it still fits, down to 7.6pt, the size of the lines on the business card, and that size is stored in `src/print.json`. With Poppins the sizes lie between 7.9pt and 8.6pt. If a language does not fit even at 7.6pt, the export stops and names it: shorten its texts.
+
+The name prints at 15pt or larger, the size it has on the card. The toolbar and the footer band are not printed.
 
 ## ATS rules
 The printed PDF is what applicant tracking systems parse, so the pages keep to these rules:
 
 - One column of real headings (`h1`, `h2`, `h3`), paragraphs and lists. No tables for layout.
 - Standard section names: Summary, Skills, Experience, Projects, Education (German: Profil, Kenntnisse, Berufserfahrung, Projekte, Ausbildung).
-- Name on the first line, then contact details as plain text (address, phone, e-mail, LinkedIn, GitHub).
+- Name on the first line, then contact details as plain text (phone, e-mail, postcode and town, website, LinkedIn, GitHub).
 - Each job has its title and dates on one line, then company and location on the next. Dates are `Mon YYYY - Mon YYYY` in English and `MM/YYYY - MM/YYYY` in every other language, which does not depend on a parser knowing the month names of that language.
-- Icons and other decoration are hidden in print (`d-print-none`), because icon fonts end up as unreadable characters in the PDF text.
+- No icon font: its icons would end up as unreadable characters in the PDF text. The icons are inline SVG and carry no text. Parts that are only for the screen have the class `no-print`.
+- The pages without Poppins print in Helvetica Neue, not in the system UI face: Chrome writes the system UI face of macOS into the PDF without the spaces between the words.
 - The photo is printed at the top right, as is customary on German CVs. It is a plain flex item, not a positioned element: Chrome writes positioned elements after the rest of the page, which would move the header text behind the Summary.
 - No page numbers or other page margin content: Chrome writes it as the first text of the PDF, ahead of the name.
-- No automatic hyphenation: a word split across two lines is split in the PDF text as well. A keyword with a hyphen that lands on a line end is kept together with `[[nowrap|...]]`.
+- No automatic hyphenation in print: a word split across two lines is split in the PDF text as well. Only on the screen of a phone may the browser split the words of the running text, because justified lines of four or five words would otherwise have wide gaps; the lists of skills and technologies are left-aligned there and never split. A keyword with a hyphen that lands on a line end is kept together with `[[nowrap|...]]`.
 
 To check what a parser reads, run `pdftotext -raw pdf/Mustafa_Tufan_Software_Entwickler_Lebenslauf.pdf - | head`. The first line must be the name, followed by the headline and the contact details.
 

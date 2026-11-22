@@ -9,7 +9,7 @@
     "ui_eco": "Por favor, pense no ambiente antes de imprimir.",
     "ui_more_languages": "Mais idiomas",
 
-    "headline": "Engenheiro de Software Sénior | Programador Backend e Full Stack | Java, Kotlin, Spring Boot, Python",
+    "headline": "Engenheiro de Software Sénior | Programador Backend e Full Stack | Java, Kotlin, Spring Boot, Python, SQL | Desenvolvimento Assistido por IA",
     "country_germany": "Alemanha",
     "country_turkey": "Turquia",
     "country_estonia": "Estónia",
@@ -24,7 +24,7 @@
     "status_avail_text": "imediata, para trabalho presencial, híbrido ou remoto",
 
     "h_summary": "Perfil",
-    "summary": "Engenheiro de Software Sénior com mais de 10 anos de experiência como programador backend em Java e Kotlin e engenheiro full stack em fintech, banca, seguros e criptomoedas, além de um mestrado em finanças. Stack principal: Java, Kotlin, Python, Spring Boot e SQL. Entreguei projetos regulatórios de pensões e proteção de dados na Allianz, trabalhei como engenheiro de software e único analista de dados numa start-up de investimento em criptomoedas e mantive um sistema de trading ligado à bolsa Borsa Istanbul. Desenvolvo e opero projetos pessoais em produção, incluindo o SoloChance.org, com mais de 5 milhões de pedidos mensais e 40 mil utilizadores únicos. Uso diariamente o desenvolvimento assistido por IA (Claude Code, GitHub Copilot, Gemini, ChatGPT), verificando sempre os resultados na documentação oficial.",
+    "summary": "Engenheiro de Software Sénior com mais de 10 anos de experiência como programador backend em Java e Kotlin e engenheiro full stack em fintech, banca, seguros e criptomoedas, além de um mestrado em finanças. Stack principal: Java, Kotlin, Python, Spring Boot e SQL. Realizei projetos regulatórios de pensões e proteção de dados na Allianz, trabalhei como engenheiro de software e único analista de dados numa start-up de investimento em criptomoedas e mantive um sistema de trading ligado à bolsa Borsa Istanbul. Desenvolvo e opero projetos pessoais em produção, incluindo o SoloChance.org, com mais de 5 milhões de pedidos mensais e 40 mil utilizadores únicos. Uso diariamente o desenvolvimento assistido por IA (Claude Code, GitHub Copilot, Gemini, ChatGPT), verificando sempre os resultados na documentação oficial.",
 
     "h_skills": "Competências",
     "sk_prog_label": "Linguagens de programação:",
@@ -65,16 +65,16 @@
     "in_production": "em produção",
 
     "j1_b1": "Desenvolvimento e manutenção de serviços backend para produtos de pensões privadas e seguros com Java, Spring Boot, JPA, Hibernate e PL/SQL numa equipa Scrum.",
-    "j1_b2": "Entrega do Test Data Management (TDM), um grande projeto de proteção de dados exigido pela KVKK (o equivalente turco do RGPD): mascaramento e anonimização de todos os dados de produção em todos os servidores de teste, em coordenação com todos os departamentos.",
-    "j1_b3": "Entrega do Temlik, um fluxo de negócio regulatório que permite aos clientes de pensões privadas usar as suas poupanças como garantia nos mercados de crédito.",
-    "j1_b4": "Entrega do Kısmen Ödeme (pagamento parcial), um fluxo de negócio regulatório que permite aos clientes de pensões privadas levantar parcialmente os seus fundos.",
+    "j1_b2": "Implementação do Test Data Management (TDM), um grande projeto de proteção de dados exigido pela KVKK (o equivalente turco do RGPD): mascaramento e anonimização de todos os dados de produção em todos os servidores de teste, em coordenação com todos os departamentos.",
+    "j1_b3": "Implementação do Temlik, um fluxo de negócio regulatório que permite aos clientes de pensões privadas usar as suas poupanças como garantia nos mercados de crédito.",
+    "j1_b4": "Implementação do Kısmen Ödeme (pagamento parcial), um fluxo de negócio regulatório que permite aos clientes de pensões privadas levantar parcialmente os seus fundos.",
     "j1_b5": "Centralização dos serviços de consentimento de comunicações, antes dispersos por vários projetos.",
 
     "j2_b1": "Desenvolvimento backend (Kotlin, microsserviços Spring Boot) e frontend (Flutter) de muitas funcionalidades críticas e muito usadas de uma app de investimento em criptomoedas: notificações de carteira e de preços, gráficos de carteira e de desempenho e a secção de notícias.",
     "j2_b2": "Integração dos pagamentos com cartão de crédito EveryPay, do cartão de débito Visa cripto da Contis e do tracking com Customer.io e Mixpanel.",
     "j2_b3": "Único analista de dados da empresa em paralelo com a função de engenharia: conhecimento completo da base de dados do produto, relatórios automatizados e visualização e apresentação de resultados às equipas de produto e à gestão de topo.",
     "j2_b4": "Consultas e relatórios de deteção de fraude que revelaram vários casos de cinco dígitos e um de seis dígitos.",
-    "j2_note": "Realização de [[video|uma produção de vídeo]] para a empresa, incluindo filmagem e edição, nos primeiros dias da COVID-19.",
+    "j2_note": "Realização de [[video|uma produção de vídeo]] para a empresa, incluindo filmagem e edição, no início da pandemia de COVID-19.",
 
     "j3_b1": "Desenvolvimento de módulos Odoo ERP à medida em Python e JavaScript para empresas estónias de construção e indústria.",
 
@@ -83,7 +83,7 @@
 
     "j5_b1": "Manutenção do [[infleks_trade|Infleks Trade]], um sistema de trading que envia ordens em tempo real para a bolsa Borsa Istanbul.",
     "j5_b2": "Desenvolvimento dos módulos de contabilidade e de clientes do [[infleks_operation|Infleks Operation]] e do [[infleks_wealth|Infleks Wealth Management]] como único programador destes módulos na equipa, e manutenção dos módulos de fundos e derivados.",
-    "j5_note": "Vencedor de um concurso interno para um novo slogan da empresa, que substituiu o usado desde 2004 por <i>Innovation for Finance</i>",
+    "j5_note": "Vencedor de um concurso interno para um novo slogan da empresa: <i>Innovation for Finance</i> substituiu o usado desde 2004.",
 
     "j6_b1": "Desenvolvimento e publicação de apps Android, jogos móveis e ferramentas de desenvolvimento em vários estágios.",
 
@@ -119,7 +119,7 @@
 
     "h_personal": "Autorização de trabalho e dados pessoais",
     "pe_b1": "Mudança para a Alemanha em setembro de 2026 com a Chancenkarte (cartão de oportunidades). Não é necessário patrocínio de visto para trabalhar.",
-    "pe_b2": "O meu alemão está atualmente no nível de iniciação; o meu objetivo é chegar ao B1 em abril de 2027 e ao B2 em outubro de 2027.",
+    "pe_b2": "O meu alemão está atualmente no nível de iniciação; o meu objetivo é chegar ao B1 até abril de 2027 e ao B2 até outubro de 2027.",
     "pe_b3": "Os meus planos para a Alemanha são firmes e de longo prazo: estou determinado a ficar, trabalhar, contribuir, integrar-me, conhecer o modo de vida alemão e, por fim, obter a cidadania.",
     "pe_b4": "Data de nascimento: 13 de novembro de 1992. Carta de condução: B (desde 2012).",
     "pe_b5": "Interesses: mineração de Bitcoin a solo, automóveis, astronomia e ciência. Mais em [[beyond]].",
@@ -140,17 +140,17 @@
     "b_h_basics": "Comecemos pelo essencial",
     "b_basics": "Respeito e valorizo a diversidade em todas as suas formas. O que mais me importa num colega é a sua ética de trabalho, a curiosidade e a vontade de colaborar. Trabalhei em equipas multiculturais em Istambul, Esmirna, Tartu e Taline, e gosto genuinamente das perspetivas que os ambientes diversos trazem.",
     "b_h_workplace": "O que espero do meu próximo local de trabalho",
-    "b_workplace": "Procuro um ambiente de trabalho estável, onde me possa empenhar por inteiro e concentrar em fazer um excelente trabalho. O meu plano é claro: dedicar-me à minha função durante o dia e investir as noites a aprender alemão de forma intensiva. Quero crescer dentro da empresa, ganhar confiança através dos resultados e construir uma carreira de longo prazo na Alemanha. Seria realmente ideal para mim fazer todo este percurso, desde o primeiro dia até poder pedir a cidadania (no mínimo cinco anos a partir de agora), numa única empresa.",
+    "b_workplace": "Procuro um ambiente de trabalho estável, onde me possa empenhar por inteiro e concentrar em fazer um excelente trabalho. O meu plano é claro: dedicar-me à minha função durante o dia e investir as noites a aprender alemão de forma intensiva. Quero crescer dentro da empresa, ganhar confiança através dos resultados e construir uma carreira de longo prazo na Alemanha. Seria realmente ideal para mim fazer todo este percurso, desde o primeiro dia até poder pedir a cidadania (daqui a cinco anos, no mínimo), numa única empresa.",
     "b_h_work": "Como trabalho",
     "b_work": "Pratico o estoicismo, tanto na vida pessoal como na profissional. Quando algo corre mal, faço tudo o que posso para o corrigir. Mas quando algo está verdadeiramente fora do meu controlo, desvio a atenção para onde posso realmente fazer a diferença. Não posso dizer que seja uma pessoa matinal nem noctívaga, e não tenho uma preferência forte entre trabalho remoto e presencial. O que posso dizer é que quero estar onde sou mais necessário e onde tenho mais impacto.",
     "b_h_hobbies": "Os meus três principais passatempos",
     "b_h1": "1. Mineração de Bitcoin a solo",
     "b_p1": "Minero Bitcoin a solo como passatempo desde os primeiros tempos desta área, o que faz de mim um dos primeiros entusiastas deste nicho. Criei e mantenho o [[solochance|SoloChance.org]], um dos primeiros sites de referência e de cálculo dedicados à mineração a solo. Tenho também em casa vários dispositivos de mineração open source. É um passatempo fascinante, onde se cruzam diversão, engenharia, matemática e pura sorte. Terei todo o gosto em falar sobre isso, se tiver curiosidade.",
     "b_h2": "2. Automóveis",
-    "b_p2": "Ter o meu primeiro carro fez-me perceber o quanto o design automóvel perdeu carácter em comparação com os carros com que cresci em criança. Isso despertou um interesse profundo pelos neoclássicos, os carros construídos aproximadamente entre 1990 e 2018. Passo muito tempo a pesquisar estes modelos, e uma das coisas que mais me entusiasmam na Alemanha é ter finalmente o BMW ou o Audi dos meus sonhos. Uma volta ao Nürburgring continua na minha lista de desejos. Além disso, sou um grande fã e jogador habitual de Gran Turismo 7.",
+    "b_p2": "Ter o meu primeiro carro fez-me perceber o quanto o design automóvel perdeu carácter em comparação com os carros com que cresci em criança. Isso despertou um interesse profundo pelos clássicos modernos, os carros construídos aproximadamente entre 1990 e 2018. Passo muito tempo a pesquisar estes modelos, e uma das coisas que mais me entusiasmam na Alemanha é ter finalmente o BMW ou o Audi dos meus sonhos. Uma volta ao Nürburgring continua na minha lista de desejos. Além disso, sou um grande fã e jogador habitual de Gran Turismo 7.",
     "b_h3": "3. Astronomia e ciência",
     "b_p3": "Se tivesse crescido nas circunstâncias certas, muito provavelmente teria sido cientista. A curiosidade nunca me abandonou. Tenho um telescópio com uma câmara de astronomia, e observei e fotografei eu próprio a Lua, Marte, Júpiter e Saturno. Se tivesse de escolher um livro para guiar a humanidade, seria provavelmente <i>Cosmos</i>, de Carl Sagan. Tenho uma grande chama interior quando se trata de compreender como as coisas funcionam. Não quero acreditar. Quero saber.",
     "b_h_germany": "A minha ligação à Alemanha",
-    "b_germany1": "A Alemanha faz parte da história da minha família muito antes de fazer parte da minha. O meu pai cresceu em Arnsberg, onde os pais se tinham estabelecido mais de 20 anos antes. Quando ele tinha 16 anos, decidiram regressar à Turquia sem nunca terem obtido a cidadania alemã e, sendo menor, não teve outra escolha senão ir com eles. Nunca teve a oportunidade de voltar, devido às barreiras de visto. Cresci a ouvir as histórias do meu pai, da minha tia e do meu tio sobre como a vida deles na Alemanha era bonita e como gostariam de ter ficado, regressado ou, pelo menos, visitado.",
+    "b_germany1": "A Alemanha já fazia parte da história da minha família muito antes de fazer parte da minha. O meu pai cresceu em Arnsberg, onde os pais se tinham estabelecido mais de 20 anos antes. Quando ele tinha 16 anos, decidiram regressar à Turquia sem nunca terem obtido a cidadania alemã e, sendo menor, não teve outra escolha senão ir com eles. Nunca teve a oportunidade de voltar, devido às barreiras de visto. Cresci a ouvir as histórias do meu pai, da minha tia e do meu tio sobre como a vida deles na Alemanha era bonita e como gostariam de ter ficado, regressado ou, pelo menos, visitado.",
     "b_germany2": "Mudar-me para a Alemanha não é apenas uma decisão de carreira para mim. É algo a que a minha família está ligada há gerações, uma história que ficou por terminar. É uma história que quero continuar."
 }

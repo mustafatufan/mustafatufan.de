@@ -9,7 +9,7 @@
     "ui_eco": "Enne printimist mõelge palun keskkonnale.",
     "ui_more_languages": "Rohkem keeli",
 
-    "headline": "Vanemtarkvaraarendaja | Backend- ja full stack arendaja | Java, Kotlin, Spring Boot, Python",
+    "headline": "Vanemtarkvaraarendaja | Backend- ja full stack arendaja | Java, Kotlin, Spring Boot, Python, SQL | Tehisintellekti toel arendamine",
     "country_germany": "Saksamaa",
     "country_turkey": "Türgi",
     "country_estonia": "Eesti",
@@ -74,7 +74,7 @@
     "j2_b2": "Integreerisin EveryPay krediitkaardimaksed, Contise krüpto-Visa deebetkaardi ning Customer.io ja Mixpaneli jälgimise.",
     "j2_b3": "Töötasin arendajarolli kõrval ettevõtte ainsa andmeanalüütikuna: tundsin toote andmebaasi põhjalikult, koostasin automatiseeritud aruandeid ning visualiseerisin ja esitlesin tulemusi tootemeeskondadele ja tippjuhtkonnale.",
     "j2_b4": "Koostasin pettuste tuvastamise päringuid ja aruandeid, mis paljastasid mitu viiekohalise summaga pettust ja ühe kuuekohalise summaga juhtumi.",
-    "j2_note": "Tegin ettevõttele COVID-19 algusaegadel [[video|videoproduktsiooni]] koos filmimise ja monteerimisega.",
+    "j2_note": "Tegin ettevõttele COVID-19 pandeemia alguses [[video|videoproduktsiooni]] koos filmimise ja monteerimisega.",
 
     "j3_b1": "Arendasin Eesti ehitus- ja tootmisettevõtetele kohandatud Odoo ERP mooduleid Pythonis ja JavaScriptis.",
 
@@ -83,7 +83,7 @@
 
     "j5_b1": "Hooldasin [[infleks_trade|Infleks Trade]]'i, kauplemissüsteemi, mis saadab reaalajas kauplemiskorraldusi Borsa Istanbuli börsile.",
     "j5_b2": "Arendasin [[infleks_operation|Infleks Operation]]i ja [[infleks_wealth|Infleks Wealth Management]]i raamatupidamis- ja kliendimooduleid meeskonnas nende moodulite ainsa arendajana ning hooldasin fondide ja tuletisinstrumentide mooduleid.",
-    "j5_note": "Võitsin ettevõttesisese konkursi uue tunnuslause leidmiseks; 2004. aastast kasutusel olnud tunnuslause asendati lausega <i>Innovation for Finance</i>",
+    "j5_note": "Võitsin ettevõttesisese konkursi uue tunnuslause leidmiseks; 2004. aastast kasutusel olnud tunnuslause asendati lausega <i>Innovation for Finance</i>.",
 
     "j6_b1": "Arendasin ja avaldasin mitme praktika käigus Androidi rakendusi, mobiilimänge ja arendustööriistu.",
 
@@ -136,11 +136,11 @@
     "b_desc": "Hobid, huvid ja inimene koodi taga.",
     "b_keywords": "Kultuuriline sobivus, hobid, huvid, isiklik",
     "b_back": "Tagasi CV juurde",
-    "b_intro": "Värbamine ei tähenda ainult tehnilisi oskusi. Sama oluline on leida keegi, kes päriselt sobib meeskonna kultuuriga, ja ma tean, et see on protsessi üks raskemaid osi. Just sellepärast ma selle lehe lõingi. Siit leiate minu mitteametliku, isikliku poole: minu huvid, väärtused ja selle, milline ma olen väljaspool koodi. Loodan, et see aitab teil saada terviklikuma pildi.",
+    "b_intro": "Värbamine ei tähenda ainult tehnilisi oskusi. Sama oluline on leida keegi, kes päriselt sobib meeskonna kultuuriga, ja ma tean, et see on protsessi üks raskemaid osi. Just sellepärast ma selle lehe lõingi. Siit leiate minu töövälise, isikliku poole: minu huvid, väärtused ja selle, milline ma olen väljaspool koodi. Loodan, et see aitab teil saada terviklikuma pildi.",
     "b_h_basics": "Alustame põhitõdedest",
     "b_basics": "Austan ja hindan mitmekesisust kõigis selle vormides. Kolleegi juures on mulle kõige olulisemad tööeetika, uudishimu ja koostöövalmidus. Olen töötanud mitmekultuurilistes meeskondades Istanbulis, Izmiris, Tartus ja Tallinnas ning naudin siiralt vaatenurki, mida mitmekesine keskkond kaasa toob.",
     "b_h_workplace": "Mida ootan oma järgmiselt töökohalt",
-    "b_workplace": "Otsin stabiilset töökeskkonda, kus saan täielikult pühenduda ja keskenduda väga hea töö tegemisele. Minu plaan on selge: päeval pühendun oma rollile ja õhtud kulutan intensiivsele saksa keele õppimisele. Tahan ettevõttes kasvada, teenida usaldust tulemustega ja ehitada Saksamaal pikaajalist karjääri. Minu jaoks oleks tõesti ideaalne käia kogu see tee, esimesest päevast kuni kodakondsuse taotlemise õiguse tekkimiseni (vähemalt viis aastat alates praegusest), läbi ühes ja samas ettevõttes.",
+    "b_workplace": "Otsin stabiilset töökeskkonda, kus saan täielikult pühenduda ja keskenduda väga hea töö tegemisele. Minu plaan on selge: päeval pühendun oma rollile ja õhtud kulutan intensiivsele saksa keele õppimisele. Tahan ettevõttes kasvada, teenida usaldust tulemustega ja ehitada Saksamaal pikaajalist karjääri. Minu jaoks oleks tõesti ideaalne käia kogu see tee, esimesest päevast kuni kodakondsuse taotlemise õiguse tekkimiseni (kõige varem viie aasta pärast), läbi ühes ja samas ettevõttes.",
     "b_h_work": "Kuidas ma töötan",
     "b_work": "Järgin stoitsismi nii isiklikus kui ka tööelus. Kui midagi läheb valesti, teen kõik endast oleneva, et see korda teha. Aga kui miski on tõesti minu kontrolli alt väljas, suunan tähelepanu sinna, kus saan päriselt midagi muuta. Ma ei saa öelda, et olen hommikuinimene või öökull, ja mul ei ole kindlat eelistust kaugtöö või kontoritöö suhtes. Küll aga saan öelda, et tahan olla seal, kus mind kõige rohkem vajatakse ja kus minust on kõige rohkem kasu.",
     "b_h_hobbies": "Minu kolm peamist hobi",

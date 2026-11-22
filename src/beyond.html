@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{lang}}">
+<html lang="{{lang}}"{{face_attr}}>
 
 <head>
 
@@ -19,94 +19,85 @@
     <meta property="og:title" content="Mustafa Tufan - {{ui_beyond|attr}}">
     <meta property="og:description" content="{{b_desc|attr}}">
     <meta property="og:url" content="{{canonical}}">
-    <meta property="og:image" content="https://mustafatufan.de/images/me.jpeg">
+    <meta property="og:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="mustafatufan.de in white on navy">
     <meta property="og:site_name" content="Mustafa Tufan">
     <meta property="og:locale" content="{{og_locale}}">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link href="{{root}}assets/fontawesome-free-6.7.2-web/css/fontawesome.css" rel="stylesheet">
-    <link href="{{root}}assets/fontawesome-free-6.7.2-web/css/brands.css" rel="stylesheet">
-    <link href="{{root}}assets/fontawesome-free-6.7.2-web/css/solid.css" rel="stylesheet">
+{{font_preload}}
     <link rel="stylesheet" href="{{root}}css/style.css">
-    <link rel="icon" type="image/png" href="{{root}}images/icon.png"/>
+    <link rel="icon" href="{{root}}favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="{{root}}favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="{{root}}apple-touch-icon.png">
+    <link rel="manifest" href="{{root}}site.webmanifest">
     <title>Mustafa Tufan - {{ui_beyond|text}}</title>
 
 </head>
 
 <body>
-<div class="container content-width">
+<div class="page mt-prose">
 
-    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 py-2 mb-2 border-bottom d-print-none">
-        <div>
-            <a class="btn btn-sm btn-outline-secondary border border-dark" href="./">
-                <i class="fas fa-arrow-left fa-fw"></i> {{b_back}}
-            </a>
+    <nav class="mt-toolbar">
+        <div class="mt-toolbar-group">
+            <a class="mt-btn" href="./">{{b_back}}</a>
         </div>
 {{lang_switch}}
-    </div>
+    </nav>
 
-    <div class="row ms-1 me-1">
-        <div class="col">
-            <h1 class="display-5 fw-bold">{{ui_beyond}}</h1>
-            <hr class="my-1 mb-3">
-            <p class="text-justify">
-                {{b_intro}}
-            </p>
+    <main>
+        <h1 class="mt-name">{{ui_beyond}}</h1>
+        <p>
+            {{b_intro}}
+        </p>
 
-            <h3 class="fw-bold mt-4">{{b_h_basics}}</h3>
-            <hr class="my-1 mb-3">
-            <p class="text-justify">
-                {{b_basics}}
-            </p>
-            <h3 class="fw-bold mt-4">{{b_h_workplace}}</h3>
-            <hr class="my-1 mb-3">
-            <p class="text-justify">
-                {{b_workplace}}
-            </p>
-            <h3 class="fw-bold mt-4">{{b_h_work}}</h3>
-            <hr class="my-1 mb-3">
-            <p class="text-justify">
-                {{b_work}}
-            </p>
-            <h3 class="fw-bold mt-4">{{b_h_hobbies}}</h3>
-            <hr class="my-1 mb-3">
+        <h2 class="mt-heading">{{b_h_basics}}</h2>
+        <p>
+            {{b_basics}}
+        </p>
+        <h2 class="mt-heading">{{b_h_workplace}}</h2>
+        <p>
+            {{b_workplace}}
+        </p>
+        <h2 class="mt-heading">{{b_h_work}}</h2>
+        <p>
+            {{b_work}}
+        </p>
+        <h2 class="mt-heading">{{b_h_hobbies}}</h2>
 
-            <h5 class="fw-bold">{{b_h1}}</h5>
-            <p class="text-justify">
-                {{b_p1}}
-            </p>
+        <h3 class="mt-subheading">{{b_h1}}</h3>
+        <p>
+            {{b_p1}}
+        </p>
 
-            <h5 class="fw-bold">{{b_h2}}</h5>
-            <p class="text-justify">
-                {{b_p2}}
-            </p>
+        <h3 class="mt-subheading">{{b_h2}}</h3>
+        <p>
+            {{b_p2}}
+        </p>
 
-            <h5 class="fw-bold">{{b_h3}}</h5>
-            <p class="text-justify">
-                {{b_p3}}
-            </p>
-            <h3 class="fw-bold mt-4">{{b_h_germany}}</h3>
-            <hr class="my-1 mb-3">
-            <p class="text-justify">
-                {{b_germany1}}
-            </p>
-            <p class="text-justify">
-                {{b_germany2}}
-            </p>
+        <h3 class="mt-subheading">{{b_h3}}</h3>
+        <p>
+            {{b_p3}}
+        </p>
+        <h2 class="mt-heading">{{b_h_germany}}</h2>
+        <p>
+            {{b_germany1}}
+        </p>
+        <p>
+            {{b_germany2}}
+        </p>
 
-        </div>
-    </div>
-
-    <footer class="footer text-center d-print-none mt-5">
-        <div class="container">
-            <p class="text-muted">Mustafa Tufan &copy; 2019 - 2026</p>
-        </div>
-    </footer>
+    </main>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<footer class="mt-band mt-footer" data-theme="back">
+    <a class="mt-domain" href="./">mustafatufan.de</a>
+    <p>&copy; 2019 - 2026 Mustafa Tufan</p>
+</footer>
+
+<script src="{{root}}js/menu.js" defer></script>
 
 </body>
 

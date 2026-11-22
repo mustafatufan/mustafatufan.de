@@ -9,7 +9,7 @@
     "ui_eco": "Smaoinigh ar an timpeallacht sula ndéanann tú priontáil, le do thoil.",
     "ui_more_languages": "Tuilleadh teangacha",
 
-    "headline": "Innealtóir Sinsearach Bogearraí | Forbróir Backend agus Full Stack | Java, Kotlin, Spring Boot, Python",
+    "headline": "Innealtóir Sinsearach Bogearraí | Forbróir Backend agus Full Stack | Java, Kotlin, Spring Boot, Python, SQL | Forbairt le Cúnamh IS",
     "country_germany": "an Ghearmáin",
     "country_turkey": "an Tuirc",
     "country_estonia": "an Eastóin",
@@ -74,7 +74,7 @@
     "j2_b2": "Chomhtháthaigh mé íocaíochtaí cárta creidmheasa EveryPay, cárta dochair Visa criptea de chuid Contis, agus rianú Customer.io agus Mixpanel.",
     "j2_b3": "D'oibrigh mé mar an t-aon anailísí sonraí amháin sa chuideachta in éineacht leis an ról innealtóireachta: chuir mé eolas iomlán ar bhunachar sonraí an táirge, sholáthair mé tuarascálacha uathoibrithe, agus rinne mé torthaí a léirshamhlú agus a chur i láthair na bhfoirne táirge agus na mbainisteoirí sinsearacha.",
     "j2_b4": "Chruthaigh mé fiosruithe agus tuarascálacha um brath calaoise a nocht roinnt cásanna calaoise cúig fhigiúr agus cás amháin sé fhigiúr.",
-    "j2_note": "Rinne mé [[video|léiriú físe]] don chuideachta, an scannánú agus an eagarthóireacht san áireamh, i laethanta tosaigh COVID-19.",
+    "j2_note": "Rinne mé [[video|léiriú físe]] don chuideachta, an scannánú agus an eagarthóireacht san áireamh, i dtús phaindéim COVID-19.",
 
     "j3_b1": "D'fhorbair mé modúil shaincheaptha Odoo ERP in Python agus JavaScript do chuideachtaí tógála agus déantúsaíochta san Eastóin.",
 
@@ -83,7 +83,7 @@
 
     "j5_b1": "Chothabháil mé [[infleks_trade|Infleks Trade]], córas trádála a sheolann orduithe trádála fíor-ama chuig stocmhalartán Borsa Istanbul.",
     "j5_b2": "D'fhorbair mé modúil chuntasaíochta agus chustaiméirí [[infleks_operation|Infleks Operation]] agus [[infleks_wealth|Infleks Wealth Management]] mar an t-aon fhorbróir amháin ar na modúil sin san fhoireann, agus chothabháil mé na modúil cistí agus ionstraimí díorthacha.",
-    "j5_note": "Bhuaigh mé comórtas inmheánach chun mana nua a aimsiú don chuideachta; cuireadh <i>Innovation for Finance</i> in ionad an mhana a bhí in úsáid ó 2004",
+    "j5_note": "Bhuaigh mé comórtas inmheánach chun mana nua a aimsiú don chuideachta; cuireadh <i>Innovation for Finance</i> in ionad an mhana a bhí in úsáid ó 2004.",
 
     "j6_b1": "D'fhorbair agus d'fhoilsigh mé aipeanna Android, cluichí móibíleacha agus uirlisí forbartha le linn roinnt intéirneachtaí.",
 
@@ -136,11 +136,11 @@
     "b_desc": "Caithimh aimsire, spéiseanna agus an duine taobh thiar den chód.",
     "b_keywords": "Oiriúnacht chultúrtha, caithimh aimsire, spéiseanna, pearsanta",
     "b_back": "Ar ais chuig an CV",
-    "b_intro": "Ní bhaineann earcaíocht le scileanna teicniúla amháin. Tá sé chomh tábhachtach céanna duine a aimsiú a oireann i ndáiríre do chultúr na foirne, agus tá a fhios agam gurb é sin ceann de na codanna is deacra den phróiseas. Sin go díreach an fáth ar chruthaigh mé an leathanach seo. Gheobhaidh tú anseo an taobh pearsanta, neamhghairmiúil díom: mo chuid spéiseanna, mo luachanna agus an cineál duine atá ionam taobh amuigh den chód. Tá súil agam go gcabhróidh sé leat pictiúr níos iomláine a fháil.",
+    "b_intro": "Ní bhaineann earcaíocht le scileanna teicniúla amháin. Tá sé chomh tábhachtach céanna duine a aimsiú a oireann i ndáiríre do chultúr na foirne, agus tá a fhios agam gurb é sin ceann de na codanna is deacra den phróiseas. Sin go díreach an fáth ar chruthaigh mé an leathanach seo. Gheobhaidh tú anseo an taobh pearsanta díom, lasmuigh den obair: mo chuid spéiseanna, mo luachanna agus an cineál duine atá ionam taobh amuigh den chód. Tá súil agam go gcabhróidh sé leat pictiúr níos iomláine a fháil.",
     "b_h_basics": "Tosaímis leis na bunrudaí",
     "b_basics": "Tá meas agam ar an éagsúlacht i ngach foirm agus cuirim fáilte roimpi. Is iad eitic oibre, fiosracht agus toilteanas chun comhoibriú na rudaí is tábhachtaí dom i gcomhghleacaí. D'oibrigh mé i bhfoirne ilchultúrtha in Iostanbúl, Izmir, Tartu agus Taillinn, agus bainim fíorthaitneamh as na dearcthaí a thagann le timpeallachtaí éagsúla.",
     "b_h_workplace": "A bhfuil mé ag súil leis ó mo chéad ionad oibre eile",
-    "b_workplace": "Tá mé ag lorg timpeallacht oibre sheasmhach inar féidir liom mé féin a thiomnú go hiomlán agus díriú ar obair den scoth a dhéanamh. Tá mo phlean soiléir: mé féin a thiomnú do mo ról i rith an lae, agus mo thráthnónta a chaitheamh ag foghlaim na Gearmáinise go dian. Ba mhaith liom fás laistigh den chuideachta, muinín a thuilleamh trí thorthaí agus gairm fhadtéarmach a thógáil sa Ghearmáin. Bheadh sé fíor-oiriúnach dom an turas seo ar fad a dhéanamh, ón gcéad lá go dtí go mbeidh mé i dteideal saoránachta (cúig bliana ar a laghad as seo amach), le cuideachta amháin.",
+    "b_workplace": "Tá mé ag lorg timpeallacht oibre sheasmhach inar féidir liom mé féin a thiomnú go hiomlán agus díriú ar obair den scoth a dhéanamh. Tá mo phlean soiléir: mé féin a thiomnú do mo ról i rith an lae, agus mo thráthnónta a chaitheamh ag foghlaim na Gearmáinise go dian. Ba mhaith liom fás laistigh den chuideachta, muinín a thuilleamh trí thorthaí agus gairm fhadtéarmach a thógáil sa Ghearmáin. Bheadh sé fíor-oiriúnach dom an turas seo ar fad a dhéanamh, ón gcéad lá go dtí go mbeidh mé i dteideal saoránachta (i gceann cúig bliana ar a luaithe), le cuideachta amháin.",
     "b_h_work": "An chaoi a n-oibrím",
     "b_work": "Cleachtaim an stóchas, i mo shaol pearsanta agus i mo shaol gairmiúil araon. Nuair a théann rudaí amú, déanaim gach rud is féidir liom chun iad a chur ina gceart. Ach nuair a bhíonn rud éigin lasmuigh de mo smacht i ndáiríre, dírím m'aird ar an áit ar féidir liom difríocht a dhéanamh. Ní féidir liom a rá gur duine maidine nó ulchabhán oíche mé, agus níl aon rogha láidir agam idir obair chianda agus obair ar an láthair. Is é an rud is féidir liom a rá ná gur mhaith liom a bheith san áit is mó a bhfuil gá liom agus is mó a mbeidh tionchar agam.",
     "b_h_hobbies": "Na trí chaitheamh aimsire is fearr liom",
@@ -152,5 +152,5 @@
     "b_p3": "Dá mbeadh na dálaí cearta agam agus mé ag fás aníos, is dócha gur eolaí a bheadh ionam. Níor imigh an fhiosracht riamh. Tá teileascóp agam a bhfuil ceamara réalteolaíochta feistithe air, agus bhreathnaigh mé féin ar an nGealach, ar Mhars, ar Iúpatar agus ar Shatarn agus ghlac mé grianghraif díobh. Dá mbeadh orm leabhar amháin a roghnú chun an cine daonna a threorú, is dócha gurbh é <i>Cosmos</i> le Carl Sagan é. Tá tine mhór ionam nuair a bhaineann sé le tuiscint a fháil ar an gcaoi a n-oibríonn rudaí. Ní theastaíonn uaim creidiúint. Teastaíonn uaim a bheith ar an eolas.",
     "b_h_germany": "Mo cheangal leis an nGearmáin",
     "b_germany1": "Bhí an Ghearmáin mar chuid de scéal mo theaghlaigh i bhfad sular tháinig sí chun bheith ina cuid de mo scéal féin. D'fhás m'athair aníos in Arnsberg, áit ar shocraigh a thuismitheoirí síos breis is 20 bliain roimhe sin. Nuair a bhí sé 16, shocraigh siad filleadh ar an Tuirc gan saoránacht Ghearmánach a fháil riamh, agus mar mhionaoiseach ní raibh aon rogha aige ach dul leo. Ní bhfuair sé an deis filleadh riamh mar gheall ar bhacainní víosa. D'fhás mé aníos ag éisteacht le scéalta ó m'athair, ó m'aintín agus ó m'uncail faoi chomh hálainn a bhí a saol sa Ghearmáin agus faoin méid ba mhian leo go bhféadfaidís fanacht, filleadh nó fiú cuairt a thabhairt.",
-    "b_germany2": "Ní cinneadh gairme amháin dom é bogadh go dtí an Ghearmáin. Is rud é a bhfuil mo theaghlach ceangailte leis leis na glúnta, scéal a fágadh gan chríochnú. Is scéal é ar mhaith liom leanúint leis."
+    "b_germany2": "Ní cinneadh gairme amháin dom é bogadh go dtí an Ghearmáin. Is rud é a bhfuil mo theaghlach ceangailte leis le glúnta anuas, scéal a fágadh gan chríochnú. Is scéal é ar mhaith liom leanúint leis."
 }

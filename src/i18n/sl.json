@@ -9,7 +9,7 @@
     "ui_eco": "Pred tiskanjem pomislite na okolje.",
     "ui_more_languages": "Več jezikov",
 
-    "headline": "Višji programski inženir | Backend in full stack razvijalec | Java, Kotlin, Spring Boot, Python",
+    "headline": "Višji programski inženir | Backend in full stack razvijalec | Java, Kotlin, Spring Boot, Python, SQL | Razvoj s pomočjo UI",
     "country_germany": "Nemčija",
     "country_turkey": "Turčija",
     "country_estonia": "Estonija",
@@ -83,7 +83,7 @@
 
     "j5_b1": "Vzdrževanje sistema [[infleks_trade|Infleks Trade]], trgovalnega sistema, ki v realnem času pošilja naročila na borzo Borsa Istanbul.",
     "j5_b2": "Razvoj računovodskih modulov in modulov za stranke v sistemih [[infleks_operation|Infleks Operation]] in [[infleks_wealth|Infleks Wealth Management]] kot edini razvijalec teh modulov v ekipi ter vzdrževanje modulov za sklade in izvedene finančne instrumente.",
-    "j5_note": "Zmagovalec internega natečaja za nov slogan podjetja, ki je slogan, uporabljan od leta 2004, zamenjal s sloganom <i>Innovation for Finance</i>",
+    "j5_note": "Zmagovalec internega natečaja za nov slogan podjetja: <i>Innovation for Finance</i> je zamenjal slogan, ki je bil v uporabi od leta 2004.",
 
     "j6_b1": "Razvoj in objava aplikacij za Android, mobilnih iger in razvojnih orodij med več praksami.",
 
@@ -140,12 +140,12 @@
     "b_h_basics": "Začnimo pri osnovah",
     "b_basics": "Spoštujem in cenim raznolikost v vseh oblikah. Pri sodelavcu mi največ pomenijo delovna etika, radovednost in pripravljenost za sodelovanje. Delal sem v večkulturnih ekipah v Istanbulu, Izmirju, Tartuju in Talinu ter iskreno uživam v pogledih, ki jih prinašajo raznolika okolja.",
     "b_h_workplace": "Kaj pričakujem od naslednjega delovnega mesta",
-    "b_workplace": "Iščem stabilno delovno okolje, v katerem se lahko povsem posvetim delu in se osredotočim na odlične rezultate. Moj načrt je jasen: čez dan se posvetiti svoji vlogi, večere pa vložiti v intenzivno učenje nemščine. Želim rasti znotraj podjetja, si z rezultati pridobiti zaupanje in zgraditi dolgoročno kariero v Nemčiji. Zame bi bilo res idealno, da bi vso to pot, od prvega dne do trenutka, ko bom lahko zaprosil za državljanstvo (najmanj pet let od zdaj), prehodil v enem samem podjetju.",
+    "b_workplace": "Iščem stabilno delovno okolje, v katerem se lahko povsem posvetim delu in se osredotočim na odlične rezultate. Moj načrt je jasen: čez dan se posvetiti svoji vlogi, večere pa vložiti v intenzivno učenje nemščine. Želim rasti znotraj podjetja, si z rezultati pridobiti zaupanje in zgraditi dolgoročno kariero v Nemčiji. Zame bi bilo res idealno, da bi vso to pot, od prvega dne do trenutka, ko bom lahko zaprosil za državljanstvo (najzgodneje čez pet let), prehodil v enem samem podjetju.",
     "b_h_work": "Kako delam",
     "b_work": "Stoicizem živim tako v zasebnem kot v poklicnem življenju. Ko gre kaj narobe, naredim vse, kar lahko, da to popravim. Ko pa je nekaj res zunaj mojega nadzora, pozornost usmerim tja, kjer lahko dejansko kaj spremenim. Ne morem reči, da sem jutranji človek ali nočna ptica, in nimam izrazite želje glede dela na daljavo ali v pisarni. Lahko pa rečem, da želim biti tam, kjer me najbolj potrebujejo in kjer lahko največ prispevam.",
     "b_h_hobbies": "Moji trije glavni hobiji",
     "b_h1": "1. Solo rudarjenje Bitcoina",
-    "b_p1": "S solo rudarjenjem Bitcoina se ljubiteljsko ukvarjam že od zgodnjih dni tega področja, zato sem eden prvih navdušencev v tej niši. Ustvaril sem in vzdržujem [[solochance|SoloChance.org]], eno prvih referenčnih spletnih strani s kalkulatorji, posvečenih solo rudarjenju. Doma imam tudi več odprtokodnih naprav za rudarjenje. To je očarljiv hobi, v katerem se srečajo zabava, inženirstvo, matematika in čista sreča. Z veseljem se o tem pogovorim, če vas zanima več.",
+    "b_p1": "S solo rudarjenjem Bitcoina se ljubiteljsko ukvarjam že od zgodnjih dni tega področja, zato sem eden prvih navdušencev v tej niši. Ustvaril sem in vzdržujem [[solochance|SoloChance.org]], eno prvih referenčnih spletnih strani s kalkulatorji, posvečenih solo rudarjenju. Doma imam tudi več odprtokodnih naprav za rudarjenje. To je fascinanten hobi, v katerem se srečajo zabava, inženirstvo, matematika in čista sreča. Z veseljem se o tem pogovorim, če vas zanima več.",
     "b_h2": "2. Avtomobili",
     "b_p2": "Ko sem dobil prvi avto, sem spoznal, koliko značaja je avtomobilsko oblikovanje izgubilo v primerjavi z avtomobili, ob katerih sem odraščal. To je v meni prebudilo globoko zanimanje za youngtimerje, avtomobile, izdelane približno med letoma 1990 in 2018. Veliko časa namenim raziskovanju teh modelov, ena od stvari, ki se jih v Nemčiji najbolj veselim, pa je, da bom končno imel sanjskega BMW-ja ali Audija. Krog na Nürburgringu je še vedno na mojem seznamu želja. Poleg vsega tega sem velik ljubitelj in reden igralec igre Gran Turismo 7.",
     "b_h3": "3. Astronomija in znanost",

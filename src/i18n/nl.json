@@ -9,7 +9,7 @@
     "ui_eco": "Denk aan het milieu voordat u print.",
     "ui_more_languages": "Meer talen",
 
-    "headline": "Senior softwareontwikkelaar | Backend- en full-stackontwikkelaar | Java, Kotlin, Spring Boot, Python",
+    "headline": "Senior softwareontwikkelaar | Backend- en full-stackontwikkelaar | Java, Kotlin, Spring Boot, Python, SQL | AI-ondersteunde ontwikkeling",
     "country_germany": "Duitsland",
     "country_turkey": "Turkije",
     "country_estonia": "Estland",
@@ -70,11 +70,11 @@
     "j1_b4": "Oplevering van Kısmen Ödeme (gedeeltelijke uitbetaling), een wettelijk verplicht bedrijfsproces waarmee klanten met een particulier pensioen een deel van hun tegoed kunnen opnemen.",
     "j1_b5": "Centralisatie van de diensten voor communicatietoestemming, die over meerdere projecten verspreid waren.",
 
-    "j2_b1": "Backend- (Kotlin, Spring Boot-microservices) en frontendontwikkeling (Flutter) van veel kritieke en meest gebruikte functies van een crypto-investeringsapp, zoals portefeuille- en prijsmeldingen, portefeuille- en rendementsgrafieken en de nieuwssectie.",
+    "j2_b1": "Backend- (Kotlin, Spring Boot-microservices) en frontendontwikkeling (Flutter) van veel kritieke en veelgebruikte functies van een crypto-investeringsapp, zoals portefeuille- en prijsmeldingen, portefeuille- en rendementsgrafieken en de nieuwssectie.",
     "j2_b2": "Integratie van EveryPay-creditcardbetalingen, de crypto-Visa-debitcard van Contis en tracking met Customer.io en Mixpanel.",
     "j2_b3": "Naast de ontwikkelrol de enige data-analist van het bedrijf: volledige kennis van de productdatabase, geautomatiseerde rapportages, en visualisatie en presentatie van resultaten aan de productteams en het C-level-management.",
     "j2_b4": "Query's en rapporten voor fraudedetectie die meerdere fraudegevallen van vijf cijfers en één van zes cijfers aan het licht brachten.",
-    "j2_note": "[[video|Een videoproductie]] voor het bedrijf gemaakt, inclusief opnames en montage, in de eerste dagen van COVID-19.",
+    "j2_note": "[[video|Een videoproductie]] voor het bedrijf gemaakt, inclusief opnames en montage, aan het begin van de COVID-19-pandemie.",
 
     "j3_b1": "Ontwikkeling van Odoo ERP-modules op maat in Python en JavaScript voor Estse bouw- en productiebedrijven.",
 
@@ -83,7 +83,7 @@
 
     "j5_b1": "Onderhoud van [[infleks_trade|Infleks Trade]], een handelssysteem dat realtime orders naar de beurs Borsa Istanbul stuurt.",
     "j5_b2": "Ontwikkeling van de boekhoud- en klantmodules van [[infleks_operation|Infleks Operation]] en [[infleks_wealth|Infleks Wealth Management]] als enige ontwikkelaar van deze modules in het team, en onderhoud van de modules voor fondsen en derivaten.",
-    "j5_note": "Winnaar van een interne wedstrijd voor een nieuwe bedrijfsslogan, waarmee de sinds 2004 gebruikte slogan werd vervangen door <i>Innovation for Finance</i>",
+    "j5_note": "Winnaar van een interne wedstrijd voor een nieuwe bedrijfsslogan, waarmee de sinds 2004 gebruikte slogan werd vervangen door <i>Innovation for Finance</i>.",
 
     "j6_b1": "Ontwikkeling en publicatie van Android-apps, mobiele games en ontwikkeltools tijdens meerdere stages.",
 
@@ -119,8 +119,8 @@
 
     "h_personal": "Werkvergunning en persoonlijke gegevens",
     "pe_b1": "In september 2026 met de Chancenkarte (kansenkaart) naar Duitsland verhuisd. Voor werk is geen visumsponsoring nodig.",
-    "pe_b2": "Mijn Duits is momenteel op beginnersniveau; mijn doel is B1 in april 2027 en B2 in oktober 2027.",
-    "pe_b3": "Mijn plannen voor Duitsland zijn langdurig en vastbesloten: ik wil blijven, werken, bijdragen, integreren, de Duitse manier van leven leren kennen en uiteindelijk staatsburger worden.",
+    "pe_b2": "Mijn Duits is momenteel op beginnersniveau; mijn doel is B1 uiterlijk in april 2027 en B2 uiterlijk in oktober 2027.",
+    "pe_b3": "Mijn plannen voor Duitsland zijn voor de lange termijn en staan vast: ik wil blijven, werken, bijdragen, integreren, de Duitse manier van leven leren kennen en uiteindelijk staatsburger worden.",
     "pe_b4": "Geboortedatum: 13 november 1992. Rijbewijs: B (sinds 2012).",
     "pe_b5": "Interesses: solo-mining van Bitcoin, auto's, astronomie en wetenschap. Meer op [[beyond]].",
 
@@ -136,11 +136,11 @@
     "b_desc": "Hobby's, interesses en de persoon achter de code.",
     "b_keywords": "Culturele fit, hobby's, interesses, persoonlijk",
     "b_back": "Terug naar het cv",
-    "b_intro": "Bij werving gaat het niet alleen om technische vaardigheden. Iemand vinden die echt bij de cultuur van het team past, is minstens zo belangrijk, en ik weet dat dat een van de moeilijkste onderdelen van het proces is. Precies daarom heb ik deze pagina gemaakt. Hier vindt u mijn niet-professionele, persoonlijke kant: mijn interesses, mijn waarden en hoe ik ben los van de code. Ik hoop dat het u helpt een vollediger beeld te krijgen.",
+    "b_intro": "Bij werving gaat het niet alleen om technische vaardigheden. Iemand vinden die echt bij de cultuur van het team past, is minstens zo belangrijk, en ik weet dat dit een van de moeilijkste onderdelen van het proces is. Precies daarom heb ik deze pagina gemaakt. Hier vindt u mijn niet-professionele, persoonlijke kant: mijn interesses, mijn waarden en hoe ik ben los van de code. Ik hoop dat het u helpt een vollediger beeld te krijgen.",
     "b_h_basics": "Eerst de basis",
     "b_basics": "Ik respecteer en verwelkom diversiteit in alle vormen. Wat ik bij een collega het belangrijkst vind, zijn arbeidsethos, nieuwsgierigheid en de bereidheid om samen te werken. Ik heb in multiculturele teams gewerkt in Istanbul, Izmir, Tartu en Tallinn, en ik geniet oprecht van de perspectieven die een diverse omgeving met zich meebrengt.",
     "b_h_workplace": "Wat ik van mijn volgende werkplek verwacht",
-    "b_workplace": "Ik zoek een stabiele werkomgeving waarin ik me volledig kan inzetten en me kan richten op het leveren van uitstekend werk. Mijn plan is duidelijk: overdag toewijding aan mijn functie en 's avonds intensief Duits leren. Ik wil binnen het bedrijf groeien, vertrouwen winnen met resultaten en een langdurige loopbaan in Duitsland opbouwen. Het zou voor mij echt ideaal zijn om dit hele traject, van de eerste dag tot het moment dat ik in aanmerking kom voor het staatsburgerschap (minimaal vijf jaar vanaf nu), bij één bedrijf te doorlopen.",
+    "b_workplace": "Ik zoek een stabiele werkomgeving waarin ik me volledig kan inzetten en me kan richten op het leveren van uitstekend werk. Mijn plan is duidelijk: overdag toewijding aan mijn functie en 's avonds intensief Duits leren. Ik wil binnen het bedrijf groeien, vertrouwen winnen met resultaten en een langdurige loopbaan in Duitsland opbouwen. Het zou voor mij echt ideaal zijn om dit hele traject, van de eerste dag tot het moment dat ik in aanmerking kom voor het staatsburgerschap (op zijn vroegst over vijf jaar), bij één bedrijf te doorlopen.",
     "b_h_work": "Hoe ik werk",
     "b_work": "Ik pas het stoïcisme toe, zowel privé als in mijn werk. Als er iets misgaat, doe ik alles wat ik kan om het recht te zetten. Maar als iets echt buiten mijn macht ligt, richt ik mijn aandacht op waar ik wel verschil kan maken. Ik kan niet zeggen dat ik een ochtendmens of een nachtbraker ben, en ik heb geen sterke voorkeur voor thuiswerken of op kantoor werken. Wat ik wel kan zeggen, is dat ik wil zijn waar ik het meest nodig ben en de meeste impact heb.",
     "b_h_hobbies": "Mijn drie belangrijkste hobby's",

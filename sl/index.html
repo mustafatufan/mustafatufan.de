@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sl" style="--print-font-size:8.9pt">
+<html lang="sl" style="--print-font-size:8.2pt">
 
 <head>
 
@@ -44,7 +44,10 @@
     <meta property="og:title" content="Mustafa Tufan - Višji programski inženir">
     <meta property="og:description" content="Višji programski inženir z več kot 10 leti izkušenj v fintechu, bančništvu in zavarovalništvu. Java, Kotlin, Python, Spring Boot.">
     <meta property="og:url" content="https://mustafatufan.de/sl/">
-    <meta property="og:image" content="https://mustafatufan.de/images/me.jpeg">
+    <meta property="og:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="mustafatufan.de in white on navy">
     <meta property="og:site_name" content="Mustafa Tufan">
     <meta property="og:locale" content="sl_SI">
 
@@ -53,14 +56,14 @@
     <meta name="twitter:site" content="@_mustafatufan">
     <meta name="twitter:title" content="Mustafa Tufan - Višji programski inženir">
     <meta name="twitter:description" content="Višji programski inženir z več kot 10 leti izkušenj v fintechu, bančništvu in zavarovalništvu. Java, Kotlin, Python, Spring Boot.">
-    <meta name="twitter:image" content="https://mustafatufan.de/images/me.jpeg">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/fontawesome.css" rel="stylesheet">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/brands.css" rel="stylesheet">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/solid.css" rel="stylesheet">
+    <meta name="twitter:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <link rel="preload" href="../fonts/Poppins-Regular-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/Poppins-Medium-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="icon" type="image/png" href="../images/icon.png"/>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
     <title>Mustafa Tufan - Višji programski inženir | Življenjepis</title>
 
     <!-- Structured Data -->
@@ -120,100 +123,90 @@
 </head>
 
 <body>
-<div class="container content-width">
+<div class="page">
 
-    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 py-2 mb-4 border-bottom d-print-none">
-        <div class="d-flex align-items-center gap-2 flex-wrap">
-            <a class="btn btn-sm btn-primary border border-dark" href="../pdf/Mustafa_Tufan_CV_SL.pdf">
-                <i class="fas fa-file-pdf fa-fw"></i> Prenesi PDF
-            </a>
-            <a class="btn btn-sm btn-outline-secondary border border-dark" href="beyond.html">
-                <i class="fas fa-user fa-fw"></i> Več kot življenjepis
-            </a>
-            <small class="text-success d-none d-lg-inline ms-1">
-                <i class="fas fa-tree fa-fw"></i> Pred tiskanjem pomislite na okolje.
-            </small>
+    <nav class="mt-toolbar">
+        <div class="mt-toolbar-group">
+            <a class="mt-btn mt-btn-primary" href="../pdf/Mustafa_Tufan_CV_SL.pdf"><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1V15.08M6.28 9.36L12 15.08L17.72 9.36" stroke-linejoin="round"/><path d="M1 16.84V23H23V16.84" stroke-linejoin="round"/></svg>Prenesi PDF</a>
+            <a class="mt-btn" href="beyond.html">Več kot življenjepis</a>
+            <span class="mt-note eco-note">Pred tiskanjem pomislite na okolje.</span>
         </div>
-        <div class="d-flex gap-1 ms-auto">
-            <a href="../" class="btn btn-sm btn-outline-secondary border border-dark" style="width:70px" lang="de" hreflang="de">🇩🇪 DE</a>
-            <a href="../en/" class="btn btn-sm btn-outline-secondary border border-dark" style="width:70px" lang="en" hreflang="en">🇬🇧 EN</a>
-            <div class="dropdown">
-                <button class="btn btn-sm btn-dark dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Več jezikov">🇸🇮 SL</button>
-                <ul class="dropdown-menu dropdown-menu-end lang-menu">
-                    <li><a class="dropdown-item" href="../es/" lang="es" hreflang="es">🇪🇸 Español</a></li>
-                    <li><a class="dropdown-item" href="../fr/" lang="fr" hreflang="fr">🇫🇷 Français</a></li>
-                    <li><a class="dropdown-item" href="../pt/" lang="pt" hreflang="pt">🇵🇹 Português</a></li>
-                    <li><a class="dropdown-item" href="../tr/" lang="tr" hreflang="tr">🇹🇷 Türkçe</a></li>
-                    <li><a class="dropdown-item" href="../it/" lang="it" hreflang="it">🇮🇹 Italiano</a></li>
-                    <li><a class="dropdown-item" href="../pl/" lang="pl" hreflang="pl">🇵🇱 Polski</a></li>
-                    <li><a class="dropdown-item" href="../nl/" lang="nl" hreflang="nl">🇳🇱 Nederlands</a></li>
-                    <li><a class="dropdown-item" href="../ro/" lang="ro" hreflang="ro">🇷🇴 Română</a></li>
-                    <li><a class="dropdown-item" href="../el/" lang="el" hreflang="el">🇬🇷 Ελληνικά</a></li>
-                    <li><a class="dropdown-item" href="../hu/" lang="hu" hreflang="hu">🇭🇺 Magyar</a></li>
-                    <li><a class="dropdown-item" href="../cs/" lang="cs" hreflang="cs">🇨🇿 Čeština</a></li>
-                    <li><a class="dropdown-item" href="../sv/" lang="sv" hreflang="sv">🇸🇪 Svenska</a></li>
-                    <li><a class="dropdown-item" href="../bg/" lang="bg" hreflang="bg">🇧🇬 Български</a></li>
-                    <li><a class="dropdown-item" href="../da/" lang="da" hreflang="da">🇩🇰 Dansk</a></li>
-                    <li><a class="dropdown-item" href="../fi/" lang="fi" hreflang="fi">🇫🇮 Suomi</a></li>
-                    <li><a class="dropdown-item" href="../sk/" lang="sk" hreflang="sk">🇸🇰 Slovenčina</a></li>
-                    <li><a class="dropdown-item" href="../hr/" lang="hr" hreflang="hr">🇭🇷 Hrvatski</a></li>
-                    <li><a class="dropdown-item" href="../lt/" lang="lt" hreflang="lt">🇱🇹 Lietuvių</a></li>
-                    <li><a class="dropdown-item active" aria-current="page" href="./" lang="sl" hreflang="sl">🇸🇮 Slovenščina</a></li>
-                    <li><a class="dropdown-item" href="../lv/" lang="lv" hreflang="lv">🇱🇻 Latviešu</a></li>
-                    <li><a class="dropdown-item" href="../et/" lang="et" hreflang="et">🇪🇪 Eesti</a></li>
-                    <li><a class="dropdown-item" href="../ga/" lang="ga" hreflang="ga">🇮🇪 Gaeilge</a></li>
-                    <li><a class="dropdown-item" href="../mt/" lang="mt" hreflang="mt">🇲🇹 Malti</a></li>
+        <div class="mt-toolbar-group lang-switch">
+            <a class="mt-btn" href="../" lang="de" hreflang="de" title="Deutsch"><span>DE<span aria-hidden="true"> · 🇩🇪</span></span></a>
+            <a class="mt-btn" href="../en/" lang="en" hreflang="en" title="English"><span>EN<span aria-hidden="true"> · 🇬🇧</span></span></a>
+            <a class="mt-btn" href="./" lang="sl" hreflang="sl" title="Slovenščina" aria-current="true"><span>SL<span aria-hidden="true"> · 🇸🇮</span></span></a>
+            <details class="lang-more">
+                <summary class="mt-btn" aria-label="Več jezikov">+22</summary>
+                <ul class="lang-menu">
+                    <li><a href="../es/" lang="es" hreflang="es"><span class="lang-code"><span class="lang-letters">ES</span><span aria-hidden="true"> · 🇪🇸</span></span>Español</a></li>
+                    <li><a href="../fr/" lang="fr" hreflang="fr"><span class="lang-code"><span class="lang-letters">FR</span><span aria-hidden="true"> · 🇫🇷</span></span>Français</a></li>
+                    <li><a href="../pt/" lang="pt" hreflang="pt"><span class="lang-code"><span class="lang-letters">PT</span><span aria-hidden="true"> · 🇵🇹</span></span>Português</a></li>
+                    <li><a href="../tr/" lang="tr" hreflang="tr"><span class="lang-code"><span class="lang-letters">TR</span><span aria-hidden="true"> · 🇹🇷</span></span>Türkçe</a></li>
+                    <li><a href="../it/" lang="it" hreflang="it"><span class="lang-code"><span class="lang-letters">IT</span><span aria-hidden="true"> · 🇮🇹</span></span>Italiano</a></li>
+                    <li><a href="../pl/" lang="pl" hreflang="pl"><span class="lang-code"><span class="lang-letters">PL</span><span aria-hidden="true"> · 🇵🇱</span></span>Polski</a></li>
+                    <li><a href="../nl/" lang="nl" hreflang="nl"><span class="lang-code"><span class="lang-letters">NL</span><span aria-hidden="true"> · 🇳🇱</span></span>Nederlands</a></li>
+                    <li><a href="../ro/" lang="ro" hreflang="ro"><span class="lang-code"><span class="lang-letters">RO</span><span aria-hidden="true"> · 🇷🇴</span></span>Română</a></li>
+                    <li><a href="../el/" lang="el" hreflang="el"><span class="lang-code"><span class="lang-letters">EL</span><span aria-hidden="true"> · 🇬🇷</span></span>Ελληνικά</a></li>
+                    <li><a href="../hu/" lang="hu" hreflang="hu"><span class="lang-code"><span class="lang-letters">HU</span><span aria-hidden="true"> · 🇭🇺</span></span>Magyar</a></li>
+                    <li><a href="../cs/" lang="cs" hreflang="cs"><span class="lang-code"><span class="lang-letters">CS</span><span aria-hidden="true"> · 🇨🇿</span></span>Čeština</a></li>
+                    <li><a href="../sv/" lang="sv" hreflang="sv"><span class="lang-code"><span class="lang-letters">SV</span><span aria-hidden="true"> · 🇸🇪</span></span>Svenska</a></li>
+                    <li><a href="../bg/" lang="bg" hreflang="bg"><span class="lang-code"><span class="lang-letters">BG</span><span aria-hidden="true"> · 🇧🇬</span></span>Български</a></li>
+                    <li><a href="../da/" lang="da" hreflang="da"><span class="lang-code"><span class="lang-letters">DA</span><span aria-hidden="true"> · 🇩🇰</span></span>Dansk</a></li>
+                    <li><a href="../fi/" lang="fi" hreflang="fi"><span class="lang-code"><span class="lang-letters">FI</span><span aria-hidden="true"> · 🇫🇮</span></span>Suomi</a></li>
+                    <li><a href="../sk/" lang="sk" hreflang="sk"><span class="lang-code"><span class="lang-letters">SK</span><span aria-hidden="true"> · 🇸🇰</span></span>Slovenčina</a></li>
+                    <li><a href="../hr/" lang="hr" hreflang="hr"><span class="lang-code"><span class="lang-letters">HR</span><span aria-hidden="true"> · 🇭🇷</span></span>Hrvatski</a></li>
+                    <li><a href="../lt/" lang="lt" hreflang="lt"><span class="lang-code"><span class="lang-letters">LT</span><span aria-hidden="true"> · 🇱🇹</span></span>Lietuvių</a></li>
+                    <li><a href="../lv/" lang="lv" hreflang="lv"><span class="lang-code"><span class="lang-letters">LV</span><span aria-hidden="true"> · 🇱🇻</span></span>Latviešu</a></li>
+                    <li><a href="../et/" lang="et" hreflang="et"><span class="lang-code"><span class="lang-letters">ET</span><span aria-hidden="true"> · 🇪🇪</span></span>Eesti</a></li>
+                    <li><a href="../ga/" lang="ga" hreflang="ga"><span class="lang-code"><span class="lang-letters">GA</span><span aria-hidden="true"> · 🇮🇪</span></span>Gaeilge</a></li>
+                    <li><a href="../mt/" lang="mt" hreflang="mt"><span class="lang-code"><span class="lang-letters">MT</span><span aria-hidden="true"> · 🇲🇹</span></span>Malti</a></li>
                 </ul>
-            </div>
+            </details>
         </div>
-    </div>
+    </nav>
 
     <main class="resume">
 
-        <header class="resume-header">
+        <header class="resume-header mt-header">
             <div class="header-text">
-            <div class="name-row">
-                <h1 class="resume-name">Mustafa Tufan</h1>
-                <div class="social d-print-none">
-                    <a href="https://www.linkedin.com/in/mustafatufan" aria-label="LinkedIn"><i class="fab fa-linkedin fa-fw h4 text-dark"></i></a>
-                    <a href="https://github.com/mustafatufan" aria-label="GitHub"><i class="fab fa-github fa-fw h4 text-dark"></i></a>
-                    <a href="https://x.com/_mustafatufan/all" aria-label="X"><i class="fab fa-x-twitter fa-fw h4 text-dark"></i></a>
-                    <a href="https://gitlab.com/mustafatufan" aria-label="GitLab"><i class="fab fa-gitlab fa-fw h4 text-dark"></i></a>
-                    <a href="https://hub.docker.com/u/mustafatufan" aria-label="Docker Hub"><i class="fab fa-docker fa-fw h4 text-dark"></i></a>
-                    <a href="https://www.hackerrank.com/mustafatufan" aria-label="HackerRank"><i class="fab fa-hackerrank fa-fw h4 text-dark"></i></a>
-                    <a href="https://medium.com/@mustafatufan" aria-label="Medium"><i class="fab fa-medium fa-fw h4 text-dark"></i></a>
-                    <span class="social-handle font-monospace">/mustafatufan</span>
+                <div class="mt-nameblock">
+                    <h1 class="resume-name mt-name">Mustafa Tufan</h1>
+                    <p class="headline mt-title"><span class="title-part">Višji programski inženir |</span> <span class="title-part">Backend in full stack razvijalec</span><br><span class="title-part">Java, Kotlin, Spring Boot, Python, SQL |</span> <span class="title-part">Razvoj s pomočjo UI</span></p>
                 </div>
+                <div class="contact-rows">
+                <ul class="contact mt-contact">
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.62" y="1" width="12.76" height="22" rx="2.64"/><path d="M10.24 19.48H13.76"/></svg><a href="tel:+4916095750531">+49 160 95750531</a></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.08" width="22" height="15.84" rx="1.76" stroke-linejoin="round"/><path d="M2.1 5.84L12 12L21.9 5.84" stroke-linejoin="round"/></svg><a href="mailto:kontakt@mustafatufan.de">kontakt@mustafatufan.de</a></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23L6.27 13.728A7.48 7.48 0 1 1 17.73 13.728Z" stroke-linejoin="round"/><circle cx="12" cy="8.92" r="2.64"/></svg><span>47057 Duisburg, Nemčija</span></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><ellipse cx="12" cy="12" rx="4.4" ry="11"/><path d="M1 12H23"/></svg><a href="https://mustafatufan.de/sl/">mustafatufan.de/sl</a></li>
+                </ul>
+                <ul class="contact mt-contact contact-print">
+                    <li><a href="https://www.linkedin.com/in/mustafatufan">linkedin.com/in/mustafatufan</a></li>
+                    <li><a href="https://github.com/mustafatufan">github.com/mustafatufan</a></li>
+                </ul>
+                </div>
+                <p class="social no-print">
+                    <a href="https://www.linkedin.com/in/mustafatufan">LinkedIn</a>
+                    <a href="https://github.com/mustafatufan">GitHub</a>
+                    <a href="https://www.hackerrank.com/mustafatufan">HackerRank</a>
+                    <a href="https://medium.com/@mustafatufan">Medium</a>
+                    <span class="social-handle">/mustafatufan</span>
+                </p>
+                <p class="status"><b>Delovno dovoljenje v Nemčiji:</b> Chancenkarte (karta priložnosti), vizumsko sponzorstvo ni potrebno</p>
+                <p class="status"><b>Razpoložljivost:</b> takoj, za delo na lokaciji, hibridno ali na daljavo</p>
             </div>
-            <p class="headline">Višji programski inženir | Backend in full stack razvijalec | Java, Kotlin, Spring Boot, Python</p>
-            <ul class="contact">
-                <li><i class="fas fa-home fa-fw" aria-hidden="true"></i>47057 Duisburg, Nemčija</li>
-                <li><i class="fas fa-phone fa-fw" aria-hidden="true"></i><a href="tel:+4916095750531">+49 160 95750531</a></li>
-                <li><i class="fas fa-envelope fa-fw" aria-hidden="true"></i><a href="mailto:kontakt@mustafatufan.de">kontakt@mustafatufan.de</a></li>
-            </ul>
-            <ul class="contact d-none d-print-flex">
-                <li><a href="https://www.linkedin.com/in/mustafatufan">linkedin.com/in/mustafatufan</a></li>
-                <li><a href="https://github.com/mustafatufan">github.com/mustafatufan</a></li>
-                <li><a href="https://mustafatufan.de/sl/">mustafatufan.de/sl</a></li>
-            </ul>
-            <p class="status"><b>Delovno dovoljenje v Nemčiji:</b> Chancenkarte (karta priložnosti), vizumsko sponzorstvo ni potrebno</p>
-            <p class="status"><b>Razpoložljivost:</b> takoj, za delo na lokaciji, hibridno ali na daljavo</p>
-            </div>
-            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo-print d-none d-print-block">
+            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo mt-photo" width="190" height="190">
         </header>
 
-        <section class="summary-row">
-            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo d-print-none">
-            <div class="summary-text">
-                <h2>Profil</h2>
-                <p class="text-justify">
-                    Višji programski inženir z več kot 10 leti izkušenj kot backend razvijalec v Javi in Kotlinu ter full stack inženir v fintechu, bančništvu, zavarovalništvu in kriptovalutah, z magisterijem iz financ. Glavne tehnologije: Java, Kotlin, Python, Spring Boot in SQL. Pri Allianzu sem izvedel regulatorne projekte pokojninskega varčevanja in varstva podatkov, v zagonskem podjetju za naložbe v kriptovalute sem delal hkrati kot programski inženir in edini podatkovni analitik ter vzdrževal trgovalni sistem, povezan z borzo Borsa Istanbul. Razvijam in upravljam lastne projekte v produkciji, med njimi SoloChance.org z več kot 5 milijoni zahtevkov mesečno in 40.000 edinstvenimi uporabniki. Vsak dan uporabljam razvoj s pomočjo umetne inteligence (Claude Code, GitHub Copilot, Gemini, ChatGPT) in rezultate vedno preverim v uradni dokumentaciji.
-                </p>
-            </div>
+        <section>
+            <h2 class="mt-heading">Profil</h2>
+            <p>
+                Višji programski inženir z več kot 10 leti izkušenj kot backend razvijalec v Javi in Kotlinu ter full stack inženir v fintechu, bančništvu, zavarovalništvu in kriptovalutah, z magisterijem iz financ. Glavne tehnologije: Java, Kotlin, Python, Spring Boot in SQL. Pri Allianzu sem izvedel regulatorne projekte pokojninskega varčevanja in varstva podatkov, v zagonskem podjetju za naložbe v kriptovalute sem delal hkrati kot programski inženir in edini podatkovni analitik ter vzdrževal trgovalni sistem, povezan z borzo Borsa Istanbul. Razvijam in upravljam lastne projekte v produkciji, med njimi SoloChance.org z več kot 5 milijoni zahtevkov mesečno in 40.000 edinstvenimi uporabniki. Vsak dan uporabljam razvoj s pomočjo umetne inteligence (Claude Code, GitHub Copilot, Gemini, ChatGPT) in rezultate vedno preverim v uradni dokumentaciji.
+            </p>
         </section>
 
         <section>
-            <h2>Znanja</h2>
+            <h2 class="mt-heading">Znanja</h2>
             <ul class="skills">
                 <li><b>Programski jeziki:</b> Java, Kotlin, Python, SQL, PL/SQL, TypeScript, JavaScript, Dart, C/C++</li>
                 <li><b>Backend:</b> Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, Microservices, WebSocket, Multithreading</li>
@@ -229,248 +222,239 @@
         </section>
 
         <section>
-            <h2>Delovne izkušnje <small class="text-muted d-print-none">(10+ let)</small></h2>
+            <h2 class="mt-heading">Delovne izkušnje <span class="no-print">(10+ let)</span></h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Višji programski inženir</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">02/2023 - 08/2026 <span class="entry-duration">(3 leta 6 mesecev)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Višji programski inženir</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">02/2023 - 08/2026 <span class="entry-duration mt-entry-duration">(3 leta 6 mesecev)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.allianz.com" class="fw-bold">Allianz</a>, <span class="text-muted">Izmir, Turčija</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.allianz.com">Allianz</a>, <span>Izmir, Turčija</span></p>
+                <ul>
                     <li>Razvoj in vzdrževanje zalednih storitev za produkte zasebnega pokojninskega varčevanja in zavarovanj z Javo, Spring Bootom, JPA, Hibernate in PL/SQL v ekipi Scrum.</li>
                     <li>Izvedba projekta Test Data Management (TDM), obsežnega projekta varstva podatkov, ki ga zahteva KVKK (turška ustreznica GDPR): maskiranje in anonimizacija vseh produkcijskih podatkov na vseh testnih strežnikih, v sodelovanju z vsemi oddelki podjetja.</li>
                     <li>Izvedba projekta Temlik, regulatornega poslovnega procesa, ki strankam zasebnega pokojninskega varčevanja omogoča, da prihranke uporabijo kot zavarovanje na kreditnih trgih.</li>
                     <li>Izvedba projekta Kısmen Ödeme (delno izplačilo), regulatornega poslovnega procesa, ki strankam zasebnega pokojninskega varčevanja omogoča delni dvig sredstev.</li>
                     <li>Centralizacija storitev za soglasja za komuniciranje, ki so bile razpršene po več projektih.</li>
                 </ul>
-                <p class="entry-tech"><b>Področje in tehnologije:</b> Zavarovalništvo, Pokojninsko varčevanje, Varstvo podatkov, Java, Spring Boot, JPA, Hibernate, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence</p>
+                <p class="entry-tech mt-entry-tech"><b>Področje in tehnologije:</b> Zavarovalništvo, Pokojninsko varčevanje, Varstvo podatkov, Java, Spring Boot, JPA, Hibernate, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Programski inženir &amp; podatkovni analitik</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">09/2019 - 12/2022 <span class="entry-duration">(3 leta 4 mesece)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Programski inženir &amp; podatkovni analitik</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">09/2019 - 12/2022 <span class="entry-duration mt-entry-duration">(3 leta 4 mesece)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.changeinvest.com/" class="fw-bold">Change</a>, <span class="text-muted">Talin, Estonija</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.changeinvest.com/">Change</a>, <span>Talin, Estonija</span></p>
+                <ul>
                     <li>Zaledni (Kotlin, mikrostoritve Spring Boot) in čelni (Flutter) razvoj številnih ključnih in najpogosteje uporabljenih funkcij aplikacije za vlaganje v kriptovalute, kot so obvestila o portfelju in cenah, grafi portfelja in donosnosti ter razdelek z novicami.</li>
                     <li>Integracija plačil s kreditno kartico EveryPay, kripto debetne kartice Visa podjetja Contis ter sledenja s Customer.io in Mixpanelom.</li>
                     <li>Poleg inženirske vloge edini podatkovni analitik v podjetju: popolno poznavanje podatkovne baze produkta, avtomatizirana poročila ter vizualizacija in predstavitev rezultatov produktnim ekipam in najvišjemu vodstvu.</li>
                     <li>Poizvedbe in poročila za odkrivanje goljufij, ki so razkrila več goljufij v petmestnih zneskih in eno v šestmestnem.</li>
                 </ul>
-                <p class="entry-tech"><b>Področje in tehnologije:</b> Fintech, Kriptovalute, Kotlin, Dart, TypeScript, Python, Spring Boot, Gradle, Flutter, RESTful API, Microservices, BLoC, PostgreSQL, Redshift, TDD, Code Review, Scrum, Agile, Git, Docker, Sentry, Customer.io API, Mixpanel API, Metabase, Airflow</p>
-                <p class="entry-note d-print-none">
-                    Izdelava <a href="https://www.youtube.com/watch?v=4i90WbdHafo">videoprodukcije</a> za podjetje, vključno s snemanjem in montažo, v prvih dneh pandemije COVID-19.
+                <p class="entry-tech mt-entry-tech"><b>Področje in tehnologije:</b> Fintech, Kriptovalute, Kotlin, Dart, TypeScript, Python, Spring Boot, Gradle, Flutter, RESTful API, Microservices, BLoC, PostgreSQL, Redshift, TDD, Code Review, Scrum, Agile, Git, Docker, Sentry, Customer.io API, Mixpanel API, Metabase, Airflow</p>
+                <p class="entry-note no-print">
+                    Izdelava <a class="mt-link" href="https://www.youtube.com/watch?v=4i90WbdHafo">videoprodukcije</a> za podjetje, vključno s snemanjem in montažo, v prvih dneh pandemije COVID-19.
                 </p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Programski inženir</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">05/2019 - 08/2019 <span class="entry-duration">(4 mesece)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Programski inženir</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">05/2019 - 08/2019 <span class="entry-duration mt-entry-duration">(4 mesece)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://avalah.ee" class="fw-bold">Avatud Lahendused</a>, <span class="text-muted">Tartu, Estonija</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://avalah.ee">Avatud Lahendused</a>, <span>Tartu, Estonija</span></p>
+                <ul>
                     <li>Razvoj prilagojenih modulov Odoo ERP v Pythonu in JavaScriptu za estonska gradbena in proizvodna podjetja.</li>
                 </ul>
-                <p class="entry-tech"><b>Področje in tehnologije:</b> ERP, Python, JavaScript, Odoo, PostgreSQL, Kanban, Git, Docker, Sentry</p>
+                <p class="entry-tech mt-entry-tech"><b>Področje in tehnologije:</b> ERP, Python, JavaScript, Odoo, PostgreSQL, Kanban, Git, Docker, Sentry</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Programski inženir</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">07/2018 - 04/2019 <span class="entry-duration">(10 mesecev)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Programski inženir</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">07/2018 - 04/2019 <span class="entry-duration mt-entry-duration">(10 mesecev)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.allianz.com" class="fw-bold">Allianz</a>, <span class="text-muted">Izmir, Turčija</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.allianz.com">Allianz</a>, <span>Izmir, Turčija</span></p>
+                <ul>
                     <li>Samostojen razvoj odjemalca Allianz Messenger Client, odvisnosti, ki jo drugi projekti uporabljajo za pošiljanje SMS-ov in e-pošte.</li>
                     <li>Refaktoriranje starejših (legacy) projektov kot član ekipe Scrum.</li>
                 </ul>
-                <p class="entry-tech"><b>Področje in tehnologije:</b> Zavarovalništvo, Java, Spring Boot, JPA, Hibernate, EJB, Oracle ADF, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence, Oracle WebLogic</p>
+                <p class="entry-tech mt-entry-tech"><b>Področje in tehnologije:</b> Zavarovalništvo, Java, Spring Boot, JPA, Hibernate, EJB, Oracle ADF, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence, Oracle WebLogic</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Programski inženir</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">03/2016 - 06/2018 <span class="entry-duration">(2 leti 4 mesece)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Programski inženir</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">03/2016 - 06/2018 <span class="entry-duration mt-entry-duration">(2 leti 4 mesece)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.infina.com.tr/index_en.html" class="fw-bold">Infina</a>, <span class="text-muted">Istanbul, Turčija</span></p>
-                <ul class="text-justify">
-                    <li>Vzdrževanje sistema <a href="https://www.infina.com.tr/infleks-trade-en.html">Infleks Trade</a>, trgovalnega sistema, ki v realnem času pošilja naročila na borzo Borsa Istanbul.</li>
-                    <li>Razvoj računovodskih modulov in modulov za stranke v sistemih <a href="https://www.infina.com.tr/infleks-operasyon-en.html">Infleks Operation</a> in <a href="https://www.infina.com.tr/infleks-varlik-en.html">Infleks Wealth Management</a> kot edini razvijalec teh modulov v ekipi ter vzdrževanje modulov za sklade in izvedene finančne instrumente.</li>
+                <p class="entry-org mt-entry-org"><a href="https://www.infina.com.tr/index_en.html">Infina</a>, <span>Istanbul, Turčija</span></p>
+                <ul>
+                    <li>Vzdrževanje sistema <a class="mt-link" href="https://www.infina.com.tr/infleks-trade-en.html">Infleks Trade</a>, trgovalnega sistema, ki v realnem času pošilja naročila na borzo Borsa Istanbul.</li>
+                    <li>Razvoj računovodskih modulov in modulov za stranke v sistemih <a class="mt-link" href="https://www.infina.com.tr/infleks-operasyon-en.html">Infleks Operation</a> in <a class="mt-link" href="https://www.infina.com.tr/infleks-varlik-en.html">Infleks Wealth Management</a> kot edini razvijalec teh modulov v ekipi ter vzdrževanje modulov za sklade in izvedene finančne instrumente.</li>
                 </ul>
-                <p class="entry-tech"><b>Področje in tehnologije:</b> Fintech, Borza, Investicijsko bančništvo, Java, Spring Boot, JSP, JSF, PrimeFaces, JasperReports, Eclipse Rich Client Platform, JUnit, SAX Parser, Apache Maven, Apache Ant, Multithreading, SOAP, Sybase, MSSQL, PL/SQL, Oracle TimesTen, Scrum, Agile, Kanban, Git, CVS, Hudson, Jenkins, CI/CD, Apache Tomcat, WildFly</p>
-                <p class="entry-note d-print-none">
-                    Zmagovalec internega natečaja za nov slogan podjetja, ki je slogan, uporabljan od leta 2004, zamenjal s sloganom <i>Innovation for Finance</i>
+                <p class="entry-tech mt-entry-tech"><b>Področje in tehnologije:</b> Fintech, Borza, Investicijsko bančništvo, Java, Spring Boot, JSP, JSF, PrimeFaces, JasperReports, Eclipse Rich Client Platform, JUnit, SAX Parser, Apache Maven, Apache Ant, Multithreading, SOAP, Sybase, MSSQL, PL/SQL, Oracle TimesTen, Scrum, Agile, Kanban, Git, CVS, Hudson, Jenkins, CI/CD, Apache Tomcat, WildFly</p>
+                <p class="entry-note no-print">
+                    Zmagovalec internega natečaja za nov slogan podjetja: <i>Innovation for Finance</i> je zamenjal slogan, ki je bil v uporabi od leta 2004.
                 </p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Prakse iz programskega inženirstva</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2012 - 2015</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Prakse iz programskega inženirstva</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2012 - 2015</p>
                 </div>
-                <p class="entry-org"><b>Emeltek</b>, <a href="http://www.netix.com.tr" class="fw-bold">Netix</a>, <a href="https://dreamharvesters.com" class="fw-bold">Dream Harvesters</a></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><b>Emeltek</b>, <a href="http://www.netix.com.tr">Netix</a>, <a href="https://dreamharvesters.com">Dream Harvesters</a></p>
+                <ul>
                     <li>Razvoj in objava aplikacij za Android, mobilnih iger in razvojnih orodij med več praksami.</li>
                 </ul>
             </article>
         </section>
 
         <section>
-            <h2>Osebni projekti</h2>
+            <h2 class="mt-heading">Osebni projekti</h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://SoloChance.org">SoloChance.org</a><span class="entry-what">, kalkulator možnosti pri solo rudarjenju</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2024 - danes <span class="entry-duration">(v produkciji)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://SoloChance.org">SoloChance.org</a><span class="entry-what mt-entry-what">, kalkulator možnosti pri solo rudarjenju</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2024 - danes <span class="entry-duration mt-entry-duration">(v produkciji)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Izračunava možnosti solo rudarjenja za rudarje kriptovalut prek uporabniku prijaznega vmesnika in javnega REST API-ja, z več kot 5 milijoni zahtevkov mesečno in 40.000 edinstvenimi uporabniki.</li>
-                    <li>Najbolj priljubljeno orodje med domačimi in ljubiteljskimi rudarji za izračun možnosti glede na trenutni hashrate omrežja in mogočih zaslužkov, omenjeno v <a href="https://www.youtube.com/results?search_query=%22solochance.org%22">stotinah videoposnetkov na YouTubu</a>.</li>
+                    <li>Najbolj priljubljeno orodje med domačimi in ljubiteljskimi rudarji za izračun možnosti glede na trenutni hashrate omrežja in mogočih zaslužkov, omenjeno v <a class="mt-link" href="https://www.youtube.com/results?search_query=%22solochance.org%22">stotinah videoposnetkov na YouTubu</a>.</li>
                 </ul>
-                <p class="entry-tech"><b>Tehnologije:</b> Java 17, Spring Boot, RESTful API, HTML, CSS, JavaScript, Docker, DigitalOcean</p>
+                <p class="entry-tech mt-entry-tech"><b>Tehnologije:</b> Java 17, Spring Boot, RESTful API, HTML, CSS, JavaScript, Docker, DigitalOcean</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://bch.ee">bch.ee Parasite Pool</a> &amp; <a href="https://bitcoincash.ee">bitcoincash.ee Pool</a><span class="entry-what">, rudarska poola za Bitcoin Cash</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2026 - danes <span class="entry-duration">(v produkciji)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://bch.ee">bch.ee Parasite Pool</a> &amp; <a href="https://bitcoincash.ee">bitcoincash.ee Pool</a><span class="entry-what mt-entry-what">, rudarska poola za Bitcoin Cash</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2026 - danes <span class="entry-duration mt-entry-duration">(v produkciji)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>bch.ee Parasite Pool najditelja bloka poleg sorazmernih izplačil nagradi z bonusom 1 BCH in podpira vsako strojno opremo SHA-256, z obračunom deležev (shares) za celoten krog.</li>
                     <li>bitcoincash.ee Pool je prvi igrificirani kripto rudarski pool na svetu, ki je našel blok: deleži tekmujejo na lestvici v živo Best 13, 13 deležev z najvišjo težavnostjo si razdeli nagrado, vsa izplačila pa se izvedejo brez potrebe po zaupanju (trustless) v sami transakciji coinbase tega bloka.</li>
                     <li>Skupaj sta poola našla 17 blokov BCH in razdelila več kot 53 BCH (približno 10.000 EUR novembra 2026) dejavni skupnosti z več kot 100 uporabniki.</li>
                     <li>Zgrajena na odprtokodni rudarski programski opremi v C/C++, tehnološkem skladu, ki sem ga osvojil brez predhodnih izkušenj in hitro spravil v produkcijo, skupaj s produktnimi in poslovnimi odločitvami poleg inženirskih.</li>
                 </ul>
-                <p class="entry-tech"><b>Tehnologije:</b> C/C++, Java 21, Spring Boot, PostgreSQL, Flyway, Docker, Linux, Nginx, DigitalOcean</p>
+                <p class="entry-tech mt-entry-tech"><b>Tehnologije:</b> C/C++, Java 21, Spring Boot, PostgreSQL, Flyway, Docker, Linux, Nginx, DigitalOcean</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://testnetcasino.com">TestnetCasino.com</a><span class="entry-what">, Testnet4 faucet v slogu igralnice, brez pravega denarja</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2026 - danes <span class="entry-duration">(v produkciji)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://testnetcasino.com">TestnetCasino.com</a><span class="entry-what mt-entry-what">, Testnet4 faucet v slogu igralnice, brez pravega denarja</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2026 - danes <span class="entry-duration mt-entry-duration">(v produkciji)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Faucet za kovance Testnet4 omrežij Bitcoin in Bitcoin Cash, zasnovan kot igralnica s šestimi igralnimi avtomati, mizo za ruleto v živo in dvema mizama za poker No-Limit Texas Hold'em. Brez pravega denarja in brez vplačil.</li>
                     <li>Igre provably fair z objavljenimi zgoščenimi vrednostmi semen (seed), ki jih lahko preveri vsakdo, glavna knjiga z dvostavnim knjigovodstvom, prijava s passkeyjem in denarnico, ruleta in poker v realnem času prek WebSocketa ter izolirana storitev za izplačila, zaščitena s stikalom kill switch.</li>
                 </ul>
-                <p class="entry-tech"><b>Tehnologije:</b> Java 21, Spring Boot, Spring Security, WebSocket, PixiJS, PostgreSQL, Testcontainers, Docker, DigitalOcean, Cloudflare</p>
+                <p class="entry-tech mt-entry-tech"><b>Tehnologije:</b> Java 21, Spring Boot, Spring Security, WebSocket, PixiJS, PostgreSQL, Testcontainers, Docker, DigitalOcean, Cloudflare</p>
             </article>
         </section>
 
         <section>
-            <h2>Izobrazba</h2>
+            <h2 class="mt-heading">Izobrazba</h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Magisterij (M.S.), Kapitalski trgi in borza</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2017 - 2019</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Magisterij (M.S.), Kapitalski trgi in borza</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2017 - 2019</p>
                 </div>
-                <p class="entry-org"><a href="https://www.marmara.edu.tr/en" class="fw-bold">Univerza Marmara</a>, <span class="text-muted">Istanbul, Turčija</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.marmara.edu.tr/en">Univerza Marmara</a>, <span>Istanbul, Turčija</span></p>
+                <ul>
                     <li>Predmeti: pravo kapitalskega trga, finančna ekonometrija, finančna matematika, analiza naložb in upravljanje portfelja, trgi izvedenih finančnih instrumentov in obvladovanje tveganj, finančni trgi in institucije ter računovodstvo in finančno poročanje.</li>
-                    <li class="small">
-                        <span class="text-muted">Priznavanje v Nemčiji:</span>
-                        <a href="https://mustafatufan.de/pdf/Anabin_Marmara_University_Master_Capital_Markets_Stock_Exchange.pdf">enakovrednost po Anabinu</a> je na voljo.
+                    <li class="entry-extra">
+                        <span class="label">Priznavanje v Nemčiji:</span>
+                        <a class="mt-link" href="https://mustafatufan.de/pdf/Anabin_Marmara_University_Master_Capital_Markets_Stock_Exchange.pdf">enakovrednost po Anabinu</a> je na voljo.
                     </li>
                 </ul>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Diploma (B.S.), Programsko inženirstvo</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2010 - 2015</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Diploma (B.S.), Programsko inženirstvo</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2010 - 2015</p>
                 </div>
-                <p class="entry-org"><a href="http://www.firat.edu.tr/en" class="fw-bold">Univerza Fırat</a>, <span class="text-muted">Elazig, Turčija</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="http://www.firat.edu.tr/en">Univerza Fırat</a>, <span>Elazig, Turčija</span></p>
+                <ul>
                     <li>Predmeti: algoritmi in podatkovne strukture, objektno usmerjeno programiranje, sistemi za upravljanje podatkovnih baz, operacijski sistemi, načrtovanje in arhitektura programske opreme, spletno programiranje, informacijska varnost, omrežni sistemi, statistika in verjetnost ter umetna inteligenca. Vključeval je dve obvezni praksi in razširjen program usposabljanja na delovnem mestu.</li>
-                    <li class="small">
-                        <span class="text-muted">Priznavanje v Nemčiji:</span>
+                    <li class="entry-extra">
+                        <span class="label">Priznavanje v Nemčiji:</span>
                         enakovrednost ZAB je pridobljena in jo je mogoče predložiti na zahtevo.
                     </li>
-                    <li class="small">
-                        <span class="text-muted">Organizator in udeleženec dogodka</span>
+                    <li class="entry-extra">
+                        <span class="label">Organizator in udeleženec dogodka</span>
                         Global Game Jam Elazig:
-                        <a href="http://web.archive.org/web/20160424200215/http://archive.globalgamejam.org/sites/2012/ggj-elazig">2012</a>,
-                        <a href="http://web.archive.org/web/20201130083655/http://2013.globalgamejam.org/sites/2013/ggj-elazig">2013</a>,
-                        <a href="https://globalgamejam.org/2014/jam-sites/ggj-elazig">2014</a>
+                        <a class="mt-link" href="http://web.archive.org/web/20160424200215/http://archive.globalgamejam.org/sites/2012/ggj-elazig">2012</a>,
+                        <a class="mt-link" href="http://web.archive.org/web/20201130083655/http://2013.globalgamejam.org/sites/2013/ggj-elazig">2013</a>,
+                        <a class="mt-link" href="https://globalgamejam.org/2014/jam-sites/ggj-elazig">2014</a>
                     </li>
-                    <li class="small">
-                        <span class="text-muted">Akademska objava o Androidu v turščini:</span>
-                        <a href="https://www.researchgate.net/publication/358738737_Acik_kaynak_mobil_isletim_sistemi_Android_Isletim_Sistemi">FEEB 2011, Açık kaynak mobil işletim sistemi: Android İşletim Sistemi</a>
+                    <li class="entry-extra">
+                        <span class="label">Akademska objava o Androidu v turščini:</span>
+                        <a class="mt-link" href="https://www.researchgate.net/publication/358738737_Acik_kaynak_mobil_isletim_sistemi_Android_Isletim_Sistemi">FEEB 2011, Açık kaynak mobil işletim sistemi: Android İşletim Sistemi</a>
                     </li>
                 </ul>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Informacijska tehnologija, programiranje podatkovnih baz</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2006 - 2010</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Informacijska tehnologija, programiranje podatkovnih baz</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2006 - 2010</p>
                 </div>
-                <p class="entry-org"><b>Anatolska tehniška srednja šola Gaziemir</b>, <span class="text-muted">Izmir, Turčija</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><b>Anatolska tehniška srednja šola Gaziemir</b>, <span>Izmir, Turčija</span></p>
+                <ul>
                     <li>Štiriletni program poklicne tehniške srednje šole s specializacijo za programiranje podatkovnih baz.</li>
-                    <li class="small">
-                        <span class="text-muted">215. mesto med več kot 10.000 dijaki smeri IT na turškem državnem sprejemnem izpitu za univerze.</span>
+                    <li class="entry-extra">
+                        <span class="label">215. mesto med več kot 10.000 dijaki smeri IT na turškem državnem sprejemnem izpitu za univerze.</span>
                     </li>
                 </ul>
             </article>
         </section>
 
         <section>
-            <h2>Delovno dovoljenje in osebni podatki</h2>
-            <ul class="text-justify plain-list">
+            <h2 class="mt-heading">Delovno dovoljenje in osebni podatki</h2>
+            <ul class="plain-list">
                 <li>V Nemčijo sem se preselil septembra 2026 s Chancenkarte (karto priložnosti). Za delo vizumsko sponzorstvo ni potrebno.</li>
                 <li>Moja nemščina je trenutno na začetni ravni; moj cilj je doseči B1 do aprila 2027 in B2 do oktobra 2027.</li>
                 <li>Moji načrti za Nemčijo so dolgoročni in trdni: odločen sem ostati, delati, prispevati, se vključiti, spoznati nemški način življenja in na koncu postati državljan.</li>
                 <li>Datum rojstva: 13. november 1992. Vozniško dovoljenje: kategorija B (od leta 2012).</li>
-                <li>Zanimanja: solo rudarjenje Bitcoina, avtomobili, astronomija in znanost. Več na <a href="https://mustafatufan.de/sl/beyond.html">mustafatufan.de/sl/beyond.html</a>.</li>
+                <li>Zanimanja: solo rudarjenje Bitcoina, avtomobili, astronomija in znanost. Več na <a class="mt-link" href="https://mustafatufan.de/sl/beyond.html">mustafatufan.de/sl/beyond.html</a>.</li>
             </ul>
         </section>
 
-        <section class="d-print-none">
-            <h2>Priporočila</h2>
-            <p class="plain">Na voljo na zahtevo.</p>
+        <section class="no-print">
+            <h2 class="mt-heading">Priporočila</h2>
+            <p>Na voljo na zahtevo.</p>
         </section>
 
-        <section class="d-print-none">
-            <h2>Ključne besede</h2>
-            <p class="plain text-muted small">10 let izkušenj, Senior, Java razvijalec, Full stack razvijalec, Backend inženir, Product Engineer, Data Engineer, Podatkovni analitik, Forward Deployed Engineer</p>
+        <section class="no-print">
+            <h2 class="mt-heading">Ključne besede</h2>
+            <p class="mt-small">10 let izkušenj, Senior, Java razvijalec, Full stack razvijalec, Backend inženir, Product Engineer, Data Engineer, Podatkovni analitik, Forward Deployed Engineer</p>
         </section>
 
     </main>
 
-    <footer class="footer text-center d-print-none mt-4">
-        <div class="container">
-            <img src="../images/icon_domain.svg" alt="Mustafa Tufan" class="rounded img-fluid m-2" data-bs-toggle="tooltip"
-                 data-bs-html="true" data-bs-placement="right"
-                 title="<i class=&quot;fas fa-code fa-fw&quot;></i><span class=&quot;font-monospace&quot;> z </span><i class=&quot;fas fa-heart fa-fw&quot;></i><span class=&quot;font-monospace&quot;> &amp; </span><i class=&quot;fas fa-coffee fa-fw&quot;></i>"
-                 style="max-height:156px; max-width: 156px">
-            <p class="text-muted">Spletna stran z življenjepisom za tiskanje &copy; 2019 - 2026 Mustafa Tufan</p>
-            <a class="github-button" href="https://github.com/mustafatufan/mustafatufan.github.io" data-size="large"
-               aria-label="Star mustafatufan/mustafatufan.github.io on GitHub">Dodaj zvezdico na GitHubu</a>
-        </div>
-    </footer>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-<script async defer src="https://buttons.github.io/buttons.js"></script>
-<script src="../js/tooltip.js"></script>
+<footer class="mt-band mt-footer" data-theme="back">
+    <a class="mt-domain" href="./">mustafatufan.de</a>
+    <p>&copy; 2019 - 2026 Mustafa Tufan</p>
+</footer>
+
+<script src="../js/menu.js" defer></script>
 
 </body>
 

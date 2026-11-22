@@ -9,7 +9,7 @@
     "ui_eco": "Lütfen yazdırmadan önce çevreyi düşünün.",
     "ui_more_languages": "Diğer diller",
 
-    "headline": "Kıdemli Yazılım Mühendisi | Backend ve Full Stack Geliştirici | Java, Kotlin, Spring Boot, Python",
+    "headline": "Kıdemli Yazılım Mühendisi | Backend ve Full Stack Geliştirici | Java, Kotlin, Spring Boot, Python, SQL | Yapay Zekâ Destekli Geliştirme",
     "country_germany": "Almanya",
     "country_turkey": "Türkiye",
     "country_estonia": "Estonya",
@@ -74,7 +74,7 @@
     "j2_b2": "EveryPay kredi kartı ödemelerini, Contis kripto Visa banka kartını ve Customer.io ile Mixpanel takibini entegre ettim.",
     "j2_b3": "Mühendislik görevimin yanında şirketin tek veri analisti olarak çalıştım: ürün veritabanına tümüyle hâkim oldum, otomatik raporlar hazırladım, sonuçları görselleştirip ürün ekiplerine ve üst yönetime sundum.",
     "j2_b4": "Birden fazla beş haneli ve bir altı haneli dolandırıcılık vakasını ortaya çıkaran dolandırıcılık tespit sorguları ve raporları geliştirdim.",
-    "j2_note": "COVID-19'un ilk günlerinde şirket için çekimi ve kurgusu dahil [[video|bir video prodüksiyonu]] hazırladım.",
+    "j2_note": "COVID-19 pandemisinin ilk günlerinde şirket için çekimi ve kurgusu dahil [[video|bir video prodüksiyonu]] hazırladım.",
 
     "j3_b1": "Estonyalı inşaat ve imalat şirketleri için Python ve JavaScript ile özel Odoo ERP modülleri geliştirdim.",
 
@@ -83,7 +83,7 @@
 
     "j5_b1": "Borsa İstanbul'a gerçek zamanlı alım satım emirleri gönderen [[infleks_trade|Infleks Trade]] sisteminin bakımını yaptım.",
     "j5_b2": "[[infleks_operation|Infleks Operation]] ve [[infleks_wealth|Infleks Wealth Management]] ürünlerinin muhasebe ve müşteri modüllerini, ekipte bu modüllerin tek geliştiricisi olarak geliştirdim; fon ve türev araç modüllerinin bakımını yaptım.",
-    "j5_note": "Şirkete yeni bir slogan bulmak için düzenlenen şirket içi yarışmayı kazandım; 2004'ten beri kullanılan slogan <i>Innovation for Finance</i> ile değiştirildi",
+    "j5_note": "Şirkete yeni bir slogan bulmak için düzenlenen şirket içi yarışmayı kazandım; 2004'ten beri kullanılan slogan <i>Innovation for Finance</i> ile değiştirildi.",
 
     "j6_b1": "Çeşitli stajlarda Android uygulamaları, mobil oyunlar ve geliştirme araçları geliştirip yayımladım.",
 
@@ -136,7 +136,7 @@
     "b_desc": "Hobiler, ilgi alanları ve kodun arkasındaki insan.",
     "b_keywords": "Kültürel uyum, hobiler, ilgi alanları, kişisel",
     "b_back": "Özgeçmişe dön",
-    "b_intro": "İşe alım yalnızca teknik becerilerden ibaret değil. Ekibinizin kültürüne gerçekten uyan birini bulmak da en az o kadar önemli ve bunun sürecin en zor kısımlarından biri olduğunu biliyorum. Bu sayfayı tam da bu yüzden hazırladım. Burada benim profesyonel olmayan, kişisel tarafımı bulacaksınız: ilgi alanlarımı, değerlerimi ve kodun ötesinde nasıl biri olduğumu. Umarım daha bütünlüklü bir fikir edinmenize yardımcı olur.",
+    "b_intro": "İşe alım yalnızca teknik becerilerden ibaret değil. Ekibinizin kültürüne gerçekten uyan birini bulmak da en az o kadar önemli ve bunun sürecin en zor kısımlarından biri olduğunu biliyorum. Bu sayfayı tam da bu yüzden hazırladım. Burada benim iş dışındaki, kişisel tarafımı bulacaksınız: ilgi alanlarımı, değerlerimi ve kodun ötesinde nasıl biri olduğumu. Umarım daha bütünlüklü bir fikir edinmenize yardımcı olur.",
     "b_h_basics": "Önce Temel Konular",
     "b_basics": "Çeşitliliğe her biçimiyle saygı duyuyor ve değer veriyorum. Bir çalışma arkadaşında en çok önemsediğim şeyler iş ahlakı, merak ve iş birliğine açıklık. İstanbul, İzmir, Tartu ve Tallinn'de çok kültürlü ekiplerde çalıştım ve farklı ortamların getirdiği bakış açılarından gerçekten keyif alıyorum.",
     "b_h_workplace": "Bir Sonraki İşyerimden Beklentim",

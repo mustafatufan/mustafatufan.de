@@ -62,6 +62,15 @@ LANGS = [
 PRIMARY = LANGS[0][0]
 # Languages with their own button. The rest go into the "more languages" menu.
 PINNED = 2
+# In the menu the letters of a code stand in a box of one width, so the dots
+# and the flags line up although "FI" is half as wide as "GA".
+MENU_LETTERS = '<span class="lang-letters">%s</span>'
+# Poppins has no Greek, no Cyrillic and no Maltese ħ. These pages are set in
+# the system face as a whole (class "system-face"), never in two faces.
+SYSTEM_FACE = {'el', 'bg', 'mt'}
+FONT_PRELOAD = ''.join(
+    '    <link rel="preload" href="{{root}}fonts/Poppins-%s-latin.woff2" as="font" type="font/woff2" crossorigin>\n' % weight
+    for weight in ('Regular', 'Medium')).rstrip('\n')
 
 # Targets of the [[key|text]] links inside the texts.
 LINKS = {
@@ -95,7 +104,7 @@ PAGES = {'index': 'resume.html', 'beyond': 'beyond.html'}
 # Print: every resume has to fit on two A4 pages. Languages that run longer
 # than English get a slightly smaller print font, found by --pdf.
 PRINT_SIZE = 9.0
-PRINT_SIZE_MIN = 8.0
+PRINT_SIZE_MIN = 7.6
 MAX_PAGES = 2
 
 TOKEN = re.compile(r'\{\{\s*([a-z0-9_]+)(?:\|(attr|text|json))?\s*\}\}')
@@ -160,10 +169,10 @@ def expand_links(value, code):
             return '<span class="text-nowrap">%s</span>' % text
         if key == 'beyond':
             target = url(code, 'beyond')
-            return '<a href="%s">%s</a>' % (target, target.split('//', 1)[1])
+            return '<a class="mt-link" href="%s">%s</a>' % (target, target.split('//', 1)[1])
         if key not in LINKS:
             sys.exit('%s.json: unknown link [[%s]]' % (code, key))
-        return '<a href="%s">%s</a>' % (LINKS[key], text)
+        return '<a class="mt-link" href="%s">%s</a>' % (LINKS[key], text)
     return LINK.sub(link, value)
 
 
@@ -196,6 +205,31 @@ def render(template, values, code):
     return TOKEN.sub(token, template)
 
 
+# Postcode and town, as on the business card. A German reader needs no country;
+# every other language names it.
+ADDRESS = '47057 Duisburg'
+
+
+def address(code, text):
+    return ADDRESS if code == 'de' else '%s, %s' % (ADDRESS, text['country_germany'])
+
+
+# The title line is set on two lines: the roles first, then the technologies.
+TITLE_BREAK_AFTER = 2
+
+
+def title_parts(title):
+    """The title line on two lines, broken after the second part, where no bar
+    is written. Each part is a span of its own, so that a line that is still
+    too long ends after a bar and not in the middle of "Java, Kotlin"."""
+    parts = title.split(' | ')
+    lines = [parts[:TITLE_BREAK_AFTER], parts[TITLE_BREAK_AFTER:]]
+    return '<br>'.join(
+        ' '.join('<span class="title-part">%s</span>' % (part if part is line[-1] else part + ' |')
+                 for part in line)
+        for line in lines if line)
+
+
 def job_date(code, key):
     def one(year, month):
         if code == 'en':
@@ -212,26 +246,30 @@ def hreflang_links(page):
 
 
 def lang_switch(current, page, label):
-    """Buttons for the pinned languages and a menu with all the others."""
-    on = 'btn btn-sm btn-dark'
-    off = 'btn btn-sm btn-outline-secondary border border-dark'
-    out = ['        <div class="d-flex gap-1 ms-auto">']
-    for code, name, flag, *_ in LANGS[:PINNED]:
-        out.append('            <a href="%s" class="%s" style="width:70px" lang="%s" hreflang="%s">%s %s</a>' % (
-            rel(current, code, page), on if code == current else off, code, code, flag, code.upper()))
+    """A button for each pinned language and for the current one, each showing
+    its two-letter code and its flag, and a menu with all the others."""
+    def mark(code, flag, letters='%s'):
+        # The dot and the flag are decoration: a screen reader reads the code only.
+        return (letters + '<span aria-hidden="true"> · %s</span>') % (code.upper(), flag)
+
+    def button(code, name, flag):
+        current_attr = ' aria-current="true"' if code == current else ''
+        return '            <a class="mt-btn" href="%s" lang="%s" hreflang="%s" title="%s"%s><span>%s</span></a>' % (
+            rel(current, code, page), code, code, html.escape(name, quote=True), current_attr, mark(code, flag))
+
     more = LANGS[PINNED:]
-    chosen = [lang for lang in more if lang[0] == current]
-    face = '%s %s' % (chosen[0][2], current.upper()) if chosen else '<i class="fas fa-globe fa-fw"></i>'
-    out.append('            <div class="dropdown">')
-    out.append('                <button class="%s dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="%s">%s</button>' % (
-        on if chosen else off, html.escape(label, quote=True), face))
-    out.append('                <ul class="dropdown-menu dropdown-menu-end lang-menu">')
-    for code, name, flag, *_ in more:
-        active = ' active" aria-current="page' if code == current else ''
-        out.append('                    <li><a class="dropdown-item%s" href="%s" lang="%s" hreflang="%s">%s %s</a></li>' % (
-            active, rel(current, code, page), code, code, flag, name))
+    rest = [lang for lang in more if lang[0] != current]
+    out = ['        <div class="mt-toolbar-group lang-switch">']
+    out += [button(code, name, flag) for code, name, flag, *_ in LANGS[:PINNED]]
+    out += [button(code, name, flag) for code, name, flag, *_ in more if code == current]
+    out.append('            <details class="lang-more">')
+    out.append('                <summary class="mt-btn" aria-label="%s">+%d</summary>' % (html.escape(label, quote=True), len(rest)))
+    out.append('                <ul class="lang-menu">')
+    for code, name, flag, *_ in rest:
+        out.append('                    <li><a href="%s" lang="%s" hreflang="%s"><span class="lang-code">%s</span>%s</a></li>' % (
+            rel(current, code, page), code, code, mark(code, flag, MENU_LETTERS), name))
     out.append('                </ul>')
-    out.append('            </div>')
+    out.append('            </details>')
     out.append('        </div>')
     return '\n'.join(out)
 
@@ -239,18 +277,25 @@ def lang_switch(current, page, label):
 def build_page(lang, page, texts, templates, sizes):
     code, _name, _flag, locale, pdf_file = lang
     size = sizes.get(code, PRINT_SIZE)
+    root = '' if code == PRIMARY else '../'
+    face_attr = ' class="system-face"' if code in SYSTEM_FACE else ''
+    print_attr = '' if size == PRINT_SIZE else ' style="--print-font-size:%.1fpt"' % size
     values = dict(texts[code])
     values.update({
         'lang': code,
-        'root': '' if code == PRIMARY else '../',
+        'root': root,
         'canonical': url(code, page),
         'site_short': url(code, 'index').split('//', 1)[1].rstrip('/'),
+        'address': address(code, texts[code]),
         'og_locale': locale,
         'pdf_file': pdf_file,
         'head_extra': HEAD_EXTRA.get((code, page), ''),
-        'html_attrs': '' if size == PRINT_SIZE else ' style="--print-font-size:%.1fpt"' % size,
+        'face_attr': face_attr,
+        'html_attrs': face_attr + print_attr,
+        'font_preload': '' if code in SYSTEM_FACE else FONT_PRELOAD.replace('{{root}}', root),
         'hreflang_links': hreflang_links(page),
         'lang_switch': lang_switch(code, page, texts[code]['ui_more_languages']),
+        'headline_parts': title_parts(texts[code]['headline']),
     })
     for key in JOB_DATES:
         values['date_' + key] = job_date(code, key)

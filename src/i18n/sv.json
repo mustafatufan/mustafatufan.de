@@ -9,7 +9,7 @@
     "ui_eco": "Tänk på miljön innan du skriver ut.",
     "ui_more_languages": "Fler språk",
 
-    "headline": "Senior mjukvaruutvecklare | Backend- och fullstackutvecklare | Java, Kotlin, Spring Boot, Python",
+    "headline": "Senior mjukvaruutvecklare | Backend- och fullstackutvecklare | Java, Kotlin, Spring Boot, Python, SQL | AI-stödd utveckling",
     "country_germany": "Tyskland",
     "country_turkey": "Turkiet",
     "country_estonia": "Estland",
@@ -70,11 +70,11 @@
     "j1_b4": "Levererade Kısmen Ödeme (delutbetalning), ett regulatoriskt affärsflöde som låter privata pensionskunder ta ut en del av sitt sparande.",
     "j1_b5": "Centraliserade tjänsterna för kommunikationssamtycke, som var utspridda över flera projekt.",
 
-    "j2_b1": "Levererade backend (Kotlin, Spring Boot-mikrotjänster) och frontend (Flutter) för många kritiska och mest använda funktioner i en app för kryptoinvesteringar, såsom portfölj- och prisaviseringar, portfölj- och avkastningsgrafer och nyhetssektionen.",
+    "j2_b1": "Levererade backend (Kotlin, Spring Boot-mikrotjänster) och frontend (Flutter) för många kritiska och flitigt använda funktioner i en app för kryptoinvesteringar, såsom portfölj- och prisaviseringar, portfölj- och avkastningsgrafer och nyhetssektionen.",
     "j2_b2": "Integrerade EveryPays kreditkortsbetalningar, Contis krypto-Visa-debetkort samt spårning med Customer.io och Mixpanel.",
     "j2_b3": "Arbetade som företagets enda dataanalytiker vid sidan av utvecklarrollen: fick full kännedom om produktens databas, levererade automatiserade rapporter samt visualiserade och presenterade resultat för produktteamen och ledningsgruppen.",
     "j2_b4": "Byggde frågor och rapporter för bedrägeridetektering som avslöjade flera femsiffriga bedrägerier och ett sexsiffrigt.",
-    "j2_note": "Gjorde [[video|en videoproduktion]] åt företaget, inklusive filmning och redigering, under de första dagarna av covid-19.",
+    "j2_note": "Gjorde [[video|en videoproduktion]] åt företaget, inklusive filmning och redigering, i början av covid-19-pandemin.",
 
     "j3_b1": "Utvecklade skräddarsydda Odoo ERP-moduler i Python och JavaScript för estniska bygg- och tillverkningsföretag.",
 
@@ -83,7 +83,7 @@
 
     "j5_b1": "Förvaltade [[infleks_trade|Infleks Trade]], ett handelssystem som skickar order i realtid till börsen Borsa Istanbul.",
     "j5_b2": "Utvecklade redovisnings- och kundmodulerna i [[infleks_operation|Infleks Operation]] och [[infleks_wealth|Infleks Wealth Management]] som teamets enda utvecklare av dessa moduler, och förvaltade modulerna för fonder och derivatinstrument.",
-    "j5_note": "Vann en intern tävling om en ny slogan för företaget, som ersatte den som använts sedan 2004 med <i>Innovation for Finance</i>",
+    "j5_note": "Vann en intern tävling om en ny slogan för företaget: <i>Innovation for Finance</i> ersatte den som använts sedan 2004.",
 
     "j6_b1": "Utvecklade och publicerade Android-appar, mobilspel och utvecklingsverktyg under flera praktikperioder.",
 
@@ -108,7 +108,7 @@
     "e1_recognition": "[[anabin|Anabin-likvärdighet]] finns.",
     "e2_title": "Kandidatexamen (B.S.) i mjukvaruteknik",
     "uni_firat": "Fırat universitet",
-    "e2_b1": "Kurser: algoritmer och datastrukturer, objektorienterad programmering, databashanteringssystem, operativsystem, mjukvarudesign och arkitektur, webbprogrammering, informationssäkerhet, nätverkssystem, statistik och sannolikhetslära samt artificiell intelligens. Omfattade två obligatoriska praktikperioder och ett utökat arbetsplatsförlagt utbildningsprogram.",
+    "e2_b1": "Kurser: algoritmer och datastrukturer, objektorienterad programmering, databashanteringssystem, operativsystem, mjukvarudesign och -arkitektur, webbprogrammering, informationssäkerhet, nätverkssystem, statistik och sannolikhetslära samt artificiell intelligens. Omfattade två obligatoriska praktikperioder och ett utökat arbetsplatsförlagt utbildningsprogram.",
     "e2_recognition": "ZAB-likvärdighet har erhållits och kan uppvisas på begäran.",
     "e2_ggj_label": "Arrangör och deltagare vid",
     "e2_pub_label": "Akademisk publikation om Android på turkiska:",
@@ -119,7 +119,7 @@
 
     "h_personal": "Arbetstillstånd och personuppgifter",
     "pe_b1": "Flyttade till Tyskland i september 2026 med Chancenkarte (möjlighetskort). Ingen visumsponsring krävs för att arbeta.",
-    "pe_b2": "Min tyska är för närvarande på nybörjarnivå; målet är att nå B1 i april 2027 och B2 i oktober 2027.",
+    "pe_b2": "Min tyska är för närvarande på nybörjarnivå; målet är att nå B1 senast i april 2027 och B2 senast i oktober 2027.",
     "pe_b3": "Mina planer för Tyskland är långsiktiga och bestämda: jag är fast besluten att stanna, arbeta, bidra, integreras, lära mig det tyska sättet att leva och till slut bli medborgare.",
     "pe_b4": "Födelsedatum: 13 november 1992. Körkort: B (sedan 2012).",
     "pe_b5": "Intressen: solo-mining av Bitcoin, bilar, astronomi och vetenskap. Mer på [[beyond]].",
@@ -140,7 +140,7 @@
     "b_h_basics": "Vi börjar med grunderna",
     "b_basics": "Jag respekterar och välkomnar mångfald i alla former. Det jag bryr mig mest om hos en kollega är arbetsmoral, nyfikenhet och viljan att samarbeta. Jag har arbetat i mångkulturella team i Istanbul, Izmir, Tartu och Tallinn, och jag uppskattar verkligen de perspektiv som följer med blandade miljöer.",
     "b_h_workplace": "Vad jag förväntar mig av min nästa arbetsplats",
-    "b_workplace": "Jag söker en stabil arbetsmiljö där jag kan engagera mig fullt ut och fokusera på att leverera riktigt bra arbete. Min plan är tydlig: ägna mig åt min roll på dagarna och lägga kvällarna på att lära mig tyska intensivt. Jag vill växa inom företaget, förtjäna förtroende genom resultat och bygga en långsiktig karriär i Tyskland. Det vore verkligen idealiskt för mig att göra hela den här resan, från första dagen tills jag kan ansöka om medborgarskap (minst fem år från nu), hos ett och samma företag.",
+    "b_workplace": "Jag söker en stabil arbetsmiljö där jag kan engagera mig fullt ut och fokusera på att leverera riktigt bra arbete. Min plan är tydlig: ägna mig åt min roll på dagarna och lägga kvällarna på att lära mig tyska intensivt. Jag vill växa inom företaget, förtjäna förtroende genom resultat och bygga en långsiktig karriär i Tyskland. Det vore verkligen idealiskt för mig att göra hela den här resan, från första dagen tills jag kan ansöka om medborgarskap (tidigast om fem år), hos ett och samma företag.",
     "b_h_work": "Hur jag arbetar",
     "b_work": "Jag praktiserar stoicism, både privat och i arbetet. När något går fel gör jag allt jag kan för att rätta till det. Men när något verkligen ligger utanför min kontroll flyttar jag fokus dit där jag faktiskt kan göra skillnad. Jag kan inte säga att jag är morgonmänniska eller nattuggla, och jag har ingen stark preferens för distansarbete eller arbete på plats. Det jag kan säga är att jag vill vara där jag behövs mest och gör störst nytta.",
     "b_h_hobbies": "Mina tre främsta hobbyer",
@@ -149,8 +149,8 @@
     "b_h2": "2. Bilar",
     "b_p2": "När jag skaffade min första bil insåg jag hur mycket karaktär bildesignen har förlorat jämfört med bilarna jag växte upp med som barn. Det väckte ett djupt intresse för youngtimers, bilar byggda ungefär mellan 1990 och 2018. Jag lägger mycket tid på att läsa på om de här modellerna, och något av det jag ser mest fram emot i Tyskland är att äntligen skaffa min drömbil, en BMW eller en Audi. Ett varv på Nürburgring står fortfarande på min önskelista. Dessutom är jag ett stort fan av Gran Turismo 7 och spelar regelbundet.",
     "b_h3": "3. Astronomi och vetenskap",
-    "b_p3": "Om jag hade vuxit upp under rätt omständigheter hade jag med största sannolikhet blivit forskare. Nyfikenheten har aldrig lämnat mig. Jag har ett teleskop med en astronomikamera monterad, och jag har själv observerat och fotograferat månen, Mars, Jupiter och Saturnus. Om jag måste välja en enda bok som skulle vägleda mänskligheten skulle det förmodligen bli Carl Sagans <i>Cosmos</i>. Det brinner en stor eld i mig när det gäller att förstå hur saker fungerar. Jag vill inte tro. Jag vill veta.",
+    "b_p3": "Om jag hade vuxit upp under rätt omständigheter hade jag med största sannolikhet blivit forskare. Nyfikenheten har aldrig lämnat mig. Jag har ett teleskop med en astronomikamera monterad, och jag har själv observerat och fotograferat månen, Mars, Jupiter och Saturnus. Om jag var tvungen att välja en enda bok som skulle vägleda mänskligheten skulle det förmodligen bli Carl Sagans <i>Cosmos</i>. Det brinner en stor eld i mig när det gäller att förstå hur saker fungerar. Jag vill inte tro. Jag vill veta.",
     "b_h_germany": "Min koppling till Tyskland",
-    "b_germany1": "Tyskland var en del av min familjs historia långt innan det blev en del av min. Min far växte upp i Arnsberg, där hans föräldrar hade bosatt sig mer än 20 år tidigare. När han var 16 bestämde de sig för att flytta tillbaka till Turkiet utan att någonsin ha fått tyskt medborgarskap, och som minderårig hade han inget annat val än att följa med. Han fick aldrig chansen att återvända på grund av visumhinder. Jag växte upp med min fars, min fasters och min farbrors berättelser om hur fint deras liv i Tyskland var och hur gärna de hade velat stanna, återvända eller ens få komma på besök.",
+    "b_germany1": "Tyskland var en del av min familjs historia långt innan det blev en del av min. Min far växte upp i Arnsberg, där hans föräldrar hade bosatt sig mer än 20 år tidigare. När han var 16 bestämde de sig för att flytta tillbaka till Turkiet utan att någonsin ha fått tyskt medborgarskap, och som minderårig hade han inget annat val än att följa med. Han fick aldrig chansen att återvända på grund av visumhinder. Jag växte upp med min fars, min fasters och min farbrors berättelser om hur fint deras liv i Tyskland var och hur gärna de hade velat stanna, återvända eller åtminstone få komma på besök.",
     "b_germany2": "Att flytta till Tyskland är inte bara ett karriärbeslut för mig. Det är något som min familj har varit knuten till i generationer, en berättelse som lämnades oavslutad. Det är en berättelse jag vill fortsätta."
 }

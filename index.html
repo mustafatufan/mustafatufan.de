@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" style="--print-font-size:8.2pt">
 
 <head>
 
@@ -47,7 +47,10 @@
     <meta property="og:title" content="Mustafa Tufan - Senior Software-Entwickler">
     <meta property="og:description" content="Senior Software-Entwickler mit über 10 Jahren Erfahrung in Fintech, Bankwesen und Versicherung. Java, Kotlin, Python, Spring Boot.">
     <meta property="og:url" content="https://mustafatufan.de/">
-    <meta property="og:image" content="https://mustafatufan.de/images/me.jpeg">
+    <meta property="og:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="mustafatufan.de in white on navy">
     <meta property="og:site_name" content="Mustafa Tufan">
     <meta property="og:locale" content="de_DE">
 
@@ -56,14 +59,14 @@
     <meta name="twitter:site" content="@_mustafatufan">
     <meta name="twitter:title" content="Mustafa Tufan - Senior Software-Entwickler">
     <meta name="twitter:description" content="Senior Software-Entwickler mit über 10 Jahren Erfahrung in Fintech, Bankwesen und Versicherung. Java, Kotlin, Python, Spring Boot.">
-    <meta name="twitter:image" content="https://mustafatufan.de/images/me.jpeg">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link href="assets/fontawesome-free-6.7.2-web/css/fontawesome.css" rel="stylesheet">
-    <link href="assets/fontawesome-free-6.7.2-web/css/brands.css" rel="stylesheet">
-    <link href="assets/fontawesome-free-6.7.2-web/css/solid.css" rel="stylesheet">
+    <meta name="twitter:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <link rel="preload" href="fonts/Poppins-Regular-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Poppins-Medium-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/png" href="images/icon.png"/>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
     <title>Mustafa Tufan - Senior Software-Entwickler | Lebenslauf</title>
 
     <!-- Structured Data -->
@@ -123,100 +126,90 @@
 </head>
 
 <body>
-<div class="container content-width">
+<div class="page">
 
-    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 py-2 mb-4 border-bottom d-print-none">
-        <div class="d-flex align-items-center gap-2 flex-wrap">
-            <a class="btn btn-sm btn-primary border border-dark" href="pdf/Mustafa_Tufan_Software_Entwickler_Lebenslauf.pdf">
-                <i class="fas fa-file-pdf fa-fw"></i> PDF herunterladen
-            </a>
-            <a class="btn btn-sm btn-outline-secondary border border-dark" href="beyond.html">
-                <i class="fas fa-user fa-fw"></i> Jenseits des Lebenslaufs
-            </a>
-            <small class="text-success d-none d-lg-inline ms-1">
-                <i class="fas fa-tree fa-fw"></i> Bitte denken Sie vor dem Drucken an die Umwelt.
-            </small>
+    <nav class="mt-toolbar">
+        <div class="mt-toolbar-group">
+            <a class="mt-btn mt-btn-primary" href="pdf/Mustafa_Tufan_Software_Entwickler_Lebenslauf.pdf"><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1V15.08M6.28 9.36L12 15.08L17.72 9.36" stroke-linejoin="round"/><path d="M1 16.84V23H23V16.84" stroke-linejoin="round"/></svg>PDF herunterladen</a>
+            <a class="mt-btn" href="beyond.html">Jenseits des Lebenslaufs</a>
+            <span class="mt-note eco-note">Bitte denken Sie vor dem Drucken an die Umwelt.</span>
         </div>
-        <div class="d-flex gap-1 ms-auto">
-            <a href="./" class="btn btn-sm btn-dark" style="width:70px" lang="de" hreflang="de">🇩🇪 DE</a>
-            <a href="en/" class="btn btn-sm btn-outline-secondary border border-dark" style="width:70px" lang="en" hreflang="en">🇬🇧 EN</a>
-            <div class="dropdown">
-                <button class="btn btn-sm btn-outline-secondary border border-dark dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Weitere Sprachen"><i class="fas fa-globe fa-fw"></i></button>
-                <ul class="dropdown-menu dropdown-menu-end lang-menu">
-                    <li><a class="dropdown-item" href="es/" lang="es" hreflang="es">🇪🇸 Español</a></li>
-                    <li><a class="dropdown-item" href="fr/" lang="fr" hreflang="fr">🇫🇷 Français</a></li>
-                    <li><a class="dropdown-item" href="pt/" lang="pt" hreflang="pt">🇵🇹 Português</a></li>
-                    <li><a class="dropdown-item" href="tr/" lang="tr" hreflang="tr">🇹🇷 Türkçe</a></li>
-                    <li><a class="dropdown-item" href="it/" lang="it" hreflang="it">🇮🇹 Italiano</a></li>
-                    <li><a class="dropdown-item" href="pl/" lang="pl" hreflang="pl">🇵🇱 Polski</a></li>
-                    <li><a class="dropdown-item" href="nl/" lang="nl" hreflang="nl">🇳🇱 Nederlands</a></li>
-                    <li><a class="dropdown-item" href="ro/" lang="ro" hreflang="ro">🇷🇴 Română</a></li>
-                    <li><a class="dropdown-item" href="el/" lang="el" hreflang="el">🇬🇷 Ελληνικά</a></li>
-                    <li><a class="dropdown-item" href="hu/" lang="hu" hreflang="hu">🇭🇺 Magyar</a></li>
-                    <li><a class="dropdown-item" href="cs/" lang="cs" hreflang="cs">🇨🇿 Čeština</a></li>
-                    <li><a class="dropdown-item" href="sv/" lang="sv" hreflang="sv">🇸🇪 Svenska</a></li>
-                    <li><a class="dropdown-item" href="bg/" lang="bg" hreflang="bg">🇧🇬 Български</a></li>
-                    <li><a class="dropdown-item" href="da/" lang="da" hreflang="da">🇩🇰 Dansk</a></li>
-                    <li><a class="dropdown-item" href="fi/" lang="fi" hreflang="fi">🇫🇮 Suomi</a></li>
-                    <li><a class="dropdown-item" href="sk/" lang="sk" hreflang="sk">🇸🇰 Slovenčina</a></li>
-                    <li><a class="dropdown-item" href="hr/" lang="hr" hreflang="hr">🇭🇷 Hrvatski</a></li>
-                    <li><a class="dropdown-item" href="lt/" lang="lt" hreflang="lt">🇱🇹 Lietuvių</a></li>
-                    <li><a class="dropdown-item" href="sl/" lang="sl" hreflang="sl">🇸🇮 Slovenščina</a></li>
-                    <li><a class="dropdown-item" href="lv/" lang="lv" hreflang="lv">🇱🇻 Latviešu</a></li>
-                    <li><a class="dropdown-item" href="et/" lang="et" hreflang="et">🇪🇪 Eesti</a></li>
-                    <li><a class="dropdown-item" href="ga/" lang="ga" hreflang="ga">🇮🇪 Gaeilge</a></li>
-                    <li><a class="dropdown-item" href="mt/" lang="mt" hreflang="mt">🇲🇹 Malti</a></li>
+        <div class="mt-toolbar-group lang-switch">
+            <a class="mt-btn" href="./" lang="de" hreflang="de" title="Deutsch" aria-current="true"><span>DE<span aria-hidden="true"> · 🇩🇪</span></span></a>
+            <a class="mt-btn" href="en/" lang="en" hreflang="en" title="English"><span>EN<span aria-hidden="true"> · 🇬🇧</span></span></a>
+            <details class="lang-more">
+                <summary class="mt-btn" aria-label="Weitere Sprachen">+23</summary>
+                <ul class="lang-menu">
+                    <li><a href="es/" lang="es" hreflang="es"><span class="lang-code"><span class="lang-letters">ES</span><span aria-hidden="true"> · 🇪🇸</span></span>Español</a></li>
+                    <li><a href="fr/" lang="fr" hreflang="fr"><span class="lang-code"><span class="lang-letters">FR</span><span aria-hidden="true"> · 🇫🇷</span></span>Français</a></li>
+                    <li><a href="pt/" lang="pt" hreflang="pt"><span class="lang-code"><span class="lang-letters">PT</span><span aria-hidden="true"> · 🇵🇹</span></span>Português</a></li>
+                    <li><a href="tr/" lang="tr" hreflang="tr"><span class="lang-code"><span class="lang-letters">TR</span><span aria-hidden="true"> · 🇹🇷</span></span>Türkçe</a></li>
+                    <li><a href="it/" lang="it" hreflang="it"><span class="lang-code"><span class="lang-letters">IT</span><span aria-hidden="true"> · 🇮🇹</span></span>Italiano</a></li>
+                    <li><a href="pl/" lang="pl" hreflang="pl"><span class="lang-code"><span class="lang-letters">PL</span><span aria-hidden="true"> · 🇵🇱</span></span>Polski</a></li>
+                    <li><a href="nl/" lang="nl" hreflang="nl"><span class="lang-code"><span class="lang-letters">NL</span><span aria-hidden="true"> · 🇳🇱</span></span>Nederlands</a></li>
+                    <li><a href="ro/" lang="ro" hreflang="ro"><span class="lang-code"><span class="lang-letters">RO</span><span aria-hidden="true"> · 🇷🇴</span></span>Română</a></li>
+                    <li><a href="el/" lang="el" hreflang="el"><span class="lang-code"><span class="lang-letters">EL</span><span aria-hidden="true"> · 🇬🇷</span></span>Ελληνικά</a></li>
+                    <li><a href="hu/" lang="hu" hreflang="hu"><span class="lang-code"><span class="lang-letters">HU</span><span aria-hidden="true"> · 🇭🇺</span></span>Magyar</a></li>
+                    <li><a href="cs/" lang="cs" hreflang="cs"><span class="lang-code"><span class="lang-letters">CS</span><span aria-hidden="true"> · 🇨🇿</span></span>Čeština</a></li>
+                    <li><a href="sv/" lang="sv" hreflang="sv"><span class="lang-code"><span class="lang-letters">SV</span><span aria-hidden="true"> · 🇸🇪</span></span>Svenska</a></li>
+                    <li><a href="bg/" lang="bg" hreflang="bg"><span class="lang-code"><span class="lang-letters">BG</span><span aria-hidden="true"> · 🇧🇬</span></span>Български</a></li>
+                    <li><a href="da/" lang="da" hreflang="da"><span class="lang-code"><span class="lang-letters">DA</span><span aria-hidden="true"> · 🇩🇰</span></span>Dansk</a></li>
+                    <li><a href="fi/" lang="fi" hreflang="fi"><span class="lang-code"><span class="lang-letters">FI</span><span aria-hidden="true"> · 🇫🇮</span></span>Suomi</a></li>
+                    <li><a href="sk/" lang="sk" hreflang="sk"><span class="lang-code"><span class="lang-letters">SK</span><span aria-hidden="true"> · 🇸🇰</span></span>Slovenčina</a></li>
+                    <li><a href="hr/" lang="hr" hreflang="hr"><span class="lang-code"><span class="lang-letters">HR</span><span aria-hidden="true"> · 🇭🇷</span></span>Hrvatski</a></li>
+                    <li><a href="lt/" lang="lt" hreflang="lt"><span class="lang-code"><span class="lang-letters">LT</span><span aria-hidden="true"> · 🇱🇹</span></span>Lietuvių</a></li>
+                    <li><a href="sl/" lang="sl" hreflang="sl"><span class="lang-code"><span class="lang-letters">SL</span><span aria-hidden="true"> · 🇸🇮</span></span>Slovenščina</a></li>
+                    <li><a href="lv/" lang="lv" hreflang="lv"><span class="lang-code"><span class="lang-letters">LV</span><span aria-hidden="true"> · 🇱🇻</span></span>Latviešu</a></li>
+                    <li><a href="et/" lang="et" hreflang="et"><span class="lang-code"><span class="lang-letters">ET</span><span aria-hidden="true"> · 🇪🇪</span></span>Eesti</a></li>
+                    <li><a href="ga/" lang="ga" hreflang="ga"><span class="lang-code"><span class="lang-letters">GA</span><span aria-hidden="true"> · 🇮🇪</span></span>Gaeilge</a></li>
+                    <li><a href="mt/" lang="mt" hreflang="mt"><span class="lang-code"><span class="lang-letters">MT</span><span aria-hidden="true"> · 🇲🇹</span></span>Malti</a></li>
                 </ul>
-            </div>
+            </details>
         </div>
-    </div>
+    </nav>
 
     <main class="resume">
 
-        <header class="resume-header">
+        <header class="resume-header mt-header">
             <div class="header-text">
-            <div class="name-row">
-                <h1 class="resume-name">Mustafa Tufan</h1>
-                <div class="social d-print-none">
-                    <a href="https://www.linkedin.com/in/mustafatufan" aria-label="LinkedIn"><i class="fab fa-linkedin fa-fw h4 text-dark"></i></a>
-                    <a href="https://github.com/mustafatufan" aria-label="GitHub"><i class="fab fa-github fa-fw h4 text-dark"></i></a>
-                    <a href="https://x.com/_mustafatufan/all" aria-label="X"><i class="fab fa-x-twitter fa-fw h4 text-dark"></i></a>
-                    <a href="https://gitlab.com/mustafatufan" aria-label="GitLab"><i class="fab fa-gitlab fa-fw h4 text-dark"></i></a>
-                    <a href="https://hub.docker.com/u/mustafatufan" aria-label="Docker Hub"><i class="fab fa-docker fa-fw h4 text-dark"></i></a>
-                    <a href="https://www.hackerrank.com/mustafatufan" aria-label="HackerRank"><i class="fab fa-hackerrank fa-fw h4 text-dark"></i></a>
-                    <a href="https://medium.com/@mustafatufan" aria-label="Medium"><i class="fab fa-medium fa-fw h4 text-dark"></i></a>
-                    <span class="social-handle font-monospace">/mustafatufan</span>
+                <div class="mt-nameblock">
+                    <h1 class="resume-name mt-name">Mustafa Tufan</h1>
+                    <p class="headline mt-title"><span class="title-part">Senior Software-Entwickler |</span> <span class="title-part">Backend und Full Stack</span><br><span class="title-part">Java, Kotlin, Spring Boot, Python, SQL |</span> <span class="title-part">KI-gestützte Entwicklung</span></p>
                 </div>
+                <div class="contact-rows">
+                <ul class="contact mt-contact">
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.62" y="1" width="12.76" height="22" rx="2.64"/><path d="M10.24 19.48H13.76"/></svg><a href="tel:+4916095750531">+49 160 95750531</a></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.08" width="22" height="15.84" rx="1.76" stroke-linejoin="round"/><path d="M2.1 5.84L12 12L21.9 5.84" stroke-linejoin="round"/></svg><a href="mailto:kontakt@mustafatufan.de">kontakt@mustafatufan.de</a></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23L6.27 13.728A7.48 7.48 0 1 1 17.73 13.728Z" stroke-linejoin="round"/><circle cx="12" cy="8.92" r="2.64"/></svg><span>47057 Duisburg</span></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><ellipse cx="12" cy="12" rx="4.4" ry="11"/><path d="M1 12H23"/></svg><a href="https://mustafatufan.de/">mustafatufan.de</a></li>
+                </ul>
+                <ul class="contact mt-contact contact-print">
+                    <li><a href="https://www.linkedin.com/in/mustafatufan">linkedin.com/in/mustafatufan</a></li>
+                    <li><a href="https://github.com/mustafatufan">github.com/mustafatufan</a></li>
+                </ul>
+                </div>
+                <p class="social no-print">
+                    <a href="https://www.linkedin.com/in/mustafatufan">LinkedIn</a>
+                    <a href="https://github.com/mustafatufan">GitHub</a>
+                    <a href="https://www.hackerrank.com/mustafatufan">HackerRank</a>
+                    <a href="https://medium.com/@mustafatufan">Medium</a>
+                    <span class="social-handle">/mustafatufan</span>
+                </p>
+                <p class="status"><b>Arbeitserlaubnis in Deutschland:</b> Chancenkarte, kein Visumssponsoring erforderlich</p>
+                <p class="status"><b>Verfügbarkeit:</b> ab sofort, vor Ort, hybrid oder remote</p>
             </div>
-            <p class="headline">Senior Software-Entwickler | Backend und Full Stack | Java, Kotlin, Spring Boot, Python</p>
-            <ul class="contact">
-                <li><i class="fas fa-home fa-fw" aria-hidden="true"></i>47057 Duisburg, Deutschland</li>
-                <li><i class="fas fa-phone fa-fw" aria-hidden="true"></i><a href="tel:+4916095750531">+49 160 95750531</a></li>
-                <li><i class="fas fa-envelope fa-fw" aria-hidden="true"></i><a href="mailto:kontakt@mustafatufan.de">kontakt@mustafatufan.de</a></li>
-            </ul>
-            <ul class="contact d-none d-print-flex">
-                <li><a href="https://www.linkedin.com/in/mustafatufan">linkedin.com/in/mustafatufan</a></li>
-                <li><a href="https://github.com/mustafatufan">github.com/mustafatufan</a></li>
-                <li><a href="https://mustafatufan.de/">mustafatufan.de</a></li>
-            </ul>
-            <p class="status"><b>Arbeitserlaubnis in Deutschland:</b> Chancenkarte, kein Visumssponsoring erforderlich</p>
-            <p class="status"><b>Verfügbarkeit:</b> ab sofort, vor Ort, hybrid oder remote</p>
-            </div>
-            <img src="images/me.jpeg" alt="Mustafa Tufan" class="photo-print d-none d-print-block">
+            <img src="images/me.jpeg" alt="Mustafa Tufan" class="photo mt-photo" width="190" height="190">
         </header>
 
-        <section class="summary-row">
-            <img src="images/me.jpeg" alt="Mustafa Tufan" class="photo d-print-none">
-            <div class="summary-text">
-                <h2>Profil</h2>
-                <p class="text-justify">
-                    Senior Software-Entwickler mit über 10 Jahren Erfahrung als Java- und Kotlin-Backend-Entwickler sowie Full-Stack-Entwickler in Fintech, Bankwesen, Versicherung und Kryptowährung, ergänzt durch einen Masterabschluss im Finanzwesen. Kerntechnologien: Java, Kotlin, Python, Spring Boot und SQL. Umsetzung regulatorischer Altersvorsorge- und Datenschutzprojekte bei der Allianz, Doppelrolle als Software-Entwickler und einziger Datenanalyst bei einem Krypto-Investment-Start-up sowie Wartung eines an die Börse Borsa Istanbul angebundenen Handelssystems. Entwicklung und Betrieb eigener Projekte in Produktion, darunter SoloChance.org mit über 5 Mio. Anfragen pro Monat und 40.000 eindeutigen Nutzern. Tägliche Nutzung KI-gestützter Entwicklung (Claude Code, GitHub Copilot, Gemini, ChatGPT), wobei alle Ergebnisse anhand der offiziellen Dokumentation überprüft werden.
-                </p>
-            </div>
+        <section>
+            <h2 class="mt-heading">Profil</h2>
+            <p>
+                Senior Software-Entwickler mit über 10 Jahren Erfahrung als Java- und Kotlin-Backend-Entwickler sowie Full-Stack-Entwickler in Fintech, Bankwesen, Versicherung und Kryptowährung, ergänzt durch einen Masterabschluss im Finanzwesen. Kerntechnologien: Java, Kotlin, Python, Spring Boot und SQL. Umsetzung regulatorischer Altersvorsorge- und Datenschutzprojekte bei der Allianz, Doppelrolle als Software-Entwickler und einziger Datenanalyst bei einem Krypto-Investment-Start-up sowie Wartung eines an die Börse Borsa Istanbul angebundenen Handelssystems. Entwicklung und Betrieb eigener Projekte in Produktion, darunter SoloChance.org mit über 5 Mio. Anfragen pro Monat und 40.000 eindeutigen Nutzern. Tägliche Nutzung KI-gestützter Entwicklung (Claude Code, GitHub Copilot, Gemini, ChatGPT), wobei alle Ergebnisse anhand der offiziellen Dokumentation überprüft werden.
+            </p>
         </section>
 
         <section>
-            <h2>Kenntnisse</h2>
+            <h2 class="mt-heading">Kenntnisse</h2>
             <ul class="skills">
                 <li><b>Programmiersprachen:</b> Java, Kotlin, Python, SQL, PL/SQL, TypeScript, JavaScript, Dart, C/C++</li>
                 <li><b>Backend:</b> Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST-APIs, Microservices, WebSocket, Multithreading</li>
@@ -232,248 +225,239 @@
         </section>
 
         <section>
-            <h2>Berufserfahrung <small class="text-muted d-print-none">(10+ Jahre)</small></h2>
+            <h2 class="mt-heading">Berufserfahrung <span class="no-print">(10+ Jahre)</span></h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Senior Software-Entwickler</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">02/2023 - 08/2026 <span class="entry-duration">(3 Jahre 6 Monate)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Senior Software-Entwickler</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">02/2023 - 08/2026 <span class="entry-duration mt-entry-duration">(3 Jahre 6 Monate)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.allianz.com" class="fw-bold">Allianz</a>, <span class="text-muted">Izmir, Türkei</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.allianz.com">Allianz</a>, <span>Izmir, Türkei</span></p>
+                <ul>
                     <li>Entwicklung und Wartung von Backend-Services für Produkte der privaten Altersvorsorge und Versicherung mit Java, Spring Boot, JPA, Hibernate und PL/SQL in einem Scrum-Team.</li>
                     <li>Umsetzung von Test Data Management (TDM), einem großen Datenschutzprojekt nach KVKK (türkisches Pendant zur DSGVO): Maskierung und Anonymisierung aller Produktionsdaten auf allen Testservern, in Abstimmung mit allen Abteilungen.</li>
                     <li>Umsetzung von Temlik, einem regulatorischen Geschäftsprozess, mit dem Kunden der privaten Altersvorsorge ihr Vorsorgeguthaben als Kreditsicherheit einsetzen können.</li>
                     <li>Umsetzung von Kısmen Ödeme (Teilauszahlung), einem regulatorischen Geschäftsprozess, mit dem Kunden der privaten Altersvorsorge Teile ihres Guthabens entnehmen können.</li>
                     <li>Zentralisierung der über mehrere Projekte verteilten Dienste für Kommunikationseinwilligungen.</li>
                 </ul>
-                <p class="entry-tech"><b>Branche und Tech-Stack:</b> Versicherung, Altersvorsorge, Datenschutz, Java, Spring Boot, JPA, Hibernate, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence</p>
+                <p class="entry-tech mt-entry-tech"><b>Branche und Tech-Stack:</b> Versicherung, Altersvorsorge, Datenschutz, Java, Spring Boot, JPA, Hibernate, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Software-Entwickler &amp; Datenanalyst</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">09/2019 - 12/2022 <span class="entry-duration">(3 Jahre 4 Monate)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Software-Entwickler &amp; Datenanalyst</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">09/2019 - 12/2022 <span class="entry-duration mt-entry-duration">(3 Jahre 4 Monate)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.changeinvest.com/" class="fw-bold">Change</a>, <span class="text-muted">Tallinn, Estland</span></p>
-                <ul class="text-justify">
-                    <li>Entwicklung kritischer, meistgenutzter Funktionen einer Krypto-Investment-App in Backend (Kotlin, Spring Boot, Microservices) und Frontend (Flutter), u. a. Portfolio- und Preisbenachrichtigungen, Portfolio- und Performance-Graphen, Nachrichtenbereich.</li>
-                    <li>Integration von EveryPay-Kreditkartenzahlungen, Contis-Krypto-Visa-Debitkarte sowie Customer.io- und Mixpanel-Tracking.</li>
+                <p class="entry-org mt-entry-org"><a href="https://www.changeinvest.com/">Change</a>, <span>Tallinn, Estland</span></p>
+                <ul>
+                    <li>Entwicklung kritischer, meistgenutzter Funktionen einer Krypto-Investment-App in Backend (Kotlin, Spring-Boot-Microservices) und Frontend (Flutter), u. a. Portfolio- und Preisbenachrichtigungen, Portfolio- und Performance-Graphen, Nachrichtenbereich.</li>
+                    <li>Integration von EveryPay-Kreditkartenzahlungen, der Contis-Krypto-Visa-Debitkarte sowie Customer.io- und Mixpanel-Tracking.</li>
                     <li>Neben der Entwicklerrolle einziger Datenanalyst im Unternehmen: umfassende Kenntnis der Produktdatenbank, Erstellung automatisierter Berichte sowie Visualisierung und Präsentation der Ergebnisse für Produktteams und C-Level-Management.</li>
                     <li>Abfragen und Berichte zur Betrugserkennung, die mehrere fünfstellige Betrugsfälle und einen sechsstelligen aufdeckten.</li>
                 </ul>
-                <p class="entry-tech"><b>Branche und Tech-Stack:</b> Fintech, Kryptowährung, Kotlin, Dart, TypeScript, Python, Spring Boot, Gradle, Flutter, RESTful API, Microservices, BLoC, PostgreSQL, Redshift, TDD, Code Review, Scrum, Agile, Git, Docker, Sentry, Customer.io API, Mixpanel API, Metabase, Airflow</p>
-                <p class="entry-note d-print-none">
-                    <a href="https://www.youtube.com/watch?v=4i90WbdHafo">Eine Videoproduktion</a> für das Unternehmen erstellt, inklusive Aufnahme und Schnitt, in den frühen Tagen von COVID-19.
+                <p class="entry-tech mt-entry-tech"><b>Branche und Tech-Stack:</b> Fintech, Kryptowährung, Kotlin, Dart, TypeScript, Python, Spring Boot, Gradle, Flutter, RESTful API, Microservices, BLoC, PostgreSQL, Redshift, TDD, Code Review, Scrum, Agile, Git, Docker, Sentry, Customer.io API, Mixpanel API, Metabase, Airflow</p>
+                <p class="entry-note no-print">
+                    <a class="mt-link" href="https://www.youtube.com/watch?v=4i90WbdHafo">Eine Videoproduktion</a> für das Unternehmen erstellt, inklusive Aufnahme und Schnitt, zu Beginn der COVID-19-Pandemie.
                 </p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Software-Entwickler</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">05/2019 - 08/2019 <span class="entry-duration">(4 Monate)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Software-Entwickler</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">05/2019 - 08/2019 <span class="entry-duration mt-entry-duration">(4 Monate)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://avalah.ee" class="fw-bold">Avatud Lahendused</a>, <span class="text-muted">Tartu, Estland</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://avalah.ee">Avatud Lahendused</a>, <span>Tartu, Estland</span></p>
+                <ul>
                     <li>Entwicklung maßgeschneiderter Odoo-ERP-Module in Python und JavaScript für estnische Bau- und Fertigungsunternehmen.</li>
                 </ul>
-                <p class="entry-tech"><b>Branche und Tech-Stack:</b> ERP, Python, JavaScript, Odoo, PostgreSQL, Kanban, Git, Docker, Sentry</p>
+                <p class="entry-tech mt-entry-tech"><b>Branche und Tech-Stack:</b> ERP, Python, JavaScript, Odoo, PostgreSQL, Kanban, Git, Docker, Sentry</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Software-Entwickler</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">07/2018 - 04/2019 <span class="entry-duration">(10 Monate)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Software-Entwickler</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">07/2018 - 04/2019 <span class="entry-duration mt-entry-duration">(10 Monate)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.allianz.com" class="fw-bold">Allianz</a>, <span class="text-muted">Izmir, Türkei</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.allianz.com">Allianz</a>, <span>Izmir, Türkei</span></p>
+                <ul>
                     <li>Alleinige Entwicklung des Allianz Messenger Clients, den andere Projekte zum Versand von SMS und E-Mails einbinden.</li>
                     <li>Refactoring von Legacy-Projekten als Mitglied eines Scrum-Teams.</li>
                 </ul>
-                <p class="entry-tech"><b>Branche und Tech-Stack:</b> Versicherung, Java, Spring Boot, JPA, Hibernate, EJB, Oracle ADF, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence, Oracle WebLogic</p>
+                <p class="entry-tech mt-entry-tech"><b>Branche und Tech-Stack:</b> Versicherung, Java, Spring Boot, JPA, Hibernate, EJB, Oracle ADF, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence, Oracle WebLogic</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Software-Entwickler</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">03/2016 - 06/2018 <span class="entry-duration">(2 Jahre 4 Monate)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Software-Entwickler</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">03/2016 - 06/2018 <span class="entry-duration mt-entry-duration">(2 Jahre 4 Monate)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.infina.com.tr/index_en.html" class="fw-bold">Infina</a>, <span class="text-muted">Istanbul, Türkei</span></p>
-                <ul class="text-justify">
-                    <li>Wartung von <a href="https://www.infina.com.tr/infleks-trade-en.html">Infleks Trade</a>, einem Handelssystem, das Handelsaufträge in Echtzeit an die Börse Borsa Istanbul sendet.</li>
-                    <li>Entwicklung der Buchhaltungs- und Kundenmodule von <a href="https://www.infina.com.tr/infleks-operasyon-en.html">Infleks Operation</a> und <a href="https://www.infina.com.tr/infleks-varlik-en.html">Infleks Wealth Management</a> als alleiniger Entwickler dieser Module im Team sowie Wartung der Fonds- und Derivate-Module.</li>
+                <p class="entry-org mt-entry-org"><a href="https://www.infina.com.tr/index_en.html">Infina</a>, <span>Istanbul, Türkei</span></p>
+                <ul>
+                    <li>Wartung von <a class="mt-link" href="https://www.infina.com.tr/infleks-trade-en.html">Infleks Trade</a>, einem Handelssystem, das Handelsaufträge in Echtzeit an die Börse Borsa Istanbul sendet.</li>
+                    <li>Entwicklung der Buchhaltungs- und Kundenmodule von <a class="mt-link" href="https://www.infina.com.tr/infleks-operasyon-en.html">Infleks Operation</a> und <a class="mt-link" href="https://www.infina.com.tr/infleks-varlik-en.html">Infleks Wealth Management</a> als alleiniger Entwickler dieser Module im Team sowie Wartung der Fonds- und Derivate-Module.</li>
                 </ul>
-                <p class="entry-tech"><b>Branche und Tech-Stack:</b> Fintech, Börse, Investmentbanking, Java, Spring Boot, JSP, JSF, PrimeFaces, JasperReports, Eclipse Rich Client Platform, JUnit, SAX Parser, Apache Maven, Apache Ant, Multithreading, SOAP, Sybase, MSSQL, PL/SQL, Oracle TimesTen, Scrum, Agile, Kanban, Git, CVS, Hudson, Jenkins, CI/CD, Apache Tomcat, WildFly</p>
-                <p class="entry-note d-print-none">
-                    Gewinner eines internen Wettbewerbs für einen neuen Firmenslogan und Ablösung des seit 2004 verwendeten Slogans durch <i>Innovation for Finance</i>
+                <p class="entry-tech mt-entry-tech"><b>Branche und Tech-Stack:</b> Fintech, Börse, Investmentbanking, Java, Spring Boot, JSP, JSF, PrimeFaces, JasperReports, Eclipse Rich Client Platform, JUnit, SAX Parser, Apache Maven, Apache Ant, Multithreading, SOAP, Sybase, MSSQL, PL/SQL, Oracle TimesTen, Scrum, Agile, Kanban, Git, CVS, Hudson, Jenkins, CI/CD, Apache Tomcat, WildFly</p>
+                <p class="entry-note no-print">
+                    Gewinner eines internen Wettbewerbs für einen neuen Firmenslogan: <i>Innovation for Finance</i> löste den seit 2004 verwendeten Slogan ab.
                 </p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Praktika in der Softwareentwicklung</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2012 - 2015</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Praktika in der Softwareentwicklung</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2012 - 2015</p>
                 </div>
-                <p class="entry-org"><b>Emeltek</b>, <a href="http://www.netix.com.tr" class="fw-bold">Netix</a>, <a href="https://dreamharvesters.com" class="fw-bold">Dream Harvesters</a></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><b>Emeltek</b>, <a href="http://www.netix.com.tr">Netix</a>, <a href="https://dreamharvesters.com">Dream Harvesters</a></p>
+                <ul>
                     <li>Entwicklung und Veröffentlichung von Android-Apps, mobilen Spielen und Entwicklungstools im Rahmen mehrerer Praktika.</li>
                 </ul>
             </article>
         </section>
 
         <section>
-            <h2>Persönliche Projekte</h2>
+            <h2 class="mt-heading">Persönliche Projekte</h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://SoloChance.org">SoloChance.org</a><span class="entry-what">, Rechner für Solo-Mining-Chancen</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2024 - heute <span class="entry-duration">(in Produktion)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://SoloChance.org">SoloChance.org</a><span class="entry-what mt-entry-what">, Rechner für Solo-Mining-Chancen</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2024 - heute <span class="entry-duration mt-entry-duration">(in Produktion)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Berechnet Solo-Mining-Chancen für Kryptowährungs-Miner über ein benutzerfreundliches Frontend und eine öffentliche <span class="text-nowrap">REST-API</span>, mit über 5 Mio. Anfragen pro Monat und 40.000 eindeutigen Nutzern.</li>
-                    <li>Das beliebteste Tool unter Heim- und Hobby-Minern, um die eigenen Chancen im Verhältnis zur aktuellen Netzwerk-Hashrate und die möglichen Erträge zu berechnen; erwähnt in <a href="https://www.youtube.com/results?search_query=%22solochance.org%22">Hunderten von YouTube-Videos</a>.</li>
+                    <li>Das beliebteste Tool unter Heim- und Hobby-Minern, um die eigenen Chancen im Verhältnis zur aktuellen Netzwerk-Hashrate und die möglichen Erträge zu berechnen; erwähnt in <a class="mt-link" href="https://www.youtube.com/results?search_query=%22solochance.org%22">Hunderten von YouTube-Videos</a>.</li>
                 </ul>
-                <p class="entry-tech"><b>Tech-Stack:</b> Java 17, Spring Boot, RESTful API, HTML, CSS, JavaScript, Docker, DigitalOcean</p>
+                <p class="entry-tech mt-entry-tech"><b>Tech-Stack:</b> Java 17, Spring Boot, RESTful API, HTML, CSS, JavaScript, Docker, DigitalOcean</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://bch.ee">bch.ee Parasite Pool</a> &amp; <a href="https://bitcoincash.ee">bitcoincash.ee Pool</a><span class="entry-what">, Bitcoin-Cash-Mining-Pools</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2026 - heute <span class="entry-duration">(in Produktion)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://bch.ee">bch.ee Parasite Pool</a> &amp; <a href="https://bitcoincash.ee">bitcoincash.ee Pool</a><span class="entry-what mt-entry-what">, Bitcoin-Cash-Mining-Pools</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2026 - heute <span class="entry-duration mt-entry-duration">(in Produktion)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Der bch.ee Parasite Pool gewährt dem Blockfinder zusätzlich zu den proportionalen Auszahlungen einen Bonus von 1 BCH, unterstützt jede SHA-256-Hardware und rechnet alle Shares der gesamten Runde ab.</li>
                     <li>Der bitcoincash.ee Pool ist der weltweit erste gamifizierte Krypto-Mining-Pool, der einen Block gefunden hat: Die Shares konkurrieren in einer Live-Bestenliste (Best 13), die 13 Shares mit der höchsten Difficulty teilen sich die Blockbelohnung, und alle Auszahlungen erfolgen trustless direkt in der Coinbase-Transaktion des gefundenen Blocks.</li>
                     <li>Insgesamt haben die Pools 17 BCH-Blöcke gefunden und mehr als 53 BCH (rund 10.000 EUR, Stand November 2026) an eine aktive Community von mehr als 100 Nutzern ausgeschüttet.</li>
                     <li>Aufbauend auf Open-Source-Mining-Software in C/C++: schnelle Einarbeitung in einen Stack ohne Vorerfahrung und zügige Auslieferung in Produktion, einschließlich der Produkt- und Geschäftsentscheidungen neben der Technik.</li>
                 </ul>
-                <p class="entry-tech"><b>Tech-Stack:</b> C/C++, Java 21, Spring Boot, PostgreSQL, Flyway, Docker, Linux, Nginx, DigitalOcean</p>
+                <p class="entry-tech mt-entry-tech"><b>Tech-Stack:</b> C/C++, Java 21, Spring Boot, PostgreSQL, Flyway, Docker, Linux, Nginx, DigitalOcean</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://testnetcasino.com">TestnetCasino.com</a><span class="entry-what">, Testnet4-Faucet im Casino-Stil ohne echtes Geld</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2026 - heute <span class="entry-duration">(in Produktion)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://testnetcasino.com">TestnetCasino.com</a><span class="entry-what mt-entry-what">, Testnet4-Faucet im Casino-Stil ohne echtes Geld</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2026 - heute <span class="entry-duration mt-entry-duration">(in Produktion)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Faucet für Testnet4-Coins von Bitcoin und Bitcoin Cash im Gewand eines Casinos mit sechs Spielautomaten, einem Live-Roulettetisch und zwei No-Limit-Texas-Hold'em-Pokertischen. Ohne echtes Geld und ohne Einzahlungen.</li>
                     <li>Provably-Fair-Spiele mit veröffentlichten, für jeden überprüfbaren Seed-Hashes, Ledger mit doppelter Buchführung, Anmeldung per Passkey oder Wallet, Echtzeit-Roulette und -Poker über WebSocket sowie isolierter Auszahlungsdienst mit Kill-Switch.</li>
                 </ul>
-                <p class="entry-tech"><b>Tech-Stack:</b> Java 21, Spring Boot, Spring Security, WebSocket, PixiJS, PostgreSQL, Testcontainers, Docker, DigitalOcean, Cloudflare</p>
+                <p class="entry-tech mt-entry-tech"><b>Tech-Stack:</b> Java 21, Spring Boot, Spring Security, WebSocket, PixiJS, PostgreSQL, Testcontainers, Docker, DigitalOcean, Cloudflare</p>
             </article>
         </section>
 
         <section>
-            <h2>Ausbildung</h2>
+            <h2 class="mt-heading">Ausbildung</h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Masterabschluss (M.S.) in Kapitalmärkte und Börse</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2017 - 2019</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Masterabschluss (M.S.) in Kapitalmärkten und Börse</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2017 - 2019</p>
                 </div>
-                <p class="entry-org"><a href="https://www.marmara.edu.tr/en" class="fw-bold">Marmara-Universität</a>, <span class="text-muted">Istanbul, Türkei</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.marmara.edu.tr/en">Marmara-Universität</a>, <span>Istanbul, Türkei</span></p>
+                <ul>
                     <li>Studieninhalte: Kapitalmarktrecht, Finanzökonometrie, Finanzmathematik, Investitionsanalyse und Portfoliomanagement, Derivatemärkte und Risikomanagement, Finanzmärkte und -institutionen sowie Rechnungswesen und Finanzberichterstattung.</li>
-                    <li class="small">
-                        <span class="text-muted">Anerkennung in Deutschland:</span>
-                        <a href="https://mustafatufan.de/pdf/Anabin_Marmara_University_Master_Capital_Markets_Stock_Exchange.pdf">Anabin-Gleichwertigkeit</a> liegt vor.
+                    <li class="entry-extra">
+                        <span class="label">Anerkennung in Deutschland:</span>
+                        <a class="mt-link" href="https://mustafatufan.de/pdf/Anabin_Marmara_University_Master_Capital_Markets_Stock_Exchange.pdf">Anabin-Gleichwertigkeit</a> liegt vor.
                     </li>
                 </ul>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Bachelorabschluss (B.S.) in Software Engineering</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2010 - 2015</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Bachelorabschluss (B.S.) in Software Engineering</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2010 - 2015</p>
                 </div>
-                <p class="entry-org"><a href="http://www.firat.edu.tr/en" class="fw-bold">Firat-Universität</a>, <span class="text-muted">Elazig, Türkei</span></p>
-                <ul class="text-justify">
-                    <li>Studieninhalte: Algorithmen und Datenstrukturen, objektorientierte Programmierung, Datenbanksysteme, Betriebssysteme, Softwaredesign und -architektur, Webprogrammierung, Informationssicherheit, Statistik und Wahrscheinlichkeitsrechnung, Netzwerksysteme sowie Künstliche Intelligenz. Dazu zwei Pflichtpraktika und ein erweitertes betriebliches Praxisprogramm.</li>
-                    <li class="small">
-                        <span class="text-muted">Anerkennung in Deutschland:</span>
+                <p class="entry-org mt-entry-org"><a href="http://www.firat.edu.tr/en">Firat-Universität</a>, <span>Elazig, Türkei</span></p>
+                <ul>
+                    <li>Studieninhalte: Algorithmen und Datenstrukturen, objektorientierte Programmierung, Datenbanksysteme, Betriebssysteme, Softwaredesign und -architektur, Webprogrammierung, Informationssicherheit, Netzwerksysteme, Statistik und Wahrscheinlichkeitsrechnung sowie Künstliche Intelligenz. Dazu zwei Pflichtpraktika und ein erweitertes betriebliches Praxisprogramm.</li>
+                    <li class="entry-extra">
+                        <span class="label">Anerkennung in Deutschland:</span>
                         ZAB-Gleichwertigkeit liegt vor und kann auf Anfrage vorgelegt werden.
                     </li>
-                    <li class="small">
-                        <span class="text-muted">Organisator und Teilnehmer beim</span>
+                    <li class="entry-extra">
+                        <span class="label">Organisator und Teilnehmer beim</span>
                         Global Game Jam Elazig:
-                        <a href="http://web.archive.org/web/20160424200215/http://archive.globalgamejam.org/sites/2012/ggj-elazig">2012</a>,
-                        <a href="http://web.archive.org/web/20201130083655/http://2013.globalgamejam.org/sites/2013/ggj-elazig">2013</a>,
-                        <a href="https://globalgamejam.org/2014/jam-sites/ggj-elazig">2014</a>
+                        <a class="mt-link" href="http://web.archive.org/web/20160424200215/http://archive.globalgamejam.org/sites/2012/ggj-elazig">2012</a>,
+                        <a class="mt-link" href="http://web.archive.org/web/20201130083655/http://2013.globalgamejam.org/sites/2013/ggj-elazig">2013</a>,
+                        <a class="mt-link" href="https://globalgamejam.org/2014/jam-sites/ggj-elazig">2014</a>
                     </li>
-                    <li class="small">
-                        <span class="text-muted">Akademische Veröffentlichung über Android auf Türkisch:</span>
-                        <a href="https://www.researchgate.net/publication/358738737_Acik_kaynak_mobil_isletim_sistemi_Android_Isletim_Sistemi">FEEB 2011, Açık kaynak mobil işletim sistemi: Android İşletim Sistemi</a>
+                    <li class="entry-extra">
+                        <span class="label">Akademische Veröffentlichung über Android auf Türkisch:</span>
+                        <a class="mt-link" href="https://www.researchgate.net/publication/358738737_Acik_kaynak_mobil_isletim_sistemi_Android_Isletim_Sistemi">FEEB 2011, Açık kaynak mobil işletim sistemi: Android İşletim Sistemi</a>
                     </li>
                 </ul>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Informationstechnologie, Datenbankprogrammierung</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2006 - 2010</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Informationstechnologie, Datenbankprogrammierung</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2006 - 2010</p>
                 </div>
-                <p class="entry-org"><b>Gaziemir Anadolu Technische Oberschule</b>, <span class="text-muted">Izmir, Türkei</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><b>Gaziemir Anadolu Technische Oberschule</b>, <span>Izmir, Türkei</span></p>
+                <ul>
                     <li>Vierjähriges berufsbildendes technisches Oberschulprogramm mit Spezialisierung auf Datenbankprogrammierung.</li>
-                    <li class="small">
-                        <span class="text-muted">215. Platz unter über 10.000 IT-Schülern bei der nationalen Universitätsaufnahmeprüfung der Türkei.</span>
+                    <li class="entry-extra">
+                        <span class="label">215. Platz unter über 10.000 IT-Schülern bei der nationalen Universitätsaufnahmeprüfung der Türkei.</span>
                     </li>
                 </ul>
             </article>
         </section>
 
         <section>
-            <h2>Arbeitserlaubnis und persönliche Angaben</h2>
-            <ul class="text-justify plain-list">
+            <h2 class="mt-heading">Arbeitserlaubnis und persönliche Angaben</h2>
+            <ul class="plain-list">
                 <li>Im September 2026 mit der Chancenkarte nach Deutschland gezogen. Kein Visumssponsoring für die Arbeitsaufnahme nötig.</li>
                 <li>Meine Deutschkenntnisse liegen derzeit auf Anfängerniveau; mein Ziel ist B1 bis April 2027 und B2 bis Oktober 2027.</li>
                 <li>Meine Pläne für Deutschland sind langfristig: Ich bin fest entschlossen zu bleiben, zu arbeiten, einen Beitrag zu leisten, mich zu integrieren, die deutsche Lebensweise kennenzulernen und letztendlich Staatsbürger zu werden.</li>
                 <li>Geburtsdatum: 13. November 1992. Führerschein: Klasse B (seit 2012).</li>
-                <li>Interessen: Bitcoin-Solo-Mining, Autos, Astronomie und Wissenschaft. Mehr unter <a href="https://mustafatufan.de/beyond.html">mustafatufan.de/beyond.html</a>.</li>
+                <li>Interessen: Bitcoin-Solo-Mining, Autos, Astronomie und Wissenschaft. Mehr unter <a class="mt-link" href="https://mustafatufan.de/beyond.html">mustafatufan.de/beyond.html</a>.</li>
             </ul>
         </section>
 
-        <section class="d-print-none">
-            <h2>Referenzen</h2>
-            <p class="plain">Auf Anfrage verfügbar.</p>
+        <section class="no-print">
+            <h2 class="mt-heading">Referenzen</h2>
+            <p>Auf Anfrage verfügbar.</p>
         </section>
 
-        <section class="d-print-none">
-            <h2>Keywords</h2>
-            <p class="plain text-muted small">10 Jahre Erfahrung, Senior, Java-Entwickler, Full-Stack-Entwickler, Backend-Entwickler, Product Engineer, Data Engineer, Datenanalyst, Forward Deployed Engineer</p>
+        <section class="no-print">
+            <h2 class="mt-heading">Keywords</h2>
+            <p class="mt-small">10 Jahre Erfahrung, Senior, Java-Entwickler, Full-Stack-Entwickler, Backend-Entwickler, Product Engineer, Data Engineer, Datenanalyst, Forward Deployed Engineer</p>
         </section>
 
     </main>
 
-    <footer class="footer text-center d-print-none mt-4">
-        <div class="container">
-            <img src="images/icon_domain.svg" alt="Mustafa Tufan" class="rounded img-fluid m-2" data-bs-toggle="tooltip"
-                 data-bs-html="true" data-bs-placement="right"
-                 title="<i class=&quot;fas fa-code fa-fw&quot;></i><span class=&quot;font-monospace&quot;> mit </span><i class=&quot;fas fa-heart fa-fw&quot;></i><span class=&quot;font-monospace&quot;> &amp; </span><i class=&quot;fas fa-coffee fa-fw&quot;></i>"
-                 style="max-height:156px; max-width: 156px">
-            <p class="text-muted">Druckbare Lebenslauf-Website &copy; 2019 - 2026 Mustafa Tufan</p>
-            <a class="github-button" href="https://github.com/mustafatufan/mustafatufan.github.io" data-size="large"
-               aria-label="Star mustafatufan/mustafatufan.github.io on GitHub">Stern auf GitHub geben</a>
-        </div>
-    </footer>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-<script async defer src="https://buttons.github.io/buttons.js"></script>
-<script src="js/tooltip.js"></script>
+<footer class="mt-band mt-footer" data-theme="back">
+    <a class="mt-domain" href="./">mustafatufan.de</a>
+    <p>&copy; 2019 - 2026 Mustafa Tufan</p>
+</footer>
+
+<script src="js/menu.js" defer></script>
 
 </body>
 

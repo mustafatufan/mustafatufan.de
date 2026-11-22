@@ -6,10 +6,10 @@
 
     "ui_download_pdf": "Scarica PDF",
     "ui_beyond": "Oltre il curriculum",
-    "ui_eco": "Pensa all'ambiente prima di stampare.",
+    "ui_eco": "Pensi all'ambiente prima di stampare.",
     "ui_more_languages": "Altre lingue",
 
-    "headline": "Sviluppatore Software Senior | Sviluppatore Backend e Full Stack | Java, Kotlin, Spring Boot, Python",
+    "headline": "Sviluppatore Software Senior | Sviluppatore Backend e Full Stack | Java, Kotlin, Spring Boot, Python, SQL | Sviluppo Assistito dall'IA",
     "country_germany": "Germania",
     "country_turkey": "Turchia",
     "country_estonia": "Estonia",
@@ -70,11 +70,11 @@
     "j1_b4": "Realizzazione di Kısmen Ödeme (pagamento parziale), un processo aziendale normativo che consente ai clienti della previdenza privata di prelevare parte dei propri fondi.",
     "j1_b5": "Centralizzazione dei servizi di consenso alle comunicazioni, prima distribuiti su più progetti.",
 
-    "j2_b1": "Sviluppo backend (Kotlin, microservizi Spring Boot) e frontend (Flutter) di molte funzionalità critiche e più usate di un'app di investimento in criptovalute: notifiche di portafoglio e di prezzo, grafici di portafoglio e di performance, sezione notizie.",
+    "j2_b1": "Sviluppo backend (Kotlin, microservizi Spring Boot) e frontend (Flutter) di molte funzionalità critiche e tra le più usate di un'app di investimento in criptovalute: notifiche di portafoglio e di prezzo, grafici di portafoglio e di performance, sezione notizie.",
     "j2_b2": "Integrazione dei pagamenti con carta di credito EveryPay, della carta di debito Visa crypto di Contis e del tracking con Customer.io e Mixpanel.",
     "j2_b3": "Unico data analyst dell'azienda in parallelo al ruolo di sviluppo: conoscenza completa del database del prodotto, report automatizzati, visualizzazione e presentazione dei risultati ai team di prodotto e ai dirigenti C-level.",
     "j2_b4": "Query e report di rilevamento frodi che hanno portato alla luce diverse frodi a cinque cifre e una a sei cifre.",
-    "j2_note": "Realizzazione di [[video|una produzione video]] per l'azienda, comprese riprese e montaggio, nei primi giorni del COVID-19.",
+    "j2_note": "Realizzazione di [[video|una produzione video]] per l'azienda, comprese riprese e montaggio, all'inizio della pandemia di COVID-19.",
 
     "j3_b1": "Sviluppo di moduli Odoo ERP personalizzati in Python e JavaScript per aziende estoni dell'edilizia e della manifattura.",
 
@@ -83,13 +83,13 @@
 
     "j5_b1": "Manutenzione di [[infleks_trade|Infleks Trade]], un sistema di trading che invia ordini in tempo reale alla borsa valori Borsa Istanbul.",
     "j5_b2": "Sviluppo dei moduli di contabilità e clienti di [[infleks_operation|Infleks Operation]] e [[infleks_wealth|Infleks Wealth Management]] come unico sviluppatore di questi moduli nel team, e manutenzione dei moduli fondi e strumenti derivati.",
-    "j5_note": "Vincitore di un concorso interno per il nuovo slogan aziendale, che ha sostituito quello in uso dal 2004 con <i>Innovation for Finance</i>",
+    "j5_note": "Vincitore di un concorso interno per il nuovo slogan aziendale: <i>Innovation for Finance</i> ha sostituito quello in uso dal 2004.",
 
     "j6_b1": "Sviluppo e pubblicazione di app Android, giochi mobile e strumenti di sviluppo durante diversi tirocini.",
 
     "h_projects": "Progetti personali",
     "p1_what": "calcolatore di probabilità per il solo mining",
-    "p1_b1": "Calcola le probabilità di solo mining per i miner di criptovalute tramite un frontend semplice da usare e una API REST pubblica, con oltre 5 milioni di richieste mensili e 40.000 utenti unici.",
+    "p1_b1": "Calcola le probabilità di solo mining per i miner di criptovalute tramite un frontend semplice da usare e un'API REST pubblica, con oltre 5 milioni di richieste mensili e 40.000 utenti unici.",
     "p1_b2": "Lo strumento più popolare tra i miner domestici e amatoriali per calcolare le proprie probabilità rispetto all'hashrate attuale della rete e i possibili guadagni, citato in [[youtube|centinaia di video su YouTube]].",
     "p2_what": "mining pool di Bitcoin Cash",
     "p2_b1": "bch.ee Parasite Pool premia chi trova il blocco con un bonus di 1 BCH oltre ai pagamenti proporzionali e supporta qualsiasi hardware SHA-256, con contabilizzazione delle share sull'intero round.",
@@ -106,7 +106,7 @@
     "e1_b1": "Insegnamenti: diritto dei mercati dei capitali, econometria finanziaria, matematica finanziaria, analisi degli investimenti e gestione del portafoglio, mercati dei derivati e gestione del rischio, mercati e istituzioni finanziarie, contabilità e informativa finanziaria.",
     "recognition_label": "Riconoscimento in Germania:",
     "e1_recognition": "[[anabin|equivalenza Anabin]] disponibile.",
-    "e2_title": "Laurea triennale (B.S.) in Ingegneria del software",
+    "e2_title": "Laurea (B.S.) in Ingegneria del software",
     "uni_firat": "Università Fırat",
     "e2_b1": "Insegnamenti: algoritmi e strutture dati, programmazione orientata agli oggetti, sistemi di gestione di basi di dati, sistemi operativi, progettazione e architettura del software, programmazione web, sicurezza informatica, sistemi di rete, statistica e probabilità, intelligenza artificiale. Con due tirocini curricolari e un programma esteso di formazione in azienda.",
     "e2_recognition": "equivalenza ZAB ottenuta, disponibile su richiesta.",
@@ -140,7 +140,7 @@
     "b_h_basics": "Cominciamo dalle basi",
     "b_basics": "Rispetto e accolgo la diversità in tutte le sue forme. Ciò che più mi sta a cuore in un collega sono l'etica del lavoro, la curiosità e la disponibilità a collaborare. Ho lavorato in team multiculturali a Istanbul, Smirne, Tartu e Tallinn, e apprezzo sinceramente i punti di vista che nascono in ambienti eterogenei.",
     "b_h_workplace": "Cosa mi aspetto dal mio prossimo posto di lavoro",
-    "b_workplace": "Cerco un ambiente di lavoro stabile in cui potermi impegnare fino in fondo e concentrarmi sul fare un ottimo lavoro. Il mio piano è chiaro: dedicarmi al mio ruolo durante il giorno e investire le serate nello studio intensivo del tedesco. Voglio crescere all'interno dell'azienda, guadagnarmi la fiducia con i risultati e costruire una carriera a lungo termine in Germania. Per me sarebbe davvero l'ideale percorrere tutto questo cammino, dal primo giorno fino a quando potrò richiedere la cittadinanza (almeno cinque anni da oggi), con una sola azienda.",
+    "b_workplace": "Cerco un ambiente di lavoro stabile in cui potermi impegnare fino in fondo e concentrarmi sul fare un ottimo lavoro. Il mio piano è chiaro: dedicarmi al mio ruolo durante il giorno e investire le serate nello studio intensivo del tedesco. Voglio crescere all'interno dell'azienda, guadagnarmi la fiducia con i risultati e costruire una carriera a lungo termine in Germania. Per me sarebbe davvero l'ideale percorrere tutto questo cammino, dal primo giorno fino a quando potrò richiedere la cittadinanza (tra almeno cinque anni), con una sola azienda.",
     "b_h_work": "Come lavoro",
     "b_work": "Pratico lo stoicismo, nella vita personale come in quella professionale. Quando qualcosa va storto, faccio tutto il possibile per rimediare. Ma quando qualcosa è davvero fuori dal mio controllo, sposto l'attenzione dove posso effettivamente fare la differenza. Non posso dire di essere una persona mattiniera o un nottambulo, e non ho una preferenza netta tra lavoro da remoto e in sede. Quello che posso dire è che voglio essere dove c'è più bisogno di me e dove posso avere più impatto.",
     "b_h_hobbies": "I miei tre hobby principali",

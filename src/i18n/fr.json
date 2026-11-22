@@ -9,7 +9,7 @@
     "ui_eco": "Merci de penser à l'environnement avant d'imprimer.",
     "ui_more_languages": "Autres langues",
 
-    "headline": "Ingénieur logiciel senior | Développeur backend et full stack | Java, Kotlin, Spring Boot, Python",
+    "headline": "Ingénieur logiciel senior | Développeur backend et full stack | Java, Kotlin, Spring Boot, Python, SQL | Développement assisté par IA",
     "country_germany": "Allemagne",
     "country_turkey": "Turquie",
     "country_estonia": "Estonie",
@@ -24,7 +24,7 @@
     "status_avail_text": "immédiate, sur site, en hybride ou à distance",
 
     "h_summary": "Profil",
-    "summary": "Ingénieur logiciel senior avec plus de 10 ans d'expérience comme développeur backend Java et Kotlin et ingénieur full stack dans la fintech, la banque, l'assurance et les cryptomonnaies, titulaire d'un master en finance. Stack principale : Java, Kotlin, Python, Spring Boot et SQL. Livraison de projets réglementaires de retraite et de protection des données chez Allianz, double rôle d'ingénieur logiciel et de seul analyste de données dans une start-up d'investissement en cryptomonnaies, et maintenance d'un système de trading connecté à la bourse Borsa Istanbul. Développement et exploitation de projets personnels en production, dont SoloChance.org avec plus de 5 millions de requêtes mensuelles et 40 000 utilisateurs uniques. Utilisation quotidienne du développement assisté par IA (Claude Code, GitHub Copilot, Gemini, ChatGPT), avec vérification systématique des résultats dans la documentation officielle.",
+    "summary": "Ingénieur logiciel senior avec plus de 10 ans d'expérience comme développeur backend Java et Kotlin et ingénieur full stack dans la fintech, la banque, l'assurance et les cryptomonnaies, titulaire d'un master en finance. Stack principale : Java, Kotlin, Python, Spring Boot et SQL. Réalisation de projets réglementaires de retraite et de protection des données chez Allianz, double rôle d'ingénieur logiciel et de seul analyste de données dans une start-up d'investissement en cryptomonnaies, et maintenance d'un système de trading connecté à la bourse Borsa Istanbul. Développement et exploitation de projets personnels en production, dont SoloChance.org avec plus de 5 millions de requêtes mensuelles et 40 000 utilisateurs uniques. Utilisation quotidienne du développement assisté par IA (Claude Code, GitHub Copilot, Gemini, ChatGPT), avec vérification systématique des résultats dans la documentation officielle.",
 
     "h_skills": "Compétences",
     "sk_prog_label": "Langages de programmation :",
@@ -65,16 +65,16 @@
     "in_production": "en production",
 
     "j1_b1": "Développement et maintenance de services backend pour des produits de retraite privée et d'assurance avec Java, Spring Boot, JPA, Hibernate et PL/SQL au sein d'une équipe Scrum.",
-    "j1_b2": "Livraison de Test Data Management (TDM), un grand projet de protection des données imposé par la KVKK (l'équivalent turc du RGPD) : masquage et anonymisation de toutes les données de production sur tous les serveurs de test, en coordination avec tous les services de l'entreprise.",
-    "j1_b3": "Livraison de Temlik, un processus métier réglementaire qui permet aux clients de retraite privée d'utiliser leur épargne comme garantie sur les marchés du crédit.",
-    "j1_b4": "Livraison de Kısmen Ödeme (paiement partiel), un processus métier réglementaire qui permet aux clients de retraite privée de retirer une partie de leurs fonds.",
+    "j1_b2": "Mise en œuvre de Test Data Management (TDM), un grand projet de protection des données imposé par la KVKK (l'équivalent turc du RGPD) : masquage et anonymisation de toutes les données de production sur tous les serveurs de test, en coordination avec tous les services de l'entreprise.",
+    "j1_b3": "Mise en œuvre de Temlik, un processus métier réglementaire qui permet aux clients de retraite privée d'utiliser leur épargne comme garantie sur les marchés du crédit.",
+    "j1_b4": "Mise en œuvre de Kısmen Ödeme (paiement partiel), un processus métier réglementaire qui permet aux clients de retraite privée de retirer une partie de leurs fonds.",
     "j1_b5": "Centralisation des services de consentement aux communications, auparavant répartis entre plusieurs projets.",
 
     "j2_b1": "Développement backend (Kotlin, microservices Spring Boot) et frontend (Flutter) de nombreuses fonctionnalités critiques et très utilisées d'une application d'investissement en cryptomonnaies : notifications de portefeuille et de prix, graphiques de portefeuille et de performance, rubrique actualités.",
     "j2_b2": "Intégration des paiements par carte de crédit EveryPay, de la carte de débit Visa crypto de Contis et du suivi Customer.io et Mixpanel.",
     "j2_b3": "Seul analyste de données de l'entreprise en parallèle du rôle d'ingénieur : connaissance complète de la base de données du produit, rapports automatisés, visualisation et présentation des résultats aux équipes produit et à la direction.",
     "j2_b4": "Requêtes et rapports de détection de fraude ayant révélé plusieurs fraudes à cinq chiffres et une à six chiffres.",
-    "j2_note": "Réalisation d'[[video|une production vidéo]] pour l'entreprise, tournage et montage compris, aux premiers jours du COVID-19.",
+    "j2_note": "Réalisation d'[[video|une production vidéo]] pour l'entreprise, tournage et montage compris, au début de la pandémie de COVID-19.",
 
     "j3_b1": "Développement de modules Odoo ERP sur mesure en Python et JavaScript pour des entreprises estoniennes du bâtiment et de l'industrie.",
 
@@ -83,7 +83,7 @@
 
     "j5_b1": "Maintenance d'[[infleks_trade|Infleks Trade]], un système de trading qui envoie des ordres en temps réel à la bourse Borsa Istanbul.",
     "j5_b2": "Développement des modules comptabilité et clients d'[[infleks_operation|Infleks Operation]] et d'[[infleks_wealth|Infleks Wealth Management]] en tant que seul développeur de ces modules dans l'équipe, et maintenance des modules fonds et produits dérivés.",
-    "j5_note": "Lauréat d'un concours interne pour trouver un nouveau slogan à l'entreprise, qui a remplacé celui utilisé depuis 2004 par <i>Innovation for Finance</i>",
+    "j5_note": "Lauréat d'un concours interne pour trouver un nouveau slogan à l'entreprise : <i>Innovation for Finance</i> a remplacé celui utilisé depuis 2004.",
 
     "j6_b1": "Développement et publication d'applications Android, de jeux mobiles et d'outils de développement au cours de plusieurs stages.",
 
@@ -119,7 +119,7 @@
 
     "h_personal": "Autorisation de travail et informations personnelles",
     "pe_b1": "Installé en Allemagne depuis septembre 2026 avec la Chancenkarte (carte d'opportunité). Aucun parrainage de visa requis pour travailler.",
-    "pe_b2": "Mon allemand est actuellement de niveau débutant ; mon objectif est d'atteindre le B1 en avril 2027 et le B2 en octobre 2027.",
+    "pe_b2": "Mon allemand est actuellement de niveau débutant ; mon objectif est d'atteindre le B1 d'ici avril 2027 et le B2 d'ici octobre 2027.",
     "pe_b3": "Mes projets pour l'Allemagne sont fermes et de long terme : je suis déterminé à rester, travailler, contribuer, m'intégrer, apprendre le mode de vie allemand et, à terme, devenir citoyen.",
     "pe_b4": "Date de naissance : 13 novembre 1992. Permis de conduire : B (depuis 2012).",
     "pe_b5": "Centres d'intérêt : minage de Bitcoin en solo, voitures, astronomie et sciences. Plus d'informations sur [[beyond]].",
@@ -140,17 +140,17 @@
     "b_h_basics": "Commençons par l'essentiel",
     "b_basics": "Je respecte et j'apprécie la diversité sous toutes ses formes. Ce qui compte le plus pour moi chez un collègue, c'est son éthique de travail, sa curiosité et sa volonté de collaborer. J'ai travaillé dans des équipes multiculturelles à Istanbul, Izmir, Tartu et Tallinn, et j'apprécie sincèrement les points de vue qu'apportent des environnements variés.",
     "b_h_workplace": "Ce que j'attends de mon prochain poste",
-    "b_workplace": "Je recherche un environnement de travail stable dans lequel je puisse m'engager pleinement et me concentrer sur un travail de qualité. Mon plan est clair : me consacrer à mon poste pendant la journée et investir mes soirées dans l'apprentissage intensif de l'allemand. Je souhaite évoluer au sein de l'entreprise, gagner la confiance par les résultats et construire une carrière durable en Allemagne. L'idéal serait vraiment pour moi de parcourir tout ce chemin, du premier jour jusqu'à ce que je puisse demander la nationalité (au minimum cinq ans à partir de maintenant), au sein d'une seule entreprise.",
+    "b_workplace": "Je recherche un environnement de travail stable dans lequel je puisse m'engager pleinement et me concentrer sur un travail de qualité. Mon plan est clair : me consacrer à mon poste pendant la journée et investir mes soirées dans l'apprentissage intensif de l'allemand. Je souhaite évoluer au sein de l'entreprise, gagner la confiance par les résultats et construire une carrière durable en Allemagne. L'idéal serait vraiment pour moi de parcourir tout ce chemin, du premier jour jusqu'à ce que je puisse demander la nationalité (dans cinq ans au plus tôt), au sein d'une seule entreprise.",
     "b_h_work": "Ma façon de travailler",
     "b_work": "Je pratique le stoïcisme, dans ma vie personnelle comme dans ma vie professionnelle. Quand quelque chose tourne mal, je fais tout ce que je peux pour le réparer. Mais quand une chose échappe vraiment à mon contrôle, je reporte mon attention là où je peux réellement changer les choses. Je ne peux pas dire que je sois du matin ou du soir, et je n'ai pas de préférence marquée entre télétravail et présentiel. Ce que je peux dire, c'est que je veux être là où l'on a le plus besoin de moi et où j'ai le plus d'impact.",
     "b_h_hobbies": "Mes trois principaux loisirs",
     "b_h1": "1. Le minage de Bitcoin en solo",
     "b_p1": "Je mine du Bitcoin en solo comme loisir depuis les débuts de ce domaine, ce qui fait de moi l'un des tout premiers passionnés de cette niche. J'ai créé et je maintiens [[solochance|SoloChance.org]], l'un des premiers sites de référence et de calcul consacrés au minage en solo. Je fais aussi tourner chez moi plusieurs appareils de minage open source. C'est un loisir fascinant où se croisent le plaisir, l'ingénierie, les mathématiques et la pure chance. J'en parlerai volontiers si vous êtes curieux d'en savoir plus.",
     "b_h2": "2. Les voitures",
-    "b_p2": "En ayant ma première voiture, j'ai réalisé à quel point le design automobile a perdu de son caractère par rapport aux voitures de mon enfance. Cela a éveillé un profond intérêt pour les youngtimers, ces voitures construites à peu près entre 1990 et 2018. Je passe beaucoup de temps à me documenter sur ces modèles, et l'une des choses qui m'enthousiasment le plus en Allemagne est d'avoir enfin la BMW ou l'Audi de mes rêves. Un tour sur le Nürburgring figure toujours sur ma liste de choses à faire. Je suis aussi un grand fan et joueur régulier de Gran Turismo 7.",
+    "b_p2": "Quand j'ai eu ma première voiture, j'ai réalisé à quel point le design automobile a perdu de son caractère par rapport aux voitures de mon enfance. Cela a éveillé un profond intérêt pour les youngtimers, ces voitures construites à peu près entre 1990 et 2018. Je passe beaucoup de temps à me documenter sur ces modèles, et l'une des choses qui m'enthousiasment le plus en Allemagne est d'avoir enfin la BMW ou l'Audi de mes rêves. Un tour sur le Nürburgring figure toujours sur ma liste de choses à faire. Je suis aussi un grand fan et joueur régulier de Gran Turismo 7.",
     "b_h3": "3. L'astronomie et les sciences",
     "b_p3": "Si j'avais grandi dans les bonnes conditions, je serais très probablement devenu scientifique. La curiosité ne m'a jamais quitté. Je possède un télescope équipé d'une caméra d'astronomie, et j'ai observé et photographié moi-même la Lune, Mars, Jupiter et Saturne. Si je devais choisir un seul livre pour guider l'humanité, ce serait sans doute <i>Cosmos</i> de Carl Sagan. J'ai un vrai feu intérieur quand il s'agit de comprendre comment les choses fonctionnent. Je ne veux pas croire. Je veux savoir.",
     "b_h_germany": "Mon lien avec l'Allemagne",
-    "b_germany1": "L'Allemagne fait partie de l'histoire de ma famille depuis bien avant de faire partie de la mienne. Mon père a grandi à Arnsberg, où ses parents s'étaient installés plus de 20 ans auparavant. Quand il avait 16 ans, ils ont décidé de retourner en Turquie sans jamais avoir obtenu la nationalité allemande et, étant mineur, il n'a pas eu d'autre choix que de les suivre. Il n'a jamais eu la possibilité de revenir à cause des barrières de visa. J'ai grandi en écoutant mon père, ma tante et mon oncle raconter combien leur vie en Allemagne était belle et combien ils auraient aimé pouvoir rester, revenir ou simplement y retourner en visite.",
+    "b_germany1": "L'Allemagne faisait partie de l'histoire de ma famille bien avant de faire partie de la mienne. Mon père a grandi à Arnsberg, où ses parents s'étaient installés plus de 20 ans auparavant. Quand il avait 16 ans, ils ont décidé de retourner en Turquie sans jamais avoir obtenu la nationalité allemande et, étant mineur, il n'a pas eu d'autre choix que de les suivre. Il n'a jamais eu la possibilité de revenir à cause des barrières de visa. J'ai grandi en écoutant mon père, ma tante et mon oncle raconter combien leur vie en Allemagne était belle et combien ils auraient aimé pouvoir rester, revenir ou simplement y retourner en visite.",
     "b_germany2": "M'installer en Allemagne n'est pas seulement une décision de carrière pour moi. C'est quelque chose auquel ma famille est liée depuis des générations, une histoire restée inachevée. C'est une histoire que je veux poursuivre."
 }

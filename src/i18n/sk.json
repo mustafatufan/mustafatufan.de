@@ -9,7 +9,7 @@
     "ui_eco": "Pred tlačou, prosím, myslite na životné prostredie.",
     "ui_more_languages": "Ďalšie jazyky",
 
-    "headline": "Senior softvérový inžinier | Backend a full stack vývojár | Java, Kotlin, Spring Boot, Python",
+    "headline": "Senior softvérový inžinier | Backend a full stack vývojár | Java, Kotlin, Spring Boot, Python, SQL | Vývoj s podporou AI",
     "country_germany": "Nemecko",
     "country_turkey": "Turecko",
     "country_estonia": "Estónsko",
@@ -24,7 +24,7 @@
     "status_avail_text": "ihneď, práca na mieste, hybridne alebo na diaľku",
 
     "h_summary": "Profil",
-    "summary": "Senior softvérový inžinier s viac ako 10 rokmi skúseností ako backend vývojár v Jave a Kotline a full stack inžinier vo fintechu, bankovníctve, poisťovníctve a kryptomenách, s magisterským titulom z financií. Hlavné technológie: Java, Kotlin, Python, Spring Boot a SQL. V Allianz som dodal regulačné projekty dôchodkového sporenia a ochrany údajov, v start-upe pre investície do kryptomien som pracoval zároveň ako softvérový inžinier a jediný dátový analytik a udržiaval som obchodný systém napojený na burzu Borsa Istanbul. Vyvíjam a prevádzkujem vlastné projekty v produkcii vrátane SoloChance.org s viac ako 5 miliónmi požiadaviek mesačne a 40 000 unikátnymi používateľmi. Denne používam vývoj s podporou AI (Claude Code, GitHub Copilot, Gemini, ChatGPT) a výsledky vždy overujem v oficiálnej dokumentácii.",
+    "summary": "Senior softvérový inžinier s viac ako 10 rokmi skúseností ako backend vývojár v Jave a Kotline a full stack inžinier vo fintechu, bankovníctve, poisťovníctve a kryptomenách, s magisterským titulom z financií. Hlavné technológie: Java, Kotlin, Python, Spring Boot a SQL. V Allianz som realizoval regulačné projekty dôchodkového sporenia a ochrany údajov, v start-upe pre investície do kryptomien som pracoval zároveň ako softvérový inžinier a jediný dátový analytik a udržiaval som obchodný systém napojený na burzu Borsa Istanbul. Vyvíjam a prevádzkujem vlastné projekty v produkcii vrátane SoloChance.org s viac ako 5 miliónmi požiadaviek mesačne a 40 000 unikátnymi používateľmi. Denne používam vývoj s podporou AI (Claude Code, GitHub Copilot, Gemini, ChatGPT) a výsledky vždy overujem v oficiálnej dokumentácii.",
 
     "h_skills": "Zručnosti",
     "sk_prog_label": "Programovacie jazyky:",
@@ -65,9 +65,9 @@
     "in_production": "v produkcii",
 
     "j1_b1": "Vývoj a údržba backendových služieb pre produkty súkromného dôchodkového sporenia a poistenia v Jave, Spring Boote, JPA, Hibernate a PL/SQL v scrumovom tíme.",
-    "j1_b2": "Dodanie Test Data Management (TDM), veľkého projektu ochrany údajov vyžadovaného zákonom KVKK (turecká obdoba GDPR): maskovanie a anonymizácia všetkých produkčných dát na všetkých testovacích serveroch v koordinácii so všetkými oddeleniami spoločnosti.",
-    "j1_b3": "Dodanie Temlik, regulačného biznis procesu, ktorý klientom súkromného dôchodkového sporenia umožňuje použiť nasporené prostriedky ako zábezpeku na úverových trhoch.",
-    "j1_b4": "Dodanie Kısmen Ödeme (čiastočná výplata), regulačného biznis procesu, ktorý klientom súkromného dôchodkového sporenia umožňuje čiastočný výber prostriedkov.",
+    "j1_b2": "Realizácia Test Data Management (TDM), veľkého projektu ochrany údajov vyžadovaného zákonom KVKK (turecká obdoba GDPR): maskovanie a anonymizácia všetkých produkčných dát na všetkých testovacích serveroch v koordinácii so všetkými oddeleniami spoločnosti.",
+    "j1_b3": "Realizácia Temlik, regulačného biznis procesu, ktorý klientom súkromného dôchodkového sporenia umožňuje použiť nasporené prostriedky ako zábezpeku na úverových trhoch.",
+    "j1_b4": "Realizácia Kısmen Ödeme (čiastočná výplata), regulačného biznis procesu, ktorý klientom súkromného dôchodkového sporenia umožňuje čiastočný výber prostriedkov.",
     "j1_b5": "Centralizácia služieb pre súhlasy s komunikáciou, ktoré boli roztrúsené vo viacerých projektoch.",
 
     "j2_b1": "Backendový (Kotlin, mikroslužby v Spring Boote) a frontendový (Flutter) vývoj mnohých kľúčových a najpoužívanejších funkcií aplikácie na investovanie do kryptomien, napríklad upozornení na portfólio a ceny, grafov portfólia a výkonnosti a sekcie správ.",
@@ -83,7 +83,7 @@
 
     "j5_b1": "Údržba [[infleks_trade|Infleks Trade]], obchodného systému, ktorý v reálnom čase odosiela pokyny na burzu Borsa Istanbul.",
     "j5_b2": "Vývoj účtovných a klientskych modulov [[infleks_operation|Infleks Operation]] a [[infleks_wealth|Infleks Wealth Management]] ako jediný vývojár týchto modulov v tíme a údržba modulov fondov a derivátov.",
-    "j5_note": "Víťaz internej súťaže o nový firemný slogan, ktorý nahradil slogan používaný od roku 2004 sloganom <i>Innovation for Finance</i>",
+    "j5_note": "Víťaz internej súťaže o nový firemný slogan: <i>Innovation for Finance</i> nahradil slogan používaný od roku 2004.",
 
     "j6_b1": "Vývoj a vydanie aplikácií pre Android, mobilných hier a vývojárskych nástrojov počas viacerých stáží.",
 
@@ -136,16 +136,16 @@
     "b_desc": "Koníčky, záujmy a človek za kódom.",
     "b_keywords": "Kultúrna zhoda, koníčky, záujmy, osobné",
     "b_back": "Späť na životopis",
-    "b_intro": "Nábor nie je len o technických zručnostiach. Nájsť niekoho, kto naozaj zapadne do kultúry tímu, je rovnako dôležité, a viem, že je to jedna z najťažších častí celého procesu. Práve preto som vytvoril túto stránku. Nájdete tu moju neprofesionálnu, osobnú stránku: moje záujmy, hodnoty a to, aký som mimo kódu. Dúfam, že vám pomôže urobiť si úplnejší obraz.",
+    "b_intro": "Nábor nie je len o technických zručnostiach. Nájsť niekoho, kto naozaj zapadne do kultúry tímu, je rovnako dôležité, a viem, že je to jedna z najťažších častí celého procesu. Práve preto som vytvoril túto stránku. Nájdete tu moju mimopracovnú, osobnú stránku: moje záujmy, hodnoty a to, aký som mimo kódu. Dúfam, že vám pomôže urobiť si úplnejší obraz.",
     "b_h_basics": "Začnime tým základným",
     "b_basics": "Rešpektujem a vítam rozmanitosť vo všetkých podobách. Pri kolegovi mi najviac záleží na pracovnej morálke, zvedavosti a ochote spolupracovať. Pracoval som v multikultúrnych tímoch v Istanbule, Izmire, Tartu a Tallinne a úprimne ma tešia pohľady, ktoré so sebou rôznorodé prostredie prináša.",
     "b_h_workplace": "Čo očakávam od svojho ďalšieho pracoviska",
-    "b_workplace": "Hľadám stabilné pracovné prostredie, kde sa môžem naplno venovať práci a sústrediť sa na skvelé výsledky. Môj plán je jasný: cez deň sa venovať svojej role a večery investovať do intenzívneho štúdia nemčiny. Chcem vo firme rásť, získať dôveru výsledkami a vybudovať si v Nemecku dlhodobú kariéru. Bolo by pre mňa naozaj ideálne prejsť celú túto cestu, od prvého dňa až do chvíle, keď budem môcť požiadať o občianstvo (najmenej päť rokov odteraz), s jedinou firmou.",
+    "b_workplace": "Hľadám stabilné pracovné prostredie, kde sa môžem naplno venovať práci a sústrediť sa na skvelé výsledky. Môj plán je jasný: cez deň sa venovať svojej role a večery investovať do intenzívneho štúdia nemčiny. Chcem vo firme rásť, získať dôveru výsledkami a vybudovať si v Nemecku dlhodobú kariéru. Bolo by pre mňa naozaj ideálne prejsť celú túto cestu, od prvého dňa až do chvíle, keď budem môcť požiadať o občianstvo (najskôr o päť rokov), s jedinou firmou.",
     "b_h_work": "Ako pracujem",
     "b_work": "Riadim sa stoicizmom v osobnom aj pracovnom živote. Keď sa niečo pokazí, urobím všetko pre to, aby som to napravil. Keď je však niečo naozaj mimo mojej kontroly, presuniem pozornosť tam, kde môžem skutočne niečo zmeniť. Nemôžem povedať, že som ranné vtáča alebo nočná sova, a nemám vyhranenú preferenciu medzi prácou na diaľku a v kancelárii. Môžem však povedať, že chcem byť tam, kde ma najviac treba a kde môžem byť najužitočnejší.",
     "b_h_hobbies": "Moje tri hlavné koníčky",
     "b_h1": "1. Sólo ťažba Bitcoinu",
-    "b_p1": "Sólo ťažbe Bitcoinu sa ako koníčku venujem od raných čias tohto odboru, takže patrím k prvým nadšencom v tejto úzkej oblasti. Vytvoril som a spravujem [[solochance|SoloChance.org]], jeden z prvých referenčných a výpočtových webov venovaných sólo ťažbe. Doma mi tiež beží niekoľko open source ťažobných zariadení. Je to fascinujúci koníček, v ktorom sa stretáva zábava, technika, matematika a čisté šťastie. Rád sa o ňom porozprávam, ak vás zaujíma viac.",
+    "b_p1": "Sólo ťažbe Bitcoinu sa ako koníčku venujem od raných čias tohto odboru, takže patrím k prvým nadšencom v tejto úzkej oblasti. Vytvoril som a spravujem [[solochance|SoloChance.org]], jeden z prvých referenčných a výpočtových webov venovaných sólo ťažbe. Doma mi tiež beží niekoľko open source ťažobných zariadení. Je to fascinujúci koníček, v ktorom sa stretávajú zábava, technika, matematika a čisté šťastie. Rád sa o ňom porozprávam, ak vás zaujíma viac.",
     "b_h2": "2. Autá",
     "b_p2": "Keď som si zaobstaral prvé auto, uvedomil som si, koľko charakteru automobilový dizajn stratil oproti autám, medzi ktorými som ako dieťa vyrastal. To vo mne prebudilo hlboký záujem o youngtimery, teda autá vyrábané približne v rokoch 1990 až 2018. Skúmaním týchto modelov trávim veľa času a jedna z vecí, na ktoré sa v Nemecku teším najviac, je konečne mať svoje vysnívané BMW alebo Audi. Kolo na Nürburgringu mám stále na zozname želaní. K tomu všetkému som veľký fanúšik a pravidelný hráč Gran Turismo 7.",
     "b_h3": "3. Astronómia a veda",

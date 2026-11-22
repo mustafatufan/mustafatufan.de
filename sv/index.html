@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sv">
+<html lang="sv" style="--print-font-size:8.3pt">
 
 <head>
 
@@ -44,7 +44,10 @@
     <meta property="og:title" content="Mustafa Tufan - Senior mjukvaruutvecklare">
     <meta property="og:description" content="Senior mjukvaruutvecklare med över 10 års erfarenhet inom fintech, bank och försäkring. Java, Kotlin, Python, Spring Boot.">
     <meta property="og:url" content="https://mustafatufan.de/sv/">
-    <meta property="og:image" content="https://mustafatufan.de/images/me.jpeg">
+    <meta property="og:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="mustafatufan.de in white on navy">
     <meta property="og:site_name" content="Mustafa Tufan">
     <meta property="og:locale" content="sv_SE">
 
@@ -53,14 +56,14 @@
     <meta name="twitter:site" content="@_mustafatufan">
     <meta name="twitter:title" content="Mustafa Tufan - Senior mjukvaruutvecklare">
     <meta name="twitter:description" content="Senior mjukvaruutvecklare med över 10 års erfarenhet inom fintech, bank och försäkring. Java, Kotlin, Python, Spring Boot.">
-    <meta name="twitter:image" content="https://mustafatufan.de/images/me.jpeg">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/fontawesome.css" rel="stylesheet">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/brands.css" rel="stylesheet">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/solid.css" rel="stylesheet">
+    <meta name="twitter:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <link rel="preload" href="../fonts/Poppins-Regular-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/Poppins-Medium-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="icon" type="image/png" href="../images/icon.png"/>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
     <title>Mustafa Tufan - Senior mjukvaruutvecklare | CV</title>
 
     <!-- Structured Data -->
@@ -120,100 +123,90 @@
 </head>
 
 <body>
-<div class="container content-width">
+<div class="page">
 
-    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 py-2 mb-4 border-bottom d-print-none">
-        <div class="d-flex align-items-center gap-2 flex-wrap">
-            <a class="btn btn-sm btn-primary border border-dark" href="../pdf/Mustafa_Tufan_CV_SV.pdf">
-                <i class="fas fa-file-pdf fa-fw"></i> Ladda ner PDF
-            </a>
-            <a class="btn btn-sm btn-outline-secondary border border-dark" href="beyond.html">
-                <i class="fas fa-user fa-fw"></i> Bortom CV:t
-            </a>
-            <small class="text-success d-none d-lg-inline ms-1">
-                <i class="fas fa-tree fa-fw"></i> Tänk på miljön innan du skriver ut.
-            </small>
+    <nav class="mt-toolbar">
+        <div class="mt-toolbar-group">
+            <a class="mt-btn mt-btn-primary" href="../pdf/Mustafa_Tufan_CV_SV.pdf"><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1V15.08M6.28 9.36L12 15.08L17.72 9.36" stroke-linejoin="round"/><path d="M1 16.84V23H23V16.84" stroke-linejoin="round"/></svg>Ladda ner PDF</a>
+            <a class="mt-btn" href="beyond.html">Bortom CV:t</a>
+            <span class="mt-note eco-note">Tänk på miljön innan du skriver ut.</span>
         </div>
-        <div class="d-flex gap-1 ms-auto">
-            <a href="../" class="btn btn-sm btn-outline-secondary border border-dark" style="width:70px" lang="de" hreflang="de">🇩🇪 DE</a>
-            <a href="../en/" class="btn btn-sm btn-outline-secondary border border-dark" style="width:70px" lang="en" hreflang="en">🇬🇧 EN</a>
-            <div class="dropdown">
-                <button class="btn btn-sm btn-dark dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Fler språk">🇸🇪 SV</button>
-                <ul class="dropdown-menu dropdown-menu-end lang-menu">
-                    <li><a class="dropdown-item" href="../es/" lang="es" hreflang="es">🇪🇸 Español</a></li>
-                    <li><a class="dropdown-item" href="../fr/" lang="fr" hreflang="fr">🇫🇷 Français</a></li>
-                    <li><a class="dropdown-item" href="../pt/" lang="pt" hreflang="pt">🇵🇹 Português</a></li>
-                    <li><a class="dropdown-item" href="../tr/" lang="tr" hreflang="tr">🇹🇷 Türkçe</a></li>
-                    <li><a class="dropdown-item" href="../it/" lang="it" hreflang="it">🇮🇹 Italiano</a></li>
-                    <li><a class="dropdown-item" href="../pl/" lang="pl" hreflang="pl">🇵🇱 Polski</a></li>
-                    <li><a class="dropdown-item" href="../nl/" lang="nl" hreflang="nl">🇳🇱 Nederlands</a></li>
-                    <li><a class="dropdown-item" href="../ro/" lang="ro" hreflang="ro">🇷🇴 Română</a></li>
-                    <li><a class="dropdown-item" href="../el/" lang="el" hreflang="el">🇬🇷 Ελληνικά</a></li>
-                    <li><a class="dropdown-item" href="../hu/" lang="hu" hreflang="hu">🇭🇺 Magyar</a></li>
-                    <li><a class="dropdown-item" href="../cs/" lang="cs" hreflang="cs">🇨🇿 Čeština</a></li>
-                    <li><a class="dropdown-item active" aria-current="page" href="./" lang="sv" hreflang="sv">🇸🇪 Svenska</a></li>
-                    <li><a class="dropdown-item" href="../bg/" lang="bg" hreflang="bg">🇧🇬 Български</a></li>
-                    <li><a class="dropdown-item" href="../da/" lang="da" hreflang="da">🇩🇰 Dansk</a></li>
-                    <li><a class="dropdown-item" href="../fi/" lang="fi" hreflang="fi">🇫🇮 Suomi</a></li>
-                    <li><a class="dropdown-item" href="../sk/" lang="sk" hreflang="sk">🇸🇰 Slovenčina</a></li>
-                    <li><a class="dropdown-item" href="../hr/" lang="hr" hreflang="hr">🇭🇷 Hrvatski</a></li>
-                    <li><a class="dropdown-item" href="../lt/" lang="lt" hreflang="lt">🇱🇹 Lietuvių</a></li>
-                    <li><a class="dropdown-item" href="../sl/" lang="sl" hreflang="sl">🇸🇮 Slovenščina</a></li>
-                    <li><a class="dropdown-item" href="../lv/" lang="lv" hreflang="lv">🇱🇻 Latviešu</a></li>
-                    <li><a class="dropdown-item" href="../et/" lang="et" hreflang="et">🇪🇪 Eesti</a></li>
-                    <li><a class="dropdown-item" href="../ga/" lang="ga" hreflang="ga">🇮🇪 Gaeilge</a></li>
-                    <li><a class="dropdown-item" href="../mt/" lang="mt" hreflang="mt">🇲🇹 Malti</a></li>
+        <div class="mt-toolbar-group lang-switch">
+            <a class="mt-btn" href="../" lang="de" hreflang="de" title="Deutsch"><span>DE<span aria-hidden="true"> · 🇩🇪</span></span></a>
+            <a class="mt-btn" href="../en/" lang="en" hreflang="en" title="English"><span>EN<span aria-hidden="true"> · 🇬🇧</span></span></a>
+            <a class="mt-btn" href="./" lang="sv" hreflang="sv" title="Svenska" aria-current="true"><span>SV<span aria-hidden="true"> · 🇸🇪</span></span></a>
+            <details class="lang-more">
+                <summary class="mt-btn" aria-label="Fler språk">+22</summary>
+                <ul class="lang-menu">
+                    <li><a href="../es/" lang="es" hreflang="es"><span class="lang-code"><span class="lang-letters">ES</span><span aria-hidden="true"> · 🇪🇸</span></span>Español</a></li>
+                    <li><a href="../fr/" lang="fr" hreflang="fr"><span class="lang-code"><span class="lang-letters">FR</span><span aria-hidden="true"> · 🇫🇷</span></span>Français</a></li>
+                    <li><a href="../pt/" lang="pt" hreflang="pt"><span class="lang-code"><span class="lang-letters">PT</span><span aria-hidden="true"> · 🇵🇹</span></span>Português</a></li>
+                    <li><a href="../tr/" lang="tr" hreflang="tr"><span class="lang-code"><span class="lang-letters">TR</span><span aria-hidden="true"> · 🇹🇷</span></span>Türkçe</a></li>
+                    <li><a href="../it/" lang="it" hreflang="it"><span class="lang-code"><span class="lang-letters">IT</span><span aria-hidden="true"> · 🇮🇹</span></span>Italiano</a></li>
+                    <li><a href="../pl/" lang="pl" hreflang="pl"><span class="lang-code"><span class="lang-letters">PL</span><span aria-hidden="true"> · 🇵🇱</span></span>Polski</a></li>
+                    <li><a href="../nl/" lang="nl" hreflang="nl"><span class="lang-code"><span class="lang-letters">NL</span><span aria-hidden="true"> · 🇳🇱</span></span>Nederlands</a></li>
+                    <li><a href="../ro/" lang="ro" hreflang="ro"><span class="lang-code"><span class="lang-letters">RO</span><span aria-hidden="true"> · 🇷🇴</span></span>Română</a></li>
+                    <li><a href="../el/" lang="el" hreflang="el"><span class="lang-code"><span class="lang-letters">EL</span><span aria-hidden="true"> · 🇬🇷</span></span>Ελληνικά</a></li>
+                    <li><a href="../hu/" lang="hu" hreflang="hu"><span class="lang-code"><span class="lang-letters">HU</span><span aria-hidden="true"> · 🇭🇺</span></span>Magyar</a></li>
+                    <li><a href="../cs/" lang="cs" hreflang="cs"><span class="lang-code"><span class="lang-letters">CS</span><span aria-hidden="true"> · 🇨🇿</span></span>Čeština</a></li>
+                    <li><a href="../bg/" lang="bg" hreflang="bg"><span class="lang-code"><span class="lang-letters">BG</span><span aria-hidden="true"> · 🇧🇬</span></span>Български</a></li>
+                    <li><a href="../da/" lang="da" hreflang="da"><span class="lang-code"><span class="lang-letters">DA</span><span aria-hidden="true"> · 🇩🇰</span></span>Dansk</a></li>
+                    <li><a href="../fi/" lang="fi" hreflang="fi"><span class="lang-code"><span class="lang-letters">FI</span><span aria-hidden="true"> · 🇫🇮</span></span>Suomi</a></li>
+                    <li><a href="../sk/" lang="sk" hreflang="sk"><span class="lang-code"><span class="lang-letters">SK</span><span aria-hidden="true"> · 🇸🇰</span></span>Slovenčina</a></li>
+                    <li><a href="../hr/" lang="hr" hreflang="hr"><span class="lang-code"><span class="lang-letters">HR</span><span aria-hidden="true"> · 🇭🇷</span></span>Hrvatski</a></li>
+                    <li><a href="../lt/" lang="lt" hreflang="lt"><span class="lang-code"><span class="lang-letters">LT</span><span aria-hidden="true"> · 🇱🇹</span></span>Lietuvių</a></li>
+                    <li><a href="../sl/" lang="sl" hreflang="sl"><span class="lang-code"><span class="lang-letters">SL</span><span aria-hidden="true"> · 🇸🇮</span></span>Slovenščina</a></li>
+                    <li><a href="../lv/" lang="lv" hreflang="lv"><span class="lang-code"><span class="lang-letters">LV</span><span aria-hidden="true"> · 🇱🇻</span></span>Latviešu</a></li>
+                    <li><a href="../et/" lang="et" hreflang="et"><span class="lang-code"><span class="lang-letters">ET</span><span aria-hidden="true"> · 🇪🇪</span></span>Eesti</a></li>
+                    <li><a href="../ga/" lang="ga" hreflang="ga"><span class="lang-code"><span class="lang-letters">GA</span><span aria-hidden="true"> · 🇮🇪</span></span>Gaeilge</a></li>
+                    <li><a href="../mt/" lang="mt" hreflang="mt"><span class="lang-code"><span class="lang-letters">MT</span><span aria-hidden="true"> · 🇲🇹</span></span>Malti</a></li>
                 </ul>
-            </div>
+            </details>
         </div>
-    </div>
+    </nav>
 
     <main class="resume">
 
-        <header class="resume-header">
+        <header class="resume-header mt-header">
             <div class="header-text">
-            <div class="name-row">
-                <h1 class="resume-name">Mustafa Tufan</h1>
-                <div class="social d-print-none">
-                    <a href="https://www.linkedin.com/in/mustafatufan" aria-label="LinkedIn"><i class="fab fa-linkedin fa-fw h4 text-dark"></i></a>
-                    <a href="https://github.com/mustafatufan" aria-label="GitHub"><i class="fab fa-github fa-fw h4 text-dark"></i></a>
-                    <a href="https://x.com/_mustafatufan/all" aria-label="X"><i class="fab fa-x-twitter fa-fw h4 text-dark"></i></a>
-                    <a href="https://gitlab.com/mustafatufan" aria-label="GitLab"><i class="fab fa-gitlab fa-fw h4 text-dark"></i></a>
-                    <a href="https://hub.docker.com/u/mustafatufan" aria-label="Docker Hub"><i class="fab fa-docker fa-fw h4 text-dark"></i></a>
-                    <a href="https://www.hackerrank.com/mustafatufan" aria-label="HackerRank"><i class="fab fa-hackerrank fa-fw h4 text-dark"></i></a>
-                    <a href="https://medium.com/@mustafatufan" aria-label="Medium"><i class="fab fa-medium fa-fw h4 text-dark"></i></a>
-                    <span class="social-handle font-monospace">/mustafatufan</span>
+                <div class="mt-nameblock">
+                    <h1 class="resume-name mt-name">Mustafa Tufan</h1>
+                    <p class="headline mt-title"><span class="title-part">Senior mjukvaruutvecklare |</span> <span class="title-part">Backend- och fullstackutvecklare</span><br><span class="title-part">Java, Kotlin, Spring Boot, Python, SQL |</span> <span class="title-part">AI-stödd utveckling</span></p>
                 </div>
+                <div class="contact-rows">
+                <ul class="contact mt-contact">
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.62" y="1" width="12.76" height="22" rx="2.64"/><path d="M10.24 19.48H13.76"/></svg><a href="tel:+4916095750531">+49 160 95750531</a></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.08" width="22" height="15.84" rx="1.76" stroke-linejoin="round"/><path d="M2.1 5.84L12 12L21.9 5.84" stroke-linejoin="round"/></svg><a href="mailto:kontakt@mustafatufan.de">kontakt@mustafatufan.de</a></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23L6.27 13.728A7.48 7.48 0 1 1 17.73 13.728Z" stroke-linejoin="round"/><circle cx="12" cy="8.92" r="2.64"/></svg><span>47057 Duisburg, Tyskland</span></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><ellipse cx="12" cy="12" rx="4.4" ry="11"/><path d="M1 12H23"/></svg><a href="https://mustafatufan.de/sv/">mustafatufan.de/sv</a></li>
+                </ul>
+                <ul class="contact mt-contact contact-print">
+                    <li><a href="https://www.linkedin.com/in/mustafatufan">linkedin.com/in/mustafatufan</a></li>
+                    <li><a href="https://github.com/mustafatufan">github.com/mustafatufan</a></li>
+                </ul>
+                </div>
+                <p class="social no-print">
+                    <a href="https://www.linkedin.com/in/mustafatufan">LinkedIn</a>
+                    <a href="https://github.com/mustafatufan">GitHub</a>
+                    <a href="https://www.hackerrank.com/mustafatufan">HackerRank</a>
+                    <a href="https://medium.com/@mustafatufan">Medium</a>
+                    <span class="social-handle">/mustafatufan</span>
+                </p>
+                <p class="status"><b>Arbetstillstånd i Tyskland:</b> Chancenkarte (möjlighetskort), ingen visumsponsring krävs</p>
+                <p class="status"><b>Tillgänglighet:</b> omgående, på plats, hybrid eller på distans</p>
             </div>
-            <p class="headline">Senior mjukvaruutvecklare | Backend- och fullstackutvecklare | Java, Kotlin, Spring Boot, Python</p>
-            <ul class="contact">
-                <li><i class="fas fa-home fa-fw" aria-hidden="true"></i>47057 Duisburg, Tyskland</li>
-                <li><i class="fas fa-phone fa-fw" aria-hidden="true"></i><a href="tel:+4916095750531">+49 160 95750531</a></li>
-                <li><i class="fas fa-envelope fa-fw" aria-hidden="true"></i><a href="mailto:kontakt@mustafatufan.de">kontakt@mustafatufan.de</a></li>
-            </ul>
-            <ul class="contact d-none d-print-flex">
-                <li><a href="https://www.linkedin.com/in/mustafatufan">linkedin.com/in/mustafatufan</a></li>
-                <li><a href="https://github.com/mustafatufan">github.com/mustafatufan</a></li>
-                <li><a href="https://mustafatufan.de/sv/">mustafatufan.de/sv</a></li>
-            </ul>
-            <p class="status"><b>Arbetstillstånd i Tyskland:</b> Chancenkarte (möjlighetskort), ingen visumsponsring krävs</p>
-            <p class="status"><b>Tillgänglighet:</b> omgående, på plats, hybrid eller på distans</p>
-            </div>
-            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo-print d-none d-print-block">
+            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo mt-photo" width="190" height="190">
         </header>
 
-        <section class="summary-row">
-            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo d-print-none">
-            <div class="summary-text">
-                <h2>Profil</h2>
-                <p class="text-justify">
-                    Senior mjukvaruutvecklare med över 10 års erfarenhet som backendutvecklare i Java och Kotlin och fullstackutvecklare inom fintech, bank, försäkring och kryptovaluta, samt en masterexamen i finans. Kärnstack: Java, Kotlin, Python, Spring Boot och SQL. Levererade regulatoriska pensions- och dataskyddsprojekt på Allianz, arbetade som både mjukvaruutvecklare och ensam dataanalytiker på en start-up för kryptoinvesteringar och förvaltade ett handelssystem kopplat till börsen Borsa Istanbul. Bygger och driver egna projekt i produktion, bland annat SoloChance.org med över 5 miljoner anrop i månaden och 40 000 unika användare. Använder AI-stödd utveckling (Claude Code, GitHub Copilot, Gemini, ChatGPT) dagligen och verifierar alltid resultaten mot officiell dokumentation.
-                </p>
-            </div>
+        <section>
+            <h2 class="mt-heading">Profil</h2>
+            <p>
+                Senior mjukvaruutvecklare med över 10 års erfarenhet som backendutvecklare i Java och Kotlin och fullstackutvecklare inom fintech, bank, försäkring och kryptovaluta, samt en masterexamen i finans. Kärnstack: Java, Kotlin, Python, Spring Boot och SQL. Levererade regulatoriska pensions- och dataskyddsprojekt på Allianz, arbetade som både mjukvaruutvecklare och ensam dataanalytiker på en start-up för kryptoinvesteringar och förvaltade ett handelssystem kopplat till börsen Borsa Istanbul. Bygger och driver egna projekt i produktion, bland annat SoloChance.org med över 5 miljoner anrop i månaden och 40 000 unika användare. Använder AI-stödd utveckling (Claude Code, GitHub Copilot, Gemini, ChatGPT) dagligen och verifierar alltid resultaten mot officiell dokumentation.
+            </p>
         </section>
 
         <section>
-            <h2>Kompetenser</h2>
+            <h2 class="mt-heading">Kompetenser</h2>
             <ul class="skills">
                 <li><b>Programspråk:</b> Java, Kotlin, Python, SQL, PL/SQL, TypeScript, JavaScript, Dart, C/C++</li>
                 <li><b>Backend:</b> Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, Microservices, WebSocket, Multithreading</li>
@@ -229,248 +222,239 @@
         </section>
 
         <section>
-            <h2>Arbetslivserfarenhet <small class="text-muted d-print-none">(10+ år)</small></h2>
+            <h2 class="mt-heading">Arbetslivserfarenhet <span class="no-print">(10+ år)</span></h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Senior mjukvaruutvecklare</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">02/2023 - 08/2026 <span class="entry-duration">(3 år 6 månader)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Senior mjukvaruutvecklare</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">02/2023 - 08/2026 <span class="entry-duration mt-entry-duration">(3 år 6 månader)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.allianz.com" class="fw-bold">Allianz</a>, <span class="text-muted">Izmir, Turkiet</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.allianz.com">Allianz</a>, <span>Izmir, Turkiet</span></p>
+                <ul>
                     <li>Utvecklade och förvaltade backendtjänster för privata pensions- och försäkringsprodukter med Java, Spring Boot, JPA, Hibernate och PL/SQL i ett Scrum-team.</li>
                     <li>Levererade Test Data Management (TDM), ett stort dataskyddsprojekt som krävs enligt KVKK (Turkiets motsvarighet till GDPR): maskerade och anonymiserade all produktionsdata på alla testservrar, i samordning med företagets alla avdelningar.</li>
                     <li>Levererade Temlik, ett regulatoriskt affärsflöde som låter privata pensionskunder använda sitt pensionssparande som säkerhet på kreditmarknaden.</li>
                     <li>Levererade Kısmen Ödeme (delutbetalning), ett regulatoriskt affärsflöde som låter privata pensionskunder ta ut en del av sitt sparande.</li>
                     <li>Centraliserade tjänsterna för kommunikationssamtycke, som var utspridda över flera projekt.</li>
                 </ul>
-                <p class="entry-tech"><b>Domän och teknikstack:</b> Försäkring, Pension, Dataskydd, Java, Spring Boot, JPA, Hibernate, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence</p>
+                <p class="entry-tech mt-entry-tech"><b>Domän och teknikstack:</b> Försäkring, Pension, Dataskydd, Java, Spring Boot, JPA, Hibernate, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Mjukvaruutvecklare &amp; dataanalytiker</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">09/2019 - 12/2022 <span class="entry-duration">(3 år 4 månader)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Mjukvaruutvecklare &amp; dataanalytiker</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">09/2019 - 12/2022 <span class="entry-duration mt-entry-duration">(3 år 4 månader)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.changeinvest.com/" class="fw-bold">Change</a>, <span class="text-muted">Tallinn, Estland</span></p>
-                <ul class="text-justify">
-                    <li>Levererade backend (Kotlin, Spring Boot-mikrotjänster) och frontend (Flutter) för många kritiska och mest använda funktioner i en app för kryptoinvesteringar, såsom portfölj- och prisaviseringar, portfölj- och avkastningsgrafer och nyhetssektionen.</li>
+                <p class="entry-org mt-entry-org"><a href="https://www.changeinvest.com/">Change</a>, <span>Tallinn, Estland</span></p>
+                <ul>
+                    <li>Levererade backend (Kotlin, Spring Boot-mikrotjänster) och frontend (Flutter) för många kritiska och flitigt använda funktioner i en app för kryptoinvesteringar, såsom portfölj- och prisaviseringar, portfölj- och avkastningsgrafer och nyhetssektionen.</li>
                     <li>Integrerade EveryPays kreditkortsbetalningar, Contis krypto-Visa-debetkort samt spårning med Customer.io och Mixpanel.</li>
                     <li>Arbetade som företagets enda dataanalytiker vid sidan av utvecklarrollen: fick full kännedom om produktens databas, levererade automatiserade rapporter samt visualiserade och presenterade resultat för produktteamen och ledningsgruppen.</li>
                     <li>Byggde frågor och rapporter för bedrägeridetektering som avslöjade flera femsiffriga bedrägerier och ett sexsiffrigt.</li>
                 </ul>
-                <p class="entry-tech"><b>Domän och teknikstack:</b> Fintech, Kryptovaluta, Kotlin, Dart, TypeScript, Python, Spring Boot, Gradle, Flutter, RESTful API, Microservices, BLoC, PostgreSQL, Redshift, TDD, Code Review, Scrum, Agile, Git, Docker, Sentry, Customer.io API, Mixpanel API, Metabase, Airflow</p>
-                <p class="entry-note d-print-none">
-                    Gjorde <a href="https://www.youtube.com/watch?v=4i90WbdHafo">en videoproduktion</a> åt företaget, inklusive filmning och redigering, under de första dagarna av covid-19.
+                <p class="entry-tech mt-entry-tech"><b>Domän och teknikstack:</b> Fintech, Kryptovaluta, Kotlin, Dart, TypeScript, Python, Spring Boot, Gradle, Flutter, RESTful API, Microservices, BLoC, PostgreSQL, Redshift, TDD, Code Review, Scrum, Agile, Git, Docker, Sentry, Customer.io API, Mixpanel API, Metabase, Airflow</p>
+                <p class="entry-note no-print">
+                    Gjorde <a class="mt-link" href="https://www.youtube.com/watch?v=4i90WbdHafo">en videoproduktion</a> åt företaget, inklusive filmning och redigering, i början av covid-19-pandemin.
                 </p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Mjukvaruutvecklare</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">05/2019 - 08/2019 <span class="entry-duration">(4 månader)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Mjukvaruutvecklare</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">05/2019 - 08/2019 <span class="entry-duration mt-entry-duration">(4 månader)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://avalah.ee" class="fw-bold">Avatud Lahendused</a>, <span class="text-muted">Tartu, Estland</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://avalah.ee">Avatud Lahendused</a>, <span>Tartu, Estland</span></p>
+                <ul>
                     <li>Utvecklade skräddarsydda Odoo ERP-moduler i Python och JavaScript för estniska bygg- och tillverkningsföretag.</li>
                 </ul>
-                <p class="entry-tech"><b>Domän och teknikstack:</b> ERP, Python, JavaScript, Odoo, PostgreSQL, Kanban, Git, Docker, Sentry</p>
+                <p class="entry-tech mt-entry-tech"><b>Domän och teknikstack:</b> ERP, Python, JavaScript, Odoo, PostgreSQL, Kanban, Git, Docker, Sentry</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Mjukvaruutvecklare</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">07/2018 - 04/2019 <span class="entry-duration">(10 månader)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Mjukvaruutvecklare</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">07/2018 - 04/2019 <span class="entry-duration mt-entry-duration">(10 månader)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.allianz.com" class="fw-bold">Allianz</a>, <span class="text-muted">Izmir, Turkiet</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.allianz.com">Allianz</a>, <span>Izmir, Turkiet</span></p>
+                <ul>
                     <li>Utvecklade som ensam utvecklare Allianz Messenger Client, ett beroende som andra projekt använder för att skicka sms och e-post.</li>
                     <li>Refaktorerade legacyprojekt som medlem i ett Scrum-team.</li>
                 </ul>
-                <p class="entry-tech"><b>Domän och teknikstack:</b> Försäkring, Java, Spring Boot, JPA, Hibernate, EJB, Oracle ADF, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence, Oracle WebLogic</p>
+                <p class="entry-tech mt-entry-tech"><b>Domän och teknikstack:</b> Försäkring, Java, Spring Boot, JPA, Hibernate, EJB, Oracle ADF, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence, Oracle WebLogic</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Mjukvaruutvecklare</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">03/2016 - 06/2018 <span class="entry-duration">(2 år 4 månader)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Mjukvaruutvecklare</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">03/2016 - 06/2018 <span class="entry-duration mt-entry-duration">(2 år 4 månader)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.infina.com.tr/index_en.html" class="fw-bold">Infina</a>, <span class="text-muted">Istanbul, Turkiet</span></p>
-                <ul class="text-justify">
-                    <li>Förvaltade <a href="https://www.infina.com.tr/infleks-trade-en.html">Infleks Trade</a>, ett handelssystem som skickar order i realtid till börsen Borsa Istanbul.</li>
-                    <li>Utvecklade redovisnings- och kundmodulerna i <a href="https://www.infina.com.tr/infleks-operasyon-en.html">Infleks Operation</a> och <a href="https://www.infina.com.tr/infleks-varlik-en.html">Infleks Wealth Management</a> som teamets enda utvecklare av dessa moduler, och förvaltade modulerna för fonder och derivatinstrument.</li>
+                <p class="entry-org mt-entry-org"><a href="https://www.infina.com.tr/index_en.html">Infina</a>, <span>Istanbul, Turkiet</span></p>
+                <ul>
+                    <li>Förvaltade <a class="mt-link" href="https://www.infina.com.tr/infleks-trade-en.html">Infleks Trade</a>, ett handelssystem som skickar order i realtid till börsen Borsa Istanbul.</li>
+                    <li>Utvecklade redovisnings- och kundmodulerna i <a class="mt-link" href="https://www.infina.com.tr/infleks-operasyon-en.html">Infleks Operation</a> och <a class="mt-link" href="https://www.infina.com.tr/infleks-varlik-en.html">Infleks Wealth Management</a> som teamets enda utvecklare av dessa moduler, och förvaltade modulerna för fonder och derivatinstrument.</li>
                 </ul>
-                <p class="entry-tech"><b>Domän och teknikstack:</b> Fintech, Börs, Investment banking, Java, Spring Boot, JSP, JSF, PrimeFaces, JasperReports, Eclipse Rich Client Platform, JUnit, SAX Parser, Apache Maven, Apache Ant, Multithreading, SOAP, Sybase, MSSQL, PL/SQL, Oracle TimesTen, Scrum, Agile, Kanban, Git, CVS, Hudson, Jenkins, CI/CD, Apache Tomcat, WildFly</p>
-                <p class="entry-note d-print-none">
-                    Vann en intern tävling om en ny slogan för företaget, som ersatte den som använts sedan 2004 med <i>Innovation for Finance</i>
+                <p class="entry-tech mt-entry-tech"><b>Domän och teknikstack:</b> Fintech, Börs, Investment banking, Java, Spring Boot, JSP, JSF, PrimeFaces, JasperReports, Eclipse Rich Client Platform, JUnit, SAX Parser, Apache Maven, Apache Ant, Multithreading, SOAP, Sybase, MSSQL, PL/SQL, Oracle TimesTen, Scrum, Agile, Kanban, Git, CVS, Hudson, Jenkins, CI/CD, Apache Tomcat, WildFly</p>
+                <p class="entry-note no-print">
+                    Vann en intern tävling om en ny slogan för företaget: <i>Innovation for Finance</i> ersatte den som använts sedan 2004.
                 </p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Praktik inom mjukvaruutveckling</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2012 - 2015</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Praktik inom mjukvaruutveckling</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2012 - 2015</p>
                 </div>
-                <p class="entry-org"><b>Emeltek</b>, <a href="http://www.netix.com.tr" class="fw-bold">Netix</a>, <a href="https://dreamharvesters.com" class="fw-bold">Dream Harvesters</a></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><b>Emeltek</b>, <a href="http://www.netix.com.tr">Netix</a>, <a href="https://dreamharvesters.com">Dream Harvesters</a></p>
+                <ul>
                     <li>Utvecklade och publicerade Android-appar, mobilspel och utvecklingsverktyg under flera praktikperioder.</li>
                 </ul>
             </article>
         </section>
 
         <section>
-            <h2>Egna projekt</h2>
+            <h2 class="mt-heading">Egna projekt</h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://SoloChance.org">SoloChance.org</a><span class="entry-what">, chansräknare för solo-mining</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2024 - nu <span class="entry-duration">(i produktion)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://SoloChance.org">SoloChance.org</a><span class="entry-what mt-entry-what">, chansräknare för solo-mining</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2024 - nu <span class="entry-duration mt-entry-duration">(i produktion)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Beräknar chanserna vid solo-mining för kryptominers via ett användarvänligt gränssnitt och ett publikt REST API, med över 5 miljoner anrop i månaden och 40 000 unika användare.</li>
-                    <li>Det populäraste verktyget bland hem- och hobbyminers för att räkna ut sina chanser mot nätverkets aktuella hashrate och sina möjliga intäkter, omnämnt i <a href="https://www.youtube.com/results?search_query=%22solochance.org%22">hundratals YouTube-videor</a>.</li>
+                    <li>Det populäraste verktyget bland hem- och hobbyminers för att räkna ut sina chanser mot nätverkets aktuella hashrate och sina möjliga intäkter, omnämnt i <a class="mt-link" href="https://www.youtube.com/results?search_query=%22solochance.org%22">hundratals YouTube-videor</a>.</li>
                 </ul>
-                <p class="entry-tech"><b>Teknikstack:</b> Java 17, Spring Boot, RESTful API, HTML, CSS, JavaScript, Docker, DigitalOcean</p>
+                <p class="entry-tech mt-entry-tech"><b>Teknikstack:</b> Java 17, Spring Boot, RESTful API, HTML, CSS, JavaScript, Docker, DigitalOcean</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://bch.ee">bch.ee Parasite Pool</a> &amp; <a href="https://bitcoincash.ee">bitcoincash.ee Pool</a><span class="entry-what">, miningpooler för Bitcoin Cash</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2026 - nu <span class="entry-duration">(i produktion)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://bch.ee">bch.ee Parasite Pool</a> &amp; <a href="https://bitcoincash.ee">bitcoincash.ee Pool</a><span class="entry-what mt-entry-what">, miningpooler för Bitcoin Cash</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2026 - nu <span class="entry-duration mt-entry-duration">(i produktion)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>bch.ee Parasite Pool belönar den som hittar blocket med en bonus på 1 BCH utöver de proportionella utbetalningarna och stöder all SHA-256-hårdvara, med redovisning av shares över hela rundan.</li>
                     <li>bitcoincash.ee Pool är världens första spelifierade kryptominingpool som har hittat ett block: shares tävlar på en live-topplista (Best 13), de 13 shares med högst svårighetsgrad delar på belöningen och alla utbetalningar görs trustless i blockets egen coinbase-transaktion.</li>
                     <li>Tillsammans har poolerna hittat 17 BCH-block och delat ut mer än 53 BCH (cirka 10 000 EUR i november 2026) till en aktiv community med över 100 användare.</li>
                     <li>Byggda på mining-mjukvara med öppen källkod i C/C++, en stack som lärdes in utan tidigare erfarenhet och snabbt sattes i produktion, med produkt- och affärsbeslut utöver själva tekniken.</li>
                 </ul>
-                <p class="entry-tech"><b>Teknikstack:</b> C/C++, Java 21, Spring Boot, PostgreSQL, Flyway, Docker, Linux, Nginx, DigitalOcean</p>
+                <p class="entry-tech mt-entry-tech"><b>Teknikstack:</b> C/C++, Java 21, Spring Boot, PostgreSQL, Flyway, Docker, Linux, Nginx, DigitalOcean</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://testnetcasino.com">TestnetCasino.com</a><span class="entry-what">, Testnet4-faucet i kasinostil, utan riktiga pengar</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2026 - nu <span class="entry-duration">(i produktion)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://testnetcasino.com">TestnetCasino.com</a><span class="entry-what mt-entry-what">, Testnet4-faucet i kasinostil, utan riktiga pengar</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2026 - nu <span class="entry-duration mt-entry-duration">(i produktion)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Faucet för Testnet4-mynt för Bitcoin och Bitcoin Cash, utformad som ett kasino med sex spelautomater, ett live-roulettebord och två pokerbord med No-Limit Texas Hold'em. Inga riktiga pengar är inblandade och inga insättningar tas emot.</li>
                     <li>Provably fair-spel med publicerade seed-hashar som vem som helst kan verifiera, en huvudbok med dubbel bokföring, inloggning med passkey och wallet, roulette och poker i realtid över WebSocket samt en isolerad uttagstjänst som skyddas av en kill switch.</li>
                 </ul>
-                <p class="entry-tech"><b>Teknikstack:</b> Java 21, Spring Boot, Spring Security, WebSocket, PixiJS, PostgreSQL, Testcontainers, Docker, DigitalOcean, Cloudflare</p>
+                <p class="entry-tech mt-entry-tech"><b>Teknikstack:</b> Java 21, Spring Boot, Spring Security, WebSocket, PixiJS, PostgreSQL, Testcontainers, Docker, DigitalOcean, Cloudflare</p>
             </article>
         </section>
 
         <section>
-            <h2>Utbildning</h2>
+            <h2 class="mt-heading">Utbildning</h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Masterexamen (M.S.) i kapitalmarknader och börs</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2017 - 2019</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Masterexamen (M.S.) i kapitalmarknader och börs</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2017 - 2019</p>
                 </div>
-                <p class="entry-org"><a href="https://www.marmara.edu.tr/en" class="fw-bold">Marmara universitet</a>, <span class="text-muted">Istanbul, Turkiet</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.marmara.edu.tr/en">Marmara universitet</a>, <span>Istanbul, Turkiet</span></p>
+                <ul>
                     <li>Kurser: kapitalmarknadsrätt, finansiell ekonometri, finansmatematik, investeringsanalys och portföljförvaltning, derivatmarknader och riskhantering, finansiella marknader och institutioner samt redovisning och finansiell rapportering.</li>
-                    <li class="small">
-                        <span class="text-muted">Erkännande i Tyskland:</span>
-                        <a href="https://mustafatufan.de/pdf/Anabin_Marmara_University_Master_Capital_Markets_Stock_Exchange.pdf">Anabin-likvärdighet</a> finns.
+                    <li class="entry-extra">
+                        <span class="label">Erkännande i Tyskland:</span>
+                        <a class="mt-link" href="https://mustafatufan.de/pdf/Anabin_Marmara_University_Master_Capital_Markets_Stock_Exchange.pdf">Anabin-likvärdighet</a> finns.
                     </li>
                 </ul>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Kandidatexamen (B.S.) i mjukvaruteknik</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2010 - 2015</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Kandidatexamen (B.S.) i mjukvaruteknik</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2010 - 2015</p>
                 </div>
-                <p class="entry-org"><a href="http://www.firat.edu.tr/en" class="fw-bold">Fırat universitet</a>, <span class="text-muted">Elazig, Turkiet</span></p>
-                <ul class="text-justify">
-                    <li>Kurser: algoritmer och datastrukturer, objektorienterad programmering, databashanteringssystem, operativsystem, mjukvarudesign och arkitektur, webbprogrammering, informationssäkerhet, nätverkssystem, statistik och sannolikhetslära samt artificiell intelligens. Omfattade två obligatoriska praktikperioder och ett utökat arbetsplatsförlagt utbildningsprogram.</li>
-                    <li class="small">
-                        <span class="text-muted">Erkännande i Tyskland:</span>
+                <p class="entry-org mt-entry-org"><a href="http://www.firat.edu.tr/en">Fırat universitet</a>, <span>Elazig, Turkiet</span></p>
+                <ul>
+                    <li>Kurser: algoritmer och datastrukturer, objektorienterad programmering, databashanteringssystem, operativsystem, mjukvarudesign och -arkitektur, webbprogrammering, informationssäkerhet, nätverkssystem, statistik och sannolikhetslära samt artificiell intelligens. Omfattade två obligatoriska praktikperioder och ett utökat arbetsplatsförlagt utbildningsprogram.</li>
+                    <li class="entry-extra">
+                        <span class="label">Erkännande i Tyskland:</span>
                         ZAB-likvärdighet har erhållits och kan uppvisas på begäran.
                     </li>
-                    <li class="small">
-                        <span class="text-muted">Arrangör och deltagare vid</span>
+                    <li class="entry-extra">
+                        <span class="label">Arrangör och deltagare vid</span>
                         Global Game Jam Elazig:
-                        <a href="http://web.archive.org/web/20160424200215/http://archive.globalgamejam.org/sites/2012/ggj-elazig">2012</a>,
-                        <a href="http://web.archive.org/web/20201130083655/http://2013.globalgamejam.org/sites/2013/ggj-elazig">2013</a>,
-                        <a href="https://globalgamejam.org/2014/jam-sites/ggj-elazig">2014</a>
+                        <a class="mt-link" href="http://web.archive.org/web/20160424200215/http://archive.globalgamejam.org/sites/2012/ggj-elazig">2012</a>,
+                        <a class="mt-link" href="http://web.archive.org/web/20201130083655/http://2013.globalgamejam.org/sites/2013/ggj-elazig">2013</a>,
+                        <a class="mt-link" href="https://globalgamejam.org/2014/jam-sites/ggj-elazig">2014</a>
                     </li>
-                    <li class="small">
-                        <span class="text-muted">Akademisk publikation om Android på turkiska:</span>
-                        <a href="https://www.researchgate.net/publication/358738737_Acik_kaynak_mobil_isletim_sistemi_Android_Isletim_Sistemi">FEEB 2011, Açık kaynak mobil işletim sistemi: Android İşletim Sistemi</a>
+                    <li class="entry-extra">
+                        <span class="label">Akademisk publikation om Android på turkiska:</span>
+                        <a class="mt-link" href="https://www.researchgate.net/publication/358738737_Acik_kaynak_mobil_isletim_sistemi_Android_Isletim_Sistemi">FEEB 2011, Açık kaynak mobil işletim sistemi: Android İşletim Sistemi</a>
                     </li>
                 </ul>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Informationsteknik, databasprogrammering</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2006 - 2010</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Informationsteknik, databasprogrammering</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2006 - 2010</p>
                 </div>
-                <p class="entry-org"><b>Gaziemir Anadolu tekniska gymnasium</b>, <span class="text-muted">Izmir, Turkiet</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><b>Gaziemir Anadolu tekniska gymnasium</b>, <span>Izmir, Turkiet</span></p>
+                <ul>
                     <li>Fyraårigt yrkesinriktat tekniskt gymnasieprogram med inriktning på databasprogrammering.</li>
-                    <li class="small">
-                        <span class="text-muted">Plats 215 bland över 10 000 IT-elever i Turkiets nationella antagningsprov till universitet.</span>
+                    <li class="entry-extra">
+                        <span class="label">Plats 215 bland över 10 000 IT-elever i Turkiets nationella antagningsprov till universitet.</span>
                     </li>
                 </ul>
             </article>
         </section>
 
         <section>
-            <h2>Arbetstillstånd och personuppgifter</h2>
-            <ul class="text-justify plain-list">
+            <h2 class="mt-heading">Arbetstillstånd och personuppgifter</h2>
+            <ul class="plain-list">
                 <li>Flyttade till Tyskland i september 2026 med Chancenkarte (möjlighetskort). Ingen visumsponsring krävs för att arbeta.</li>
-                <li>Min tyska är för närvarande på nybörjarnivå; målet är att nå B1 i april 2027 och B2 i oktober 2027.</li>
+                <li>Min tyska är för närvarande på nybörjarnivå; målet är att nå B1 senast i april 2027 och B2 senast i oktober 2027.</li>
                 <li>Mina planer för Tyskland är långsiktiga och bestämda: jag är fast besluten att stanna, arbeta, bidra, integreras, lära mig det tyska sättet att leva och till slut bli medborgare.</li>
                 <li>Födelsedatum: 13 november 1992. Körkort: B (sedan 2012).</li>
-                <li>Intressen: solo-mining av Bitcoin, bilar, astronomi och vetenskap. Mer på <a href="https://mustafatufan.de/sv/beyond.html">mustafatufan.de/sv/beyond.html</a>.</li>
+                <li>Intressen: solo-mining av Bitcoin, bilar, astronomi och vetenskap. Mer på <a class="mt-link" href="https://mustafatufan.de/sv/beyond.html">mustafatufan.de/sv/beyond.html</a>.</li>
             </ul>
         </section>
 
-        <section class="d-print-none">
-            <h2>Referenser</h2>
-            <p class="plain">Lämnas på begäran.</p>
+        <section class="no-print">
+            <h2 class="mt-heading">Referenser</h2>
+            <p>Lämnas på begäran.</p>
         </section>
 
-        <section class="d-print-none">
-            <h2>Nyckelord</h2>
-            <p class="plain text-muted small">10 års erfarenhet, Senior, Javautvecklare, Fullstackutvecklare, Backendutvecklare, Product Engineer, Data Engineer, Dataanalytiker, Forward Deployed Engineer</p>
+        <section class="no-print">
+            <h2 class="mt-heading">Nyckelord</h2>
+            <p class="mt-small">10 års erfarenhet, Senior, Javautvecklare, Fullstackutvecklare, Backendutvecklare, Product Engineer, Data Engineer, Dataanalytiker, Forward Deployed Engineer</p>
         </section>
 
     </main>
 
-    <footer class="footer text-center d-print-none mt-4">
-        <div class="container">
-            <img src="../images/icon_domain.svg" alt="Mustafa Tufan" class="rounded img-fluid m-2" data-bs-toggle="tooltip"
-                 data-bs-html="true" data-bs-placement="right"
-                 title="<i class=&quot;fas fa-code fa-fw&quot;></i><span class=&quot;font-monospace&quot;> med </span><i class=&quot;fas fa-heart fa-fw&quot;></i><span class=&quot;font-monospace&quot;> &amp; </span><i class=&quot;fas fa-coffee fa-fw&quot;></i>"
-                 style="max-height:156px; max-width: 156px">
-            <p class="text-muted">Utskrivbar CV-webbplats &copy; 2019 - 2026 Mustafa Tufan</p>
-            <a class="github-button" href="https://github.com/mustafatufan/mustafatufan.github.io" data-size="large"
-               aria-label="Star mustafatufan/mustafatufan.github.io on GitHub">Ge en stjärna på GitHub</a>
-        </div>
-    </footer>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-<script async defer src="https://buttons.github.io/buttons.js"></script>
-<script src="../js/tooltip.js"></script>
+<footer class="mt-band mt-footer" data-theme="back">
+    <a class="mt-domain" href="./">mustafatufan.de</a>
+    <p>&copy; 2019 - 2026 Mustafa Tufan</p>
+</footer>
+
+<script src="../js/menu.js" defer></script>
 
 </body>
 

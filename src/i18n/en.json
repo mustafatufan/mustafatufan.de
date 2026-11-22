@@ -11,7 +11,7 @@
     "ui_eco": "Please consider the environment before printing.",
     "ui_more_languages": "More languages",
 
-    "headline": "Senior Software Engineer | Backend and Full Stack Developer | Java, Kotlin, Spring Boot, Python",
+    "headline": "Senior Software Engineer | Backend and Full Stack Developer | Java, Kotlin, Spring Boot, Python, SQL | AI-Assisted Development",
     "country_germany": "Germany",
     "country_turkey": "Turkey",
     "country_estonia": "Estonia",
@@ -26,7 +26,7 @@
     "status_avail_text": "immediately, for on-site, hybrid, or remote work",
 
     "h_summary": "Summary",
-    "summary": "Senior Software Engineer with 10+ years of experience as a Java and Kotlin backend developer and full-stack engineer in fintech, banking, insurance, and cryptocurrency, plus a master's degree in finance. Core stack: Java, Kotlin, Python, Spring Boot, and SQL. Delivered regulatory pension and data protection projects at Allianz, worked as both software engineer and sole data analyst at a cryptocurrency investment start-up, and maintained a trading system connected to the Borsa Istanbul stock exchange. Builds and runs personal projects in production, including SoloChance.org with 5M+ monthly requests and 40k unique users. Uses AI-assisted development (Claude Code, GitHub Copilot, Gemini, ChatGPT) daily, always verifying results against official documentation.",
+    "summary": "Senior Software Engineer with 10+ years of experience as a Java and Kotlin backend developer and full stack engineer in fintech, banking, insurance, and cryptocurrency, plus a master's degree in finance. Core stack: Java, Kotlin, Python, Spring Boot, and SQL. Delivered regulatory pension and data protection projects at Allianz, worked as both software engineer and sole data analyst at a cryptocurrency investment start-up, and maintained a trading system connected to the Borsa Istanbul stock exchange. Builds and runs personal projects in production, including SoloChance.org with 5M+ monthly requests and 40k unique users. Uses AI-assisted development (Claude Code, GitHub Copilot, Gemini, ChatGPT) daily, always verifying results against official documentation.",
 
     "h_skills": "Skills",
     "sk_prog_label": "Programming languages:",
@@ -40,7 +40,7 @@
     "sk_domains_label": "Domains:",
     "sk_domains": "Fintech, Banking, Insurance, Capital Markets, Payments, Data Protection, Fraud Detection, Data Analytics",
     "sk_lang_label": "Languages:",
-    "sk_lang": "English (C1), German (A1, in intensive study), Turkish (Native)",
+    "sk_lang": "English (C1), German (A1, intensive course), Turkish (native)",
 
     "dom_insurance": "Insurance",
     "dom_pension": "Pension",
@@ -85,7 +85,7 @@
 
     "j5_b1": "Maintained [[infleks_trade|Infleks Trade]], a trading system that sends real-time trade orders to the Borsa Istanbul stock exchange.",
     "j5_b2": "Developed the accounting and customer modules of [[infleks_operation|Infleks Operation]] and [[infleks_wealth|Infleks Wealth Management]] as the sole developer of these modules in the team, and maintained the fund and derivative instruments modules.",
-    "j5_note": "Won an in-house contest to find a new slogan for the company, and changed the former slogan that had been used since 2004 into <i>Innovation for Finance</i>",
+    "j5_note": "Won an in-house contest to find a new slogan for the company: <i>Innovation for Finance</i> replaced the slogan that had been in use since 2004.",
 
     "j6_b1": "Developed and published Android apps, mobile games, and development tools during multiple internships.",
 
@@ -144,14 +144,14 @@
     "b_h_workplace": "What I Expect from My Next Workplace",
     "b_workplace": "I am looking for a stable work environment where I can fully commit and focus on delivering great work. My plan is clear: dedicate myself to my role during the day, and invest my evenings in learning German intensively. I want to grow within the company, earn trust through results, and build a long-term career in Germany. It would genuinely be ideal for me to go through this entire journey, from day one until I become eligible for citizenship (a minimum of five years from now), with a single company.",
     "b_h_work": "How I Work",
-    "b_work": "I practise stoicism, both in my personal and professional life. When things go wrong, I do everything I can to make it right. But when something is truly out of my control, I shift my focus to where I can actually make a difference. I can't say I'm a morning person or a night owl, and I have no strong preference for remote or onsite. What I can say is that I want to be wherever I am most needed and most impactful.",
+    "b_work": "I practise stoicism, both in my personal and professional life. When things go wrong, I do everything I can to make it right. But when something is truly out of my control, I shift my focus to where I can actually make a difference. I can't say I'm a morning person or a night owl, and I have no strong preference for remote or on-site. What I can say is that I want to be wherever I am most needed and most impactful.",
     "b_h_hobbies": "My Top Three Hobbies",
     "b_h1": "1. Bitcoin Solo Mining",
     "b_p1": "I have been solo mining Bitcoin as a hobby since the early days of the space, making me one of the earliest enthusiasts in this niche. I built and maintain [[solochance|SoloChance.org]], one of the first reference and calculation websites dedicated to solo mining. I also run multiple open-source mining devices at home. It is a fascinating hobby where fun, engineering, maths, and pure luck all intersect. I'd happily chat about it if you're curious to learn more.",
     "b_h2": "2. Cars",
     "b_p2": "Getting my first car made me realise how much car design has lost its character compared to the cars I grew up around as a kid. That sparked a deep interest in neo-classics, the cars built roughly between 1990 and 2018. I spend a lot of time researching these models, and one of the things I'm most excited about in Germany is finally getting my dream BMW or Audi. A lap on the Nürburgring is still on my bucket list. On top of all that, I'm a huge Gran Turismo 7 fan and regular player.",
     "b_h3": "3. Astronomy and Science",
-    "b_p3": "If I had the right circumstances growing up, I would most likely have become a scientist. The curiosity never left. I own a telescope with an astronomy camera mounted on it, and I have observed and photographed the Moon, Mars, Jupiter, and Saturn myself. If I had to pick one book to guide humanity, it would probably be Carl Sagan's <i>Cosmos</i>. I carry a great deal of fire in my belly when it comes to understanding how things work. I don't want to believe. I want to know.",
+    "b_p3": "If I'd had the right circumstances growing up, I would most likely have become a scientist. The curiosity never left. I own a telescope with an astronomy camera mounted on it, and I have observed and photographed the Moon, Mars, Jupiter, and Saturn myself. If I had to pick one book to guide humanity, it would probably be Carl Sagan's <i>Cosmos</i>. I carry a great deal of fire in my belly when it comes to understanding how things work. I don't want to believe. I want to know.",
     "b_h_germany": "My Connection with Germany",
     "b_germany1": "Germany was part of my family's story long before it became part of mine. My father grew up in Arnsberg, where his parents had settled more than 20 years earlier. When he was 16, they decided to move back to Turkey without ever obtaining German citizenship, and as a minor he had no choice but to go with them. He never got the chance to return due to visa barriers. I grew up listening to stories from my father, aunt, and uncle about how beautiful their life in Germany was and how much they wished they could have stayed, returned, or even visited.",
     "b_germany2": "Moving to Germany is not just a career decision for me. It is something my family has been connected to for generations, a story that was left unfinished. It's one I want to continue."

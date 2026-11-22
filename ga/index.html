@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ga" style="--print-font-size:8.5pt">
+<html lang="ga" style="--print-font-size:7.9pt">
 
 <head>
 
@@ -44,7 +44,10 @@
     <meta property="og:title" content="Mustafa Tufan - Innealtóir Sinsearach Bogearraí">
     <meta property="og:description" content="Innealtóir Sinsearach Bogearraí le breis is 10 mbliana de thaithí i dteicneolaíocht airgeadais, i mbaincéireacht agus in árachas. Java, Kotlin, Python, Spring Boot.">
     <meta property="og:url" content="https://mustafatufan.de/ga/">
-    <meta property="og:image" content="https://mustafatufan.de/images/me.jpeg">
+    <meta property="og:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="mustafatufan.de in white on navy">
     <meta property="og:site_name" content="Mustafa Tufan">
     <meta property="og:locale" content="ga_IE">
 
@@ -53,14 +56,14 @@
     <meta name="twitter:site" content="@_mustafatufan">
     <meta name="twitter:title" content="Mustafa Tufan - Innealtóir Sinsearach Bogearraí">
     <meta name="twitter:description" content="Innealtóir Sinsearach Bogearraí le breis is 10 mbliana de thaithí i dteicneolaíocht airgeadais, i mbaincéireacht agus in árachas. Java, Kotlin, Python, Spring Boot.">
-    <meta name="twitter:image" content="https://mustafatufan.de/images/me.jpeg">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/fontawesome.css" rel="stylesheet">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/brands.css" rel="stylesheet">
-    <link href="../assets/fontawesome-free-6.7.2-web/css/solid.css" rel="stylesheet">
+    <meta name="twitter:image" content="https://mustafatufan.de/og-mustafatufan-de.png">
+    <link rel="preload" href="../fonts/Poppins-Regular-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/Poppins-Medium-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="icon" type="image/png" href="../images/icon.png"/>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
     <title>Mustafa Tufan - Innealtóir Sinsearach Bogearraí | CV</title>
 
     <!-- Structured Data -->
@@ -120,100 +123,90 @@
 </head>
 
 <body>
-<div class="container content-width">
+<div class="page">
 
-    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 py-2 mb-4 border-bottom d-print-none">
-        <div class="d-flex align-items-center gap-2 flex-wrap">
-            <a class="btn btn-sm btn-primary border border-dark" href="../pdf/Mustafa_Tufan_CV_GA.pdf">
-                <i class="fas fa-file-pdf fa-fw"></i> Íoslódáil PDF
-            </a>
-            <a class="btn btn-sm btn-outline-secondary border border-dark" href="beyond.html">
-                <i class="fas fa-user fa-fw"></i> Níos mó ná CV
-            </a>
-            <small class="text-success d-none d-lg-inline ms-1">
-                <i class="fas fa-tree fa-fw"></i> Smaoinigh ar an timpeallacht sula ndéanann tú priontáil, le do thoil.
-            </small>
+    <nav class="mt-toolbar">
+        <div class="mt-toolbar-group">
+            <a class="mt-btn mt-btn-primary" href="../pdf/Mustafa_Tufan_CV_GA.pdf"><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1V15.08M6.28 9.36L12 15.08L17.72 9.36" stroke-linejoin="round"/><path d="M1 16.84V23H23V16.84" stroke-linejoin="round"/></svg>Íoslódáil PDF</a>
+            <a class="mt-btn" href="beyond.html">Níos mó ná CV</a>
+            <span class="mt-note eco-note">Smaoinigh ar an timpeallacht sula ndéanann tú priontáil, le do thoil.</span>
         </div>
-        <div class="d-flex gap-1 ms-auto">
-            <a href="../" class="btn btn-sm btn-outline-secondary border border-dark" style="width:70px" lang="de" hreflang="de">🇩🇪 DE</a>
-            <a href="../en/" class="btn btn-sm btn-outline-secondary border border-dark" style="width:70px" lang="en" hreflang="en">🇬🇧 EN</a>
-            <div class="dropdown">
-                <button class="btn btn-sm btn-dark dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Tuilleadh teangacha">🇮🇪 GA</button>
-                <ul class="dropdown-menu dropdown-menu-end lang-menu">
-                    <li><a class="dropdown-item" href="../es/" lang="es" hreflang="es">🇪🇸 Español</a></li>
-                    <li><a class="dropdown-item" href="../fr/" lang="fr" hreflang="fr">🇫🇷 Français</a></li>
-                    <li><a class="dropdown-item" href="../pt/" lang="pt" hreflang="pt">🇵🇹 Português</a></li>
-                    <li><a class="dropdown-item" href="../tr/" lang="tr" hreflang="tr">🇹🇷 Türkçe</a></li>
-                    <li><a class="dropdown-item" href="../it/" lang="it" hreflang="it">🇮🇹 Italiano</a></li>
-                    <li><a class="dropdown-item" href="../pl/" lang="pl" hreflang="pl">🇵🇱 Polski</a></li>
-                    <li><a class="dropdown-item" href="../nl/" lang="nl" hreflang="nl">🇳🇱 Nederlands</a></li>
-                    <li><a class="dropdown-item" href="../ro/" lang="ro" hreflang="ro">🇷🇴 Română</a></li>
-                    <li><a class="dropdown-item" href="../el/" lang="el" hreflang="el">🇬🇷 Ελληνικά</a></li>
-                    <li><a class="dropdown-item" href="../hu/" lang="hu" hreflang="hu">🇭🇺 Magyar</a></li>
-                    <li><a class="dropdown-item" href="../cs/" lang="cs" hreflang="cs">🇨🇿 Čeština</a></li>
-                    <li><a class="dropdown-item" href="../sv/" lang="sv" hreflang="sv">🇸🇪 Svenska</a></li>
-                    <li><a class="dropdown-item" href="../bg/" lang="bg" hreflang="bg">🇧🇬 Български</a></li>
-                    <li><a class="dropdown-item" href="../da/" lang="da" hreflang="da">🇩🇰 Dansk</a></li>
-                    <li><a class="dropdown-item" href="../fi/" lang="fi" hreflang="fi">🇫🇮 Suomi</a></li>
-                    <li><a class="dropdown-item" href="../sk/" lang="sk" hreflang="sk">🇸🇰 Slovenčina</a></li>
-                    <li><a class="dropdown-item" href="../hr/" lang="hr" hreflang="hr">🇭🇷 Hrvatski</a></li>
-                    <li><a class="dropdown-item" href="../lt/" lang="lt" hreflang="lt">🇱🇹 Lietuvių</a></li>
-                    <li><a class="dropdown-item" href="../sl/" lang="sl" hreflang="sl">🇸🇮 Slovenščina</a></li>
-                    <li><a class="dropdown-item" href="../lv/" lang="lv" hreflang="lv">🇱🇻 Latviešu</a></li>
-                    <li><a class="dropdown-item" href="../et/" lang="et" hreflang="et">🇪🇪 Eesti</a></li>
-                    <li><a class="dropdown-item active" aria-current="page" href="./" lang="ga" hreflang="ga">🇮🇪 Gaeilge</a></li>
-                    <li><a class="dropdown-item" href="../mt/" lang="mt" hreflang="mt">🇲🇹 Malti</a></li>
+        <div class="mt-toolbar-group lang-switch">
+            <a class="mt-btn" href="../" lang="de" hreflang="de" title="Deutsch"><span>DE<span aria-hidden="true"> · 🇩🇪</span></span></a>
+            <a class="mt-btn" href="../en/" lang="en" hreflang="en" title="English"><span>EN<span aria-hidden="true"> · 🇬🇧</span></span></a>
+            <a class="mt-btn" href="./" lang="ga" hreflang="ga" title="Gaeilge" aria-current="true"><span>GA<span aria-hidden="true"> · 🇮🇪</span></span></a>
+            <details class="lang-more">
+                <summary class="mt-btn" aria-label="Tuilleadh teangacha">+22</summary>
+                <ul class="lang-menu">
+                    <li><a href="../es/" lang="es" hreflang="es"><span class="lang-code"><span class="lang-letters">ES</span><span aria-hidden="true"> · 🇪🇸</span></span>Español</a></li>
+                    <li><a href="../fr/" lang="fr" hreflang="fr"><span class="lang-code"><span class="lang-letters">FR</span><span aria-hidden="true"> · 🇫🇷</span></span>Français</a></li>
+                    <li><a href="../pt/" lang="pt" hreflang="pt"><span class="lang-code"><span class="lang-letters">PT</span><span aria-hidden="true"> · 🇵🇹</span></span>Português</a></li>
+                    <li><a href="../tr/" lang="tr" hreflang="tr"><span class="lang-code"><span class="lang-letters">TR</span><span aria-hidden="true"> · 🇹🇷</span></span>Türkçe</a></li>
+                    <li><a href="../it/" lang="it" hreflang="it"><span class="lang-code"><span class="lang-letters">IT</span><span aria-hidden="true"> · 🇮🇹</span></span>Italiano</a></li>
+                    <li><a href="../pl/" lang="pl" hreflang="pl"><span class="lang-code"><span class="lang-letters">PL</span><span aria-hidden="true"> · 🇵🇱</span></span>Polski</a></li>
+                    <li><a href="../nl/" lang="nl" hreflang="nl"><span class="lang-code"><span class="lang-letters">NL</span><span aria-hidden="true"> · 🇳🇱</span></span>Nederlands</a></li>
+                    <li><a href="../ro/" lang="ro" hreflang="ro"><span class="lang-code"><span class="lang-letters">RO</span><span aria-hidden="true"> · 🇷🇴</span></span>Română</a></li>
+                    <li><a href="../el/" lang="el" hreflang="el"><span class="lang-code"><span class="lang-letters">EL</span><span aria-hidden="true"> · 🇬🇷</span></span>Ελληνικά</a></li>
+                    <li><a href="../hu/" lang="hu" hreflang="hu"><span class="lang-code"><span class="lang-letters">HU</span><span aria-hidden="true"> · 🇭🇺</span></span>Magyar</a></li>
+                    <li><a href="../cs/" lang="cs" hreflang="cs"><span class="lang-code"><span class="lang-letters">CS</span><span aria-hidden="true"> · 🇨🇿</span></span>Čeština</a></li>
+                    <li><a href="../sv/" lang="sv" hreflang="sv"><span class="lang-code"><span class="lang-letters">SV</span><span aria-hidden="true"> · 🇸🇪</span></span>Svenska</a></li>
+                    <li><a href="../bg/" lang="bg" hreflang="bg"><span class="lang-code"><span class="lang-letters">BG</span><span aria-hidden="true"> · 🇧🇬</span></span>Български</a></li>
+                    <li><a href="../da/" lang="da" hreflang="da"><span class="lang-code"><span class="lang-letters">DA</span><span aria-hidden="true"> · 🇩🇰</span></span>Dansk</a></li>
+                    <li><a href="../fi/" lang="fi" hreflang="fi"><span class="lang-code"><span class="lang-letters">FI</span><span aria-hidden="true"> · 🇫🇮</span></span>Suomi</a></li>
+                    <li><a href="../sk/" lang="sk" hreflang="sk"><span class="lang-code"><span class="lang-letters">SK</span><span aria-hidden="true"> · 🇸🇰</span></span>Slovenčina</a></li>
+                    <li><a href="../hr/" lang="hr" hreflang="hr"><span class="lang-code"><span class="lang-letters">HR</span><span aria-hidden="true"> · 🇭🇷</span></span>Hrvatski</a></li>
+                    <li><a href="../lt/" lang="lt" hreflang="lt"><span class="lang-code"><span class="lang-letters">LT</span><span aria-hidden="true"> · 🇱🇹</span></span>Lietuvių</a></li>
+                    <li><a href="../sl/" lang="sl" hreflang="sl"><span class="lang-code"><span class="lang-letters">SL</span><span aria-hidden="true"> · 🇸🇮</span></span>Slovenščina</a></li>
+                    <li><a href="../lv/" lang="lv" hreflang="lv"><span class="lang-code"><span class="lang-letters">LV</span><span aria-hidden="true"> · 🇱🇻</span></span>Latviešu</a></li>
+                    <li><a href="../et/" lang="et" hreflang="et"><span class="lang-code"><span class="lang-letters">ET</span><span aria-hidden="true"> · 🇪🇪</span></span>Eesti</a></li>
+                    <li><a href="../mt/" lang="mt" hreflang="mt"><span class="lang-code"><span class="lang-letters">MT</span><span aria-hidden="true"> · 🇲🇹</span></span>Malti</a></li>
                 </ul>
-            </div>
+            </details>
         </div>
-    </div>
+    </nav>
 
     <main class="resume">
 
-        <header class="resume-header">
+        <header class="resume-header mt-header">
             <div class="header-text">
-            <div class="name-row">
-                <h1 class="resume-name">Mustafa Tufan</h1>
-                <div class="social d-print-none">
-                    <a href="https://www.linkedin.com/in/mustafatufan" aria-label="LinkedIn"><i class="fab fa-linkedin fa-fw h4 text-dark"></i></a>
-                    <a href="https://github.com/mustafatufan" aria-label="GitHub"><i class="fab fa-github fa-fw h4 text-dark"></i></a>
-                    <a href="https://x.com/_mustafatufan/all" aria-label="X"><i class="fab fa-x-twitter fa-fw h4 text-dark"></i></a>
-                    <a href="https://gitlab.com/mustafatufan" aria-label="GitLab"><i class="fab fa-gitlab fa-fw h4 text-dark"></i></a>
-                    <a href="https://hub.docker.com/u/mustafatufan" aria-label="Docker Hub"><i class="fab fa-docker fa-fw h4 text-dark"></i></a>
-                    <a href="https://www.hackerrank.com/mustafatufan" aria-label="HackerRank"><i class="fab fa-hackerrank fa-fw h4 text-dark"></i></a>
-                    <a href="https://medium.com/@mustafatufan" aria-label="Medium"><i class="fab fa-medium fa-fw h4 text-dark"></i></a>
-                    <span class="social-handle font-monospace">/mustafatufan</span>
+                <div class="mt-nameblock">
+                    <h1 class="resume-name mt-name">Mustafa Tufan</h1>
+                    <p class="headline mt-title"><span class="title-part">Innealtóir Sinsearach Bogearraí |</span> <span class="title-part">Forbróir Backend agus Full Stack</span><br><span class="title-part">Java, Kotlin, Spring Boot, Python, SQL |</span> <span class="title-part">Forbairt le Cúnamh IS</span></p>
                 </div>
+                <div class="contact-rows">
+                <ul class="contact mt-contact">
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.62" y="1" width="12.76" height="22" rx="2.64"/><path d="M10.24 19.48H13.76"/></svg><a href="tel:+4916095750531">+49 160 95750531</a></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.08" width="22" height="15.84" rx="1.76" stroke-linejoin="round"/><path d="M2.1 5.84L12 12L21.9 5.84" stroke-linejoin="round"/></svg><a href="mailto:kontakt@mustafatufan.de">kontakt@mustafatufan.de</a></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23L6.27 13.728A7.48 7.48 0 1 1 17.73 13.728Z" stroke-linejoin="round"/><circle cx="12" cy="8.92" r="2.64"/></svg><span>47057 Duisburg, an Ghearmáin</span></li>
+                    <li><svg class="mt-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><ellipse cx="12" cy="12" rx="4.4" ry="11"/><path d="M1 12H23"/></svg><a href="https://mustafatufan.de/ga/">mustafatufan.de/ga</a></li>
+                </ul>
+                <ul class="contact mt-contact contact-print">
+                    <li><a href="https://www.linkedin.com/in/mustafatufan">linkedin.com/in/mustafatufan</a></li>
+                    <li><a href="https://github.com/mustafatufan">github.com/mustafatufan</a></li>
+                </ul>
+                </div>
+                <p class="social no-print">
+                    <a href="https://www.linkedin.com/in/mustafatufan">LinkedIn</a>
+                    <a href="https://github.com/mustafatufan">GitHub</a>
+                    <a href="https://www.hackerrank.com/mustafatufan">HackerRank</a>
+                    <a href="https://medium.com/@mustafatufan">Medium</a>
+                    <span class="social-handle">/mustafatufan</span>
+                </p>
+                <p class="status"><b>Cead oibre sa Ghearmáin:</b> Chancenkarte (Cárta Deiseanna), níl gá le hurraíocht víosa</p>
+                <p class="status"><b>Infhaighteacht:</b> láithreach, d'obair ar an láthair, hibrideach nó cianda</p>
             </div>
-            <p class="headline">Innealtóir Sinsearach Bogearraí | Forbróir Backend agus Full Stack | Java, Kotlin, Spring Boot, Python</p>
-            <ul class="contact">
-                <li><i class="fas fa-home fa-fw" aria-hidden="true"></i>47057 Duisburg, an Ghearmáin</li>
-                <li><i class="fas fa-phone fa-fw" aria-hidden="true"></i><a href="tel:+4916095750531">+49 160 95750531</a></li>
-                <li><i class="fas fa-envelope fa-fw" aria-hidden="true"></i><a href="mailto:kontakt@mustafatufan.de">kontakt@mustafatufan.de</a></li>
-            </ul>
-            <ul class="contact d-none d-print-flex">
-                <li><a href="https://www.linkedin.com/in/mustafatufan">linkedin.com/in/mustafatufan</a></li>
-                <li><a href="https://github.com/mustafatufan">github.com/mustafatufan</a></li>
-                <li><a href="https://mustafatufan.de/ga/">mustafatufan.de/ga</a></li>
-            </ul>
-            <p class="status"><b>Cead oibre sa Ghearmáin:</b> Chancenkarte (Cárta Deiseanna), níl gá le hurraíocht víosa</p>
-            <p class="status"><b>Infhaighteacht:</b> láithreach, d'obair ar an láthair, hibrideach nó cianda</p>
-            </div>
-            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo-print d-none d-print-block">
+            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo mt-photo" width="190" height="190">
         </header>
 
-        <section class="summary-row">
-            <img src="../images/me.jpeg" alt="Mustafa Tufan" class="photo d-print-none">
-            <div class="summary-text">
-                <h2>Achoimre</h2>
-                <p class="text-justify">
-                    Innealtóir Sinsearach Bogearraí le breis is 10 mbliana de thaithí mar fhorbróir backend Java agus Kotlin agus mar innealtóir full stack i dteicneolaíocht airgeadais, i mbaincéireacht, in árachas agus i gcriptea-airgeadra, mar aon le céim mháistreachta san airgeadas. Príomhtheicneolaíochtaí: Java, Kotlin, Python, Spring Boot agus SQL. Chuir mé tionscadail rialála pinsin agus cosanta sonraí i gcrích ag Allianz, d'oibrigh mé mar innealtóir bogearraí agus mar an t-aon anailísí sonraí amháin i ngnólacht nuathionscanta infheistíochta criptea-airgeadra, agus chothabháil mé córas trádála atá ceangailte le stocmhalartán Borsa Istanbul. Forbraím agus reáchtálaim tionscadail phearsanta atá beo, ina measc SoloChance.org a bhfuil breis is 5 mhilliún iarratas in aghaidh na míosa agus 40,000 úsáideoir uathúil aige. Bainim úsáid as forbairt le cúnamh intleachta saorga (Claude Code, GitHub Copilot, Gemini, ChatGPT) gach lá, agus fíoraím na torthaí i gcónaí sa doiciméadacht oifigiúil.
-                </p>
-            </div>
+        <section>
+            <h2 class="mt-heading">Achoimre</h2>
+            <p>
+                Innealtóir Sinsearach Bogearraí le breis is 10 mbliana de thaithí mar fhorbróir backend Java agus Kotlin agus mar innealtóir full stack i dteicneolaíocht airgeadais, i mbaincéireacht, in árachas agus i gcriptea-airgeadra, mar aon le céim mháistreachta san airgeadas. Príomhtheicneolaíochtaí: Java, Kotlin, Python, Spring Boot agus SQL. Chuir mé tionscadail rialála pinsin agus cosanta sonraí i gcrích ag Allianz, d'oibrigh mé mar innealtóir bogearraí agus mar an t-aon anailísí sonraí amháin i ngnólacht nuathionscanta infheistíochta criptea-airgeadra, agus chothabháil mé córas trádála atá ceangailte le stocmhalartán Borsa Istanbul. Forbraím agus reáchtálaim tionscadail phearsanta atá beo, ina measc SoloChance.org a bhfuil breis is 5 mhilliún iarratas in aghaidh na míosa agus 40,000 úsáideoir uathúil aige. Bainim úsáid as forbairt le cúnamh intleachta saorga (Claude Code, GitHub Copilot, Gemini, ChatGPT) gach lá, agus fíoraím na torthaí i gcónaí sa doiciméadacht oifigiúil.
+            </p>
         </section>
 
         <section>
-            <h2>Scileanna</h2>
+            <h2 class="mt-heading">Scileanna</h2>
             <ul class="skills">
                 <li><b>Teangacha ríomhchlárúcháin:</b> Java, Kotlin, Python, SQL, PL/SQL, TypeScript, JavaScript, Dart, C/C++</li>
                 <li><b>Backend:</b> Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, Microservices, WebSocket, Multithreading</li>
@@ -229,248 +222,239 @@
         </section>
 
         <section>
-            <h2>Taithí oibre <small class="text-muted d-print-none">(10+ mbliana)</small></h2>
+            <h2 class="mt-heading">Taithí oibre <span class="no-print">(10+ mbliana)</span></h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Innealtóir Sinsearach Bogearraí</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">02/2023 - 08/2026 <span class="entry-duration">(3 bliana 6 mhí)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Innealtóir Sinsearach Bogearraí</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">02/2023 - 08/2026 <span class="entry-duration mt-entry-duration">(3 bliana 6 mhí)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.allianz.com" class="fw-bold">Allianz</a>, <span class="text-muted">Izmir, an Tuirc</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.allianz.com">Allianz</a>, <span>Izmir, an Tuirc</span></p>
+                <ul>
                     <li>D'fhorbair agus chothabháil mé seirbhísí backend do tháirgí pinsin phríobháidigh agus árachais le Java, Spring Boot, JPA, Hibernate agus PL/SQL i bhfoireann Scrum.</li>
                     <li>Chuir mé Test Data Management (TDM) i gcrích, tionscadal mór cosanta sonraí a éilíonn KVKK (leagan na Tuirce de GDPR): rinneadh na sonraí táirgeachta go léir a mhascadh agus a anaithnidiú ar na freastalaithe tástála go léir, i gcomhar le gach roinn sa chuideachta.</li>
                     <li>Chuir mé Temlik i gcrích, próiseas gnó rialála a ligeann do chliaint phinsin phríobháidigh a gcoigilteas pinsin a úsáid mar chomhthaobhacht sna margaí creidmheasa.</li>
                     <li>Chuir mé Kısmen Ödeme (íocaíocht pháirteach) i gcrích, próiseas gnó rialála a ligeann do chliaint phinsin phríobháidigh cuid dá gcistí a aistarraingt.</li>
                     <li>Rinne mé lárú ar na seirbhísí toilithe cumarsáide a bhí scaipthe ar fud roinnt tionscadal.</li>
                 </ul>
-                <p class="entry-tech"><b>Réimse agus teicneolaíochtaí:</b> Árachas, Pinsin, Cosaint sonraí, Java, Spring Boot, JPA, Hibernate, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence</p>
+                <p class="entry-tech mt-entry-tech"><b>Réimse agus teicneolaíochtaí:</b> Árachas, Pinsin, Cosaint sonraí, Java, Spring Boot, JPA, Hibernate, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Innealtóir Bogearraí &amp; Anailísí Sonraí</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">09/2019 - 12/2022 <span class="entry-duration">(3 bliana 4 mhí)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Innealtóir Bogearraí &amp; Anailísí Sonraí</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">09/2019 - 12/2022 <span class="entry-duration mt-entry-duration">(3 bliana 4 mhí)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.changeinvest.com/" class="fw-bold">Change</a>, <span class="text-muted">Taillinn, an Eastóin</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.changeinvest.com/">Change</a>, <span>Taillinn, an Eastóin</span></p>
+                <ul>
                     <li>Rinne mé obair backend (Kotlin, micrisheirbhísí Spring Boot) agus frontend (Flutter) ar go leor de na gnéithe criticiúla is mó a úsáidtear in aip infheistíochta criptea-airgeadra, amhail fógraí punainne agus praghsanna, graif phunainne agus feidhmíochta, agus an rannóg nuachta.</li>
                     <li>Chomhtháthaigh mé íocaíochtaí cárta creidmheasa EveryPay, cárta dochair Visa criptea de chuid Contis, agus rianú Customer.io agus Mixpanel.</li>
                     <li>D'oibrigh mé mar an t-aon anailísí sonraí amháin sa chuideachta in éineacht leis an ról innealtóireachta: chuir mé eolas iomlán ar bhunachar sonraí an táirge, sholáthair mé tuarascálacha uathoibrithe, agus rinne mé torthaí a léirshamhlú agus a chur i láthair na bhfoirne táirge agus na mbainisteoirí sinsearacha.</li>
                     <li>Chruthaigh mé fiosruithe agus tuarascálacha um brath calaoise a nocht roinnt cásanna calaoise cúig fhigiúr agus cás amháin sé fhigiúr.</li>
                 </ul>
-                <p class="entry-tech"><b>Réimse agus teicneolaíochtaí:</b> Teicneolaíocht airgeadais, Criptea-airgeadra, Kotlin, Dart, TypeScript, Python, Spring Boot, Gradle, Flutter, RESTful API, Microservices, BLoC, PostgreSQL, Redshift, TDD, Code Review, Scrum, Agile, Git, Docker, Sentry, Customer.io API, Mixpanel API, Metabase, Airflow</p>
-                <p class="entry-note d-print-none">
-                    Rinne mé <a href="https://www.youtube.com/watch?v=4i90WbdHafo">léiriú físe</a> don chuideachta, an scannánú agus an eagarthóireacht san áireamh, i laethanta tosaigh COVID-19.
+                <p class="entry-tech mt-entry-tech"><b>Réimse agus teicneolaíochtaí:</b> Teicneolaíocht airgeadais, Criptea-airgeadra, Kotlin, Dart, TypeScript, Python, Spring Boot, Gradle, Flutter, RESTful API, Microservices, BLoC, PostgreSQL, Redshift, TDD, Code Review, Scrum, Agile, Git, Docker, Sentry, Customer.io API, Mixpanel API, Metabase, Airflow</p>
+                <p class="entry-note no-print">
+                    Rinne mé <a class="mt-link" href="https://www.youtube.com/watch?v=4i90WbdHafo">léiriú físe</a> don chuideachta, an scannánú agus an eagarthóireacht san áireamh, i dtús phaindéim COVID-19.
                 </p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Innealtóir Bogearraí</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">05/2019 - 08/2019 <span class="entry-duration">(4 mhí)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Innealtóir Bogearraí</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">05/2019 - 08/2019 <span class="entry-duration mt-entry-duration">(4 mhí)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://avalah.ee" class="fw-bold">Avatud Lahendused</a>, <span class="text-muted">Tartu, an Eastóin</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://avalah.ee">Avatud Lahendused</a>, <span>Tartu, an Eastóin</span></p>
+                <ul>
                     <li>D'fhorbair mé modúil shaincheaptha Odoo ERP in Python agus JavaScript do chuideachtaí tógála agus déantúsaíochta san Eastóin.</li>
                 </ul>
-                <p class="entry-tech"><b>Réimse agus teicneolaíochtaí:</b> ERP, Python, JavaScript, Odoo, PostgreSQL, Kanban, Git, Docker, Sentry</p>
+                <p class="entry-tech mt-entry-tech"><b>Réimse agus teicneolaíochtaí:</b> ERP, Python, JavaScript, Odoo, PostgreSQL, Kanban, Git, Docker, Sentry</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Innealtóir Bogearraí</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">07/2018 - 04/2019 <span class="entry-duration">(10 mí)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Innealtóir Bogearraí</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">07/2018 - 04/2019 <span class="entry-duration mt-entry-duration">(10 mí)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.allianz.com" class="fw-bold">Allianz</a>, <span class="text-muted">Izmir, an Tuirc</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.allianz.com">Allianz</a>, <span>Izmir, an Tuirc</span></p>
+                <ul>
                     <li>D'fhorbair mé Allianz Messenger Client i m'aonar, spleáchas a úsáideann tionscadail eile chun SMS agus ríomhphost a sheoladh.</li>
                     <li>Rinne mé athfhachtóiriú ar thionscadail oidhreachta (legacy) mar bhall d'fhoireann Scrum.</li>
                 </ul>
-                <p class="entry-tech"><b>Réimse agus teicneolaíochtaí:</b> Árachas, Java, Spring Boot, JPA, Hibernate, EJB, Oracle ADF, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence, Oracle WebLogic</p>
+                <p class="entry-tech mt-entry-tech"><b>Réimse agus teicneolaíochtaí:</b> Árachas, Java, Spring Boot, JPA, Hibernate, EJB, Oracle ADF, JUnit, Apache Maven, RESTful API, PL/SQL, Scrum, Agile, Git, Bamboo, CI/CD, Nexus, Jira, Confluence, Oracle WebLogic</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Innealtóir Bogearraí</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">03/2016 - 06/2018 <span class="entry-duration">(2 bhliain 4 mhí)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Innealtóir Bogearraí</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">03/2016 - 06/2018 <span class="entry-duration mt-entry-duration">(2 bhliain 4 mhí)</span></p>
                 </div>
-                <p class="entry-org"><a href="https://www.infina.com.tr/index_en.html" class="fw-bold">Infina</a>, <span class="text-muted">Iostanbúl, an Tuirc</span></p>
-                <ul class="text-justify">
-                    <li>Chothabháil mé <a href="https://www.infina.com.tr/infleks-trade-en.html">Infleks Trade</a>, córas trádála a sheolann orduithe trádála fíor-ama chuig stocmhalartán Borsa Istanbul.</li>
-                    <li>D'fhorbair mé modúil chuntasaíochta agus chustaiméirí <a href="https://www.infina.com.tr/infleks-operasyon-en.html">Infleks Operation</a> agus <a href="https://www.infina.com.tr/infleks-varlik-en.html">Infleks Wealth Management</a> mar an t-aon fhorbróir amháin ar na modúil sin san fhoireann, agus chothabháil mé na modúil cistí agus ionstraimí díorthacha.</li>
+                <p class="entry-org mt-entry-org"><a href="https://www.infina.com.tr/index_en.html">Infina</a>, <span>Iostanbúl, an Tuirc</span></p>
+                <ul>
+                    <li>Chothabháil mé <a class="mt-link" href="https://www.infina.com.tr/infleks-trade-en.html">Infleks Trade</a>, córas trádála a sheolann orduithe trádála fíor-ama chuig stocmhalartán Borsa Istanbul.</li>
+                    <li>D'fhorbair mé modúil chuntasaíochta agus chustaiméirí <a class="mt-link" href="https://www.infina.com.tr/infleks-operasyon-en.html">Infleks Operation</a> agus <a class="mt-link" href="https://www.infina.com.tr/infleks-varlik-en.html">Infleks Wealth Management</a> mar an t-aon fhorbróir amháin ar na modúil sin san fhoireann, agus chothabháil mé na modúil cistí agus ionstraimí díorthacha.</li>
                 </ul>
-                <p class="entry-tech"><b>Réimse agus teicneolaíochtaí:</b> Teicneolaíocht airgeadais, Stocmhargadh, Baincéireacht infheistíochta, Java, Spring Boot, JSP, JSF, PrimeFaces, JasperReports, Eclipse Rich Client Platform, JUnit, SAX Parser, Apache Maven, Apache Ant, Multithreading, SOAP, Sybase, MSSQL, PL/SQL, Oracle TimesTen, Scrum, Agile, Kanban, Git, CVS, Hudson, Jenkins, CI/CD, Apache Tomcat, WildFly</p>
-                <p class="entry-note d-print-none">
-                    Bhuaigh mé comórtas inmheánach chun mana nua a aimsiú don chuideachta; cuireadh <i>Innovation for Finance</i> in ionad an mhana a bhí in úsáid ó 2004
+                <p class="entry-tech mt-entry-tech"><b>Réimse agus teicneolaíochtaí:</b> Teicneolaíocht airgeadais, Stocmhargadh, Baincéireacht infheistíochta, Java, Spring Boot, JSP, JSF, PrimeFaces, JasperReports, Eclipse Rich Client Platform, JUnit, SAX Parser, Apache Maven, Apache Ant, Multithreading, SOAP, Sybase, MSSQL, PL/SQL, Oracle TimesTen, Scrum, Agile, Kanban, Git, CVS, Hudson, Jenkins, CI/CD, Apache Tomcat, WildFly</p>
+                <p class="entry-note no-print">
+                    Bhuaigh mé comórtas inmheánach chun mana nua a aimsiú don chuideachta; cuireadh <i>Innovation for Finance</i> in ionad an mhana a bhí in úsáid ó 2004.
                 </p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Intéirneachtaí in innealtóireacht bogearraí</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2012 - 2015</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Intéirneachtaí in innealtóireacht bogearraí</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2012 - 2015</p>
                 </div>
-                <p class="entry-org"><b>Emeltek</b>, <a href="http://www.netix.com.tr" class="fw-bold">Netix</a>, <a href="https://dreamharvesters.com" class="fw-bold">Dream Harvesters</a></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><b>Emeltek</b>, <a href="http://www.netix.com.tr">Netix</a>, <a href="https://dreamharvesters.com">Dream Harvesters</a></p>
+                <ul>
                     <li>D'fhorbair agus d'fhoilsigh mé aipeanna Android, cluichí móibíleacha agus uirlisí forbartha le linn roinnt intéirneachtaí.</li>
                 </ul>
             </article>
         </section>
 
         <section>
-            <h2>Tionscadail phearsanta</h2>
+            <h2 class="mt-heading">Tionscadail phearsanta</h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://SoloChance.org">SoloChance.org</a><span class="entry-what">, áireamhán seansanna don mhianadóireacht aonair</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2024 - inniu <span class="entry-duration">(beo)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://SoloChance.org">SoloChance.org</a><span class="entry-what mt-entry-what">, áireamhán seansanna don mhianadóireacht aonair</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2024 - inniu <span class="entry-duration mt-entry-duration">(beo)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Ríomhann sé seansanna na mianadóireachta aonair do mhianadóirí criptea-airgeadra trí chomhéadan atá éasca le húsáid agus trí REST API poiblí, le breis is 5 mhilliún iarratas in aghaidh na míosa agus 40,000 úsáideoir uathúil.</li>
-                    <li>An uirlis is mó a bhfuil tóir uirthi i measc mianadóirí baile agus caitheamh aimsire chun a seansanna i gcoinne hashrate reatha an líonra agus a dtuilleamh féideartha a ríomh; luaitear í i <a href="https://www.youtube.com/results?search_query=%22solochance.org%22">na céadta físeán YouTube</a>.</li>
+                    <li>An uirlis is mó a bhfuil tóir uirthi i measc mianadóirí baile agus caitheamh aimsire chun a seansanna i gcoinne hashrate reatha an líonra agus a dtuilleamh féideartha a ríomh; luaitear í i <a class="mt-link" href="https://www.youtube.com/results?search_query=%22solochance.org%22">na céadta físeán YouTube</a>.</li>
                 </ul>
-                <p class="entry-tech"><b>Teicneolaíochtaí:</b> Java 17, Spring Boot, RESTful API, HTML, CSS, JavaScript, Docker, DigitalOcean</p>
+                <p class="entry-tech mt-entry-tech"><b>Teicneolaíochtaí:</b> Java 17, Spring Boot, RESTful API, HTML, CSS, JavaScript, Docker, DigitalOcean</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://bch.ee">bch.ee Parasite Pool</a> &amp; <a href="https://bitcoincash.ee">bitcoincash.ee Pool</a><span class="entry-what">, linnte mianadóireachta Bitcoin Cash</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2026 - inniu <span class="entry-duration">(beo)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://bch.ee">bch.ee Parasite Pool</a> &amp; <a href="https://bitcoincash.ee">bitcoincash.ee Pool</a><span class="entry-what mt-entry-what">, linnte mianadóireachta Bitcoin Cash</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2026 - inniu <span class="entry-duration mt-entry-duration">(beo)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Tugann bch.ee Parasite Pool bónas 1 BCH don té a aimsíonn an bloc, sa bhreis ar na híocaíochtaí comhréireacha, agus tacaíonn sé le haon chrua-earraí SHA-256, le cuntasaíocht scaireanna (shares) don bhabhta iomlán.</li>
                     <li>Is é bitcoincash.ee Pool an chéad linn mianadóireachta criptea chluichithe ar domhan a d'aimsigh bloc: bíonn na scaireanna in iomaíocht ar chlár ceannairí beo Best 13, roinneann na 13 scair is airde deacracht an luach saothair, agus déantar na híocaíochtaí go léir gan gá le hiontaoibh (trustless) in idirbheart coinbase an bhloic féin.</li>
                     <li>Le chéile, tá 17 mbloc BCH aimsithe ag na linnte agus breis is 53 BCH (thart ar 10,000 EUR i mí na Samhna 2026) dáilte acu ar phobal gníomhach ina bhfuil breis is 100 úsáideoir.</li>
                     <li>Tógtha ar bhogearraí mianadóireachta foinse oscailte in C/C++: d'fhoghlaim mé an stac seo gan aon taithí roimh ré agus chuir mé beo go tapa é, agus ghlac mé cinntí táirge agus gnó chomh maith leis an innealtóireacht.</li>
                 </ul>
-                <p class="entry-tech"><b>Teicneolaíochtaí:</b> C/C++, Java 21, Spring Boot, PostgreSQL, Flyway, Docker, Linux, Nginx, DigitalOcean</p>
+                <p class="entry-tech mt-entry-tech"><b>Teicneolaíochtaí:</b> C/C++, Java 21, Spring Boot, PostgreSQL, Flyway, Docker, Linux, Nginx, DigitalOcean</p>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title"><a href="https://testnetcasino.com">TestnetCasino.com</a><span class="entry-what">, faucet Testnet4 ar nós casino, gan airgead fíor</span></h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2026 - inniu <span class="entry-duration">(beo)</span></p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title"><a href="https://testnetcasino.com">TestnetCasino.com</a><span class="entry-what mt-entry-what">, faucet Testnet4 ar nós casino, gan airgead fíor</span></h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2026 - inniu <span class="entry-duration mt-entry-duration">(beo)</span></p>
                 </div>
-                <ul class="text-justify">
+                <ul>
                     <li>Faucet do bhoinn Testnet4 Bitcoin agus Bitcoin Cash, curtha i láthair mar chasino le sé mheaisín sliotán, bord rúiléide beo agus dhá bhord pócair No-Limit Texas Hold'em. Níl aon airgead fíor i gceist agus ní ghlactar le taiscí.</li>
                     <li>Cluichí provably fair le haiseanna seed foilsithe ar féidir le duine ar bith iad a fhíorú, mórleabhar iontrála dúbailte, síniú isteach le passkey agus le sparán, rúiléid agus pócar fíor-ama thar WebSocket, agus seirbhís aistarraingthe aonraithe atá cosanta ag kill switch.</li>
                 </ul>
-                <p class="entry-tech"><b>Teicneolaíochtaí:</b> Java 21, Spring Boot, Spring Security, WebSocket, PixiJS, PostgreSQL, Testcontainers, Docker, DigitalOcean, Cloudflare</p>
+                <p class="entry-tech mt-entry-tech"><b>Teicneolaíochtaí:</b> Java 21, Spring Boot, Spring Security, WebSocket, PixiJS, PostgreSQL, Testcontainers, Docker, DigitalOcean, Cloudflare</p>
             </article>
         </section>
 
         <section>
-            <h2>Oideachas</h2>
+            <h2 class="mt-heading">Oideachas</h2>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Céim Mháistreachta (M.S.) i Margaí Caipitil agus Stocmhalartán</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2017 - 2019</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Céim Mháistreachta (M.S.) i Margaí Caipitil agus Stocmhalartán</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2017 - 2019</p>
                 </div>
-                <p class="entry-org"><a href="https://www.marmara.edu.tr/en" class="fw-bold">Ollscoil Marmara</a>, <span class="text-muted">Iostanbúl, an Tuirc</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="https://www.marmara.edu.tr/en">Ollscoil Marmara</a>, <span>Iostanbúl, an Tuirc</span></p>
+                <ul>
                     <li>Ábhair: dlí an mhargaidh caipitil, eacnaiméadracht airgeadais, matamaitic airgeadais, anailís infheistíochta agus bainistíocht punainne, margaí díorthach agus bainistíocht riosca, margaí agus institiúidí airgeadais, agus cuntasaíocht agus tuairisciú airgeadais.</li>
-                    <li class="small">
-                        <span class="text-muted">Aitheantas sa Ghearmáin:</span>
-                        tá <a href="https://mustafatufan.de/pdf/Anabin_Marmara_University_Master_Capital_Markets_Stock_Exchange.pdf">coibhéis Anabin</a> ar fáil.
+                    <li class="entry-extra">
+                        <span class="label">Aitheantas sa Ghearmáin:</span>
+                        tá <a class="mt-link" href="https://mustafatufan.de/pdf/Anabin_Marmara_University_Master_Capital_Markets_Stock_Exchange.pdf">coibhéis Anabin</a> ar fáil.
                     </li>
                 </ul>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Céim Bhaitsiléara (B.S.) in Innealtóireacht Bogearraí</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2010 - 2015</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Céim Bhaitsiléara (B.S.) in Innealtóireacht Bogearraí</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2010 - 2015</p>
                 </div>
-                <p class="entry-org"><a href="http://www.firat.edu.tr/en" class="fw-bold">Ollscoil Fırat</a>, <span class="text-muted">Elazig, an Tuirc</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><a href="http://www.firat.edu.tr/en">Ollscoil Fırat</a>, <span>Elazig, an Tuirc</span></p>
+                <ul>
                     <li>Ábhair: algartaim agus struchtúir sonraí, ríomhchlárú atá dírithe ar oibiachtaí, córais bhainistíochta bunachar sonraí, córais oibriúcháin, dearadh agus ailtireacht bogearraí, ríomhchlárú gréasáin, slándáil faisnéise, córais líonra, staitisticí agus dóchúlacht, agus intleacht shaorga. Bhí dhá intéirneacht fhoirmiúla agus clár leathnaithe oiliúna san ionad oibre san áireamh.</li>
-                    <li class="small">
-                        <span class="text-muted">Aitheantas sa Ghearmáin:</span>
+                    <li class="entry-extra">
+                        <span class="label">Aitheantas sa Ghearmáin:</span>
                         tá coibhéis ZAB faighte agus is féidir í a chur ar fáil ach í a iarraidh.
                     </li>
-                    <li class="small">
-                        <span class="text-muted">Eagraí agus rannpháirtí ag</span>
+                    <li class="entry-extra">
+                        <span class="label">Eagraí agus rannpháirtí ag</span>
                         Global Game Jam Elazig:
-                        <a href="http://web.archive.org/web/20160424200215/http://archive.globalgamejam.org/sites/2012/ggj-elazig">2012</a>,
-                        <a href="http://web.archive.org/web/20201130083655/http://2013.globalgamejam.org/sites/2013/ggj-elazig">2013</a>,
-                        <a href="https://globalgamejam.org/2014/jam-sites/ggj-elazig">2014</a>
+                        <a class="mt-link" href="http://web.archive.org/web/20160424200215/http://archive.globalgamejam.org/sites/2012/ggj-elazig">2012</a>,
+                        <a class="mt-link" href="http://web.archive.org/web/20201130083655/http://2013.globalgamejam.org/sites/2013/ggj-elazig">2013</a>,
+                        <a class="mt-link" href="https://globalgamejam.org/2014/jam-sites/ggj-elazig">2014</a>
                     </li>
-                    <li class="small">
-                        <span class="text-muted">Foilseachán acadúil faoi Android i dTuircis:</span>
-                        <a href="https://www.researchgate.net/publication/358738737_Acik_kaynak_mobil_isletim_sistemi_Android_Isletim_Sistemi">FEEB 2011, Açık kaynak mobil işletim sistemi: Android İşletim Sistemi</a>
+                    <li class="entry-extra">
+                        <span class="label">Foilseachán acadúil faoi Android i dTuircis:</span>
+                        <a class="mt-link" href="https://www.researchgate.net/publication/358738737_Acik_kaynak_mobil_isletim_sistemi_Android_Isletim_Sistemi">FEEB 2011, Açık kaynak mobil işletim sistemi: Android İşletim Sistemi</a>
                     </li>
                 </ul>
             </article>
 
-            <article class="entry">
-                <div class="entry-head">
-                    <h3 class="entry-title">Teicneolaíocht Faisnéise, Ríomhchlárú Bunachar Sonraí</h3>
-                    <div class="entry-leader" aria-hidden="true"></div>
-                    <p class="entry-date">2006 - 2010</p>
+            <article class="entry mt-entry">
+                <div class="entry-head mt-entry-head">
+                    <h3 class="entry-title mt-entry-title">Teicneolaíocht Faisnéise, Ríomhchlárú Bunachar Sonraí</h3>
+                    <span class="entry-leader mt-leader" aria-hidden="true"></span>
+                    <p class="entry-date mt-entry-date">2006 - 2010</p>
                 </div>
-                <p class="entry-org"><b>Ardscoil Theicniúil Anadolu Gaziemir</b>, <span class="text-muted">Izmir, an Tuirc</span></p>
-                <ul class="text-justify">
+                <p class="entry-org mt-entry-org"><b>Ardscoil Theicniúil Anadolu Gaziemir</b>, <span>Izmir, an Tuirc</span></p>
+                <ul>
                     <li>Clár ceithre bliana de ghairmoideachas teicniúil ardscoile, le speisialtóireacht i ríomhchlárú bunachar sonraí.</li>
-                    <li class="small">
-                        <span class="text-muted">An 215ú háit i measc breis is 10,000 dalta TF i scrúdú iontrála náisiúnta ollscoile na Tuirce.</span>
+                    <li class="entry-extra">
+                        <span class="label">An 215ú háit i measc breis is 10,000 dalta TF i scrúdú iontrála náisiúnta ollscoile na Tuirce.</span>
                     </li>
                 </ul>
             </article>
         </section>
 
         <section>
-            <h2>Cead oibre agus sonraí pearsanta</h2>
-            <ul class="text-justify plain-list">
+            <h2 class="mt-heading">Cead oibre agus sonraí pearsanta</h2>
+            <ul class="plain-list">
                 <li>Bhog mé go dtí an Ghearmáin i mí Mheán Fómhair 2026 ar an Chancenkarte (Cárta Deiseanna). Níl gá le hurraíocht víosa chun oibriú.</li>
                 <li>Tá mo chuid Gearmáinise ar leibhéal tosaitheora faoi láthair; is é mo sprioc B1 a bhaint amach faoi Aibreán 2027 agus B2 faoi Dheireadh Fómhair 2027.</li>
                 <li>Tá mo phleananna don Ghearmáin fadtéarmach agus daingean: tá rún daingean agam fanacht, oibriú, cur leis an tsochaí, imeascadh, eolas a chur ar shlí bheatha na nGearmánach agus, ar deireadh, a bheith i mo shaoránach.</li>
                 <li>Dáta breithe: 13 Samhain 1992. Ceadúnas tiomána: B (ó 2012).</li>
-                <li>Spéiseanna: mianadóireacht aonair Bitcoin, gluaisteáin, réalteolaíocht agus eolaíocht. Tuilleadh ag <a href="https://mustafatufan.de/ga/beyond.html">mustafatufan.de/ga/beyond.html</a>.</li>
+                <li>Spéiseanna: mianadóireacht aonair Bitcoin, gluaisteáin, réalteolaíocht agus eolaíocht. Tuilleadh ag <a class="mt-link" href="https://mustafatufan.de/ga/beyond.html">mustafatufan.de/ga/beyond.html</a>.</li>
             </ul>
         </section>
 
-        <section class="d-print-none">
-            <h2>Teistiméireachtaí</h2>
-            <p class="plain">Ar fáil ach iad a iarraidh.</p>
+        <section class="no-print">
+            <h2 class="mt-heading">Teistiméireachtaí</h2>
+            <p>Ar fáil ach iad a iarraidh.</p>
         </section>
 
-        <section class="d-print-none">
-            <h2>Eochairfhocail</h2>
-            <p class="plain text-muted small">10 mbliana de thaithí, Sinsearach, Forbróir Java, Forbróir Full Stack, Innealtóir Backend, Product Engineer, Data Engineer, Anailísí Sonraí, Forward Deployed Engineer</p>
+        <section class="no-print">
+            <h2 class="mt-heading">Eochairfhocail</h2>
+            <p class="mt-small">10 mbliana de thaithí, Sinsearach, Forbróir Java, Forbróir Full Stack, Innealtóir Backend, Product Engineer, Data Engineer, Anailísí Sonraí, Forward Deployed Engineer</p>
         </section>
 
     </main>
 
-    <footer class="footer text-center d-print-none mt-4">
-        <div class="container">
-            <img src="../images/icon_domain.svg" alt="Mustafa Tufan" class="rounded img-fluid m-2" data-bs-toggle="tooltip"
-                 data-bs-html="true" data-bs-placement="right"
-                 title="<i class=&quot;fas fa-code fa-fw&quot;></i><span class=&quot;font-monospace&quot;> le </span><i class=&quot;fas fa-heart fa-fw&quot;></i><span class=&quot;font-monospace&quot;> &amp; </span><i class=&quot;fas fa-coffee fa-fw&quot;></i>"
-                 style="max-height:156px; max-width: 156px">
-            <p class="text-muted">Suíomh gréasáin CV inphriontáilte &copy; 2019 - 2026 Mustafa Tufan</p>
-            <a class="github-button" href="https://github.com/mustafatufan/mustafatufan.github.io" data-size="large"
-               aria-label="Star mustafatufan/mustafatufan.github.io on GitHub">Tabhair réalta ar GitHub</a>
-        </div>
-    </footer>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-<script async defer src="https://buttons.github.io/buttons.js"></script>
-<script src="../js/tooltip.js"></script>
+<footer class="mt-band mt-footer" data-theme="back">
+    <a class="mt-domain" href="./">mustafatufan.de</a>
+    <p>&copy; 2019 - 2026 Mustafa Tufan</p>
+</footer>
+
+<script src="../js/menu.js" defer></script>
 
 </body>
 
