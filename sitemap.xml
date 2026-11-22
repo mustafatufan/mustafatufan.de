@@ -126,6 +126,11 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://mustafatufan.de/lb/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://mustafatufan.de/beyond.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
@@ -247,6 +252,11 @@
     </url>
     <url>
         <loc>https://mustafatufan.de/mt/beyond.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://mustafatufan.de/lb/beyond.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>

@@ -619,7 +619,7 @@ cite {
 	z-index: 10;
 	top: calc(100% + var(--space-1));
 	right: 0;
-	width: 23rem;
+	width: 26rem;
 	max-width: calc(100vw - 2 * var(--space-5));
 	padding: var(--space-1) 0;
 	/* Two columns, or one where two do not fit */

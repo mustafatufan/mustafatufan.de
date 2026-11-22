@@ -58,6 +58,7 @@ LANGS = [
     ('et', 'Eesti', '🇪🇪', 'et_EE', 'Mustafa_Tufan_CV_ET.pdf'),
     ('ga', 'Gaeilge', '🇮🇪', 'ga_IE', 'Mustafa_Tufan_CV_GA.pdf'),
     ('mt', 'Malti', '🇲🇹', 'mt_MT', 'Mustafa_Tufan_CV_MT.pdf'),
+    ('lb', 'Lëtzebuergesch', '🇱🇺', 'lb_LU', 'Mustafa_Tufan_CV_LB.pdf'),
 ]
 PRIMARY = LANGS[0][0]
 # Languages with their own button. The rest go into the "more languages" menu.

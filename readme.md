@@ -6,7 +6,7 @@
 
 ---
 # Printable Resume Website
-[**`mustafatufan.de`**](https://mustafatufan.de) is my resume website in 25 languages, hosted on Github Pages.
+[**`mustafatufan.de`**](https://mustafatufan.de) is my resume website in 26 languages, hosted on Github Pages.
 
 ## Languages
 German is the primary language and lives at the root. Every other language has its own folder, named after its language code.
@@ -19,7 +19,7 @@ German is the primary language and lives at the root. Every other language has i
 
 The language menu shows German first, then English, then the other languages by number of speakers worldwide:
 
-Spanish (`es`), French (`fr`), Portuguese (`pt`), Turkish (`tr`), Italian (`it`), Polish (`pl`), Dutch (`nl`), Romanian (`ro`), Greek (`el`), Hungarian (`hu`), Czech (`cs`), Swedish (`sv`), Bulgarian (`bg`), Danish (`da`), Finnish (`fi`), Slovak (`sk`), Croatian (`hr`), Lithuanian (`lt`), Slovene (`sl`), Latvian (`lv`), Estonian (`et`), Irish (`ga`), Maltese (`mt`).
+Spanish (`es`), French (`fr`), Portuguese (`pt`), Turkish (`tr`), Italian (`it`), Polish (`pl`), Dutch (`nl`), Romanian (`ro`), Greek (`el`), Hungarian (`hu`), Czech (`cs`), Swedish (`sv`), Bulgarian (`bg`), Danish (`da`), Finnish (`fi`), Slovak (`sk`), Croatian (`hr`), Lithuanian (`lt`), Slovene (`sl`), Latvian (`lv`), Estonian (`et`), Irish (`ga`), Maltese (`mt`), Luxembourgish (`lb`).
 
 - German and English each have a button of their own, showing the two-letter code, a middle dot and the flag (`DE · 🇩🇪`). The other languages are in the menu next to them, and the language of the page gets a button while it is open.
 - Each page names all its translations in the `hreflang` links of its `<head>`. `x-default` points to the German page.
