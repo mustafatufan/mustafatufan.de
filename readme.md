@@ -106,9 +106,11 @@ Change resume photo: `/images/me.jpeg`
 - Scale: **Default** (100)
 - Headers and footers: **off**
 
-Every resume prints on A4 in two pages. The print size is 9pt at most. A language that needs more room gets the largest smaller size with which it still fits, down to 7.6pt, the size of the lines on the business card, and that size is stored in `src/print.json`. With Poppins the sizes lie between 7.9pt and 8.6pt. If a language does not fit even at 7.6pt, the export stops and names it: shorten its texts.
+Every resume prints on A4 in two pages. The print size is 9pt at most. A language that needs more room gets the largest smaller size with which it still fits, down to 7.6pt, the size of the lines on the business card, and that size is stored in `src/print.json`. With Poppins the sizes lie between 7.9pt and 8.5pt. If a language does not fit even at 7.6pt, the export stops and names it: shorten its texts.
 
 The name prints at 15pt or larger, the size it has on the card. The toolbar and the footer band are not printed.
+
+The export prints without the network. A page needs nothing from another server to print, and the export would otherwise wait for the ad script of the German page.
 
 ## ATS rules
 The printed PDF is what applicant tracking systems parse, so the pages keep to these rules:

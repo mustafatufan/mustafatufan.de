@@ -107,6 +107,8 @@ PAGES = {'index': 'resume.html', 'beyond': 'beyond.html'}
 PRINT_SIZE = 9.0
 PRINT_SIZE_MIN = 7.6
 MAX_PAGES = 2
+# Seconds Chrome may take to print one page. It needs about one.
+PRINT_TIMEOUT = 60
 
 TOKEN = re.compile(r'\{\{\s*([a-z0-9_]+)(?:\|(attr|text|json))?\s*\}\}')
 LINK = re.compile(r'\[\[([a-z_]+)(?:\|([^\]]*))?\]\]')
@@ -344,9 +346,27 @@ def find_chrome():
 
 
 def print_pdf(chrome, profile, html_path, pdf_path):
-    subprocess.run([chrome, '--headless', '--no-pdf-header-footer', '--user-data-dir=' + profile,
-                    '--print-to-pdf=' + pdf_path, 'file://' + html_path],
-                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    """Prints a page and returns the number of pages of its PDF.
+
+    Chrome prints without the network. A page needs nothing from another
+    server to print, and Chrome waits for every script: when the ad script of
+    the German page gets no answer, the export would never end.
+
+    The PDF is written beside its place and moved there once Chrome is done,
+    so a run that fails is never counted from the PDF of an earlier run."""
+    draft = pdf_path + '.part'
+    if os.path.exists(draft):
+        os.remove(draft)
+    try:
+        subprocess.run([chrome, '--headless', '--no-pdf-header-footer', '--user-data-dir=' + profile,
+                        '--host-resolver-rules=MAP * ~NOTFOUND',
+                        '--print-to-pdf=' + draft, 'file://' + html_path],
+                       check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=PRINT_TIMEOUT)
+    except subprocess.TimeoutExpired:
+        sys.exit('Chrome did not print %s within %d seconds' % (html_path, PRINT_TIMEOUT))
+    if not os.path.exists(draft):
+        sys.exit('Chrome wrote no PDF for ' + html_path)
+    os.replace(draft, pdf_path)
     with open(pdf_path, 'rb') as f:
         return len(re.findall(rb'/Type\s*/Page\b', f.read()))
 
