@@ -583,10 +583,16 @@ cite {
 	white-space: nowrap;
 }
 
+/* On a phone four buttons have to share one row: German, English, the
+   language of the page and the menu. They stand closer and are padded less. */
 @media (max-width: 35.99rem) {
+	.lang-switch {
+		gap: var(--space-1);
+	}
+
 	.lang-switch .mt-btn {
-		padding-left: var(--space-2);
-		padding-right: var(--space-2);
+		padding-left: 0.3125rem;
+		padding-right: 0.3125rem;
 	}
 }
 
@@ -619,11 +625,12 @@ cite {
 	z-index: 10;
 	top: calc(100% + var(--space-1));
 	right: 0;
-	width: 26rem;
+	width: 27rem;
 	max-width: calc(100vw - 2 * var(--space-5));
 	padding: var(--space-1) 0;
-	/* Two columns, or one where two do not fit */
-	columns: 2 9.5rem;
+	/* Two columns, or one where two do not fit. A column is as wide as the
+	   longest entry needs: code, flag and "Lëtzebuergesch". */
+	columns: 2 13rem;
 	column-gap: 0;
 	list-style: none;
 	border: 1px solid var(--line-strong);
@@ -650,7 +657,7 @@ cite {
 /* The code, the dot and the flag, in a column of their own so the names line up */
 .lang-code {
 	flex: none;
-	min-width: 3.25rem;
+	min-width: 3.375rem;
 	white-space: nowrap;
 	color: var(--text-muted);
 }
@@ -665,6 +672,19 @@ cite {
 
 .lang-menu a:hover .lang-code {
 	color: inherit;
+}
+
+/* The flag: an icon of Flagpedia, about as tall as the capitals beside it.
+   Every flag is shown in one shape, three by two, as flags are made when they
+   fly side by side. Eleven of the 26 have that shape; the others are
+   stretched to it and not cropped, which would cut into Ireland's outer
+   stripes. The hairline keeps a white field (Poland, Finland, Malta) apart
+   from the white of the page. */
+.flag {
+	width: 1.125rem;
+	height: 0.75rem;
+	vertical-align: -0.0625rem;
+	box-shadow: 0 0 0 1px var(--line);
 }
 
 /* ---------- Resume ---------- */

@@ -29,36 +29,37 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, 'src')
 SITE = 'https://mustafatufan.de/'
 
-# code, name in its own language, flag, Open Graph locale, PDF file name.
+# code, name in its own language, country of its flag, Open Graph locale, PDF
+# file name.
 # The order is the order of the language menu: the primary language, then
 # English, then the rest by number of speakers worldwide.
 LANGS = [
-    ('de', 'Deutsch', '🇩🇪', 'de_DE', 'Mustafa_Tufan_Software_Entwickler_Lebenslauf.pdf'),
-    ('en', 'English', '🇬🇧', 'en_GB', 'Mustafa_Tufan_Software_Engineer_Resume.pdf'),
-    ('es', 'Español', '🇪🇸', 'es_ES', 'Mustafa_Tufan_CV_ES.pdf'),
-    ('fr', 'Français', '🇫🇷', 'fr_FR', 'Mustafa_Tufan_CV_FR.pdf'),
-    ('pt', 'Português', '🇵🇹', 'pt_PT', 'Mustafa_Tufan_CV_PT.pdf'),
-    ('tr', 'Türkçe', '🇹🇷', 'tr_TR', 'Mustafa_Tufan_CV_TR.pdf'),
-    ('it', 'Italiano', '🇮🇹', 'it_IT', 'Mustafa_Tufan_CV_IT.pdf'),
-    ('pl', 'Polski', '🇵🇱', 'pl_PL', 'Mustafa_Tufan_CV_PL.pdf'),
-    ('nl', 'Nederlands', '🇳🇱', 'nl_NL', 'Mustafa_Tufan_CV_NL.pdf'),
-    ('ro', 'Română', '🇷🇴', 'ro_RO', 'Mustafa_Tufan_CV_RO.pdf'),
-    ('el', 'Ελληνικά', '🇬🇷', 'el_GR', 'Mustafa_Tufan_CV_EL.pdf'),
-    ('hu', 'Magyar', '🇭🇺', 'hu_HU', 'Mustafa_Tufan_CV_HU.pdf'),
-    ('cs', 'Čeština', '🇨🇿', 'cs_CZ', 'Mustafa_Tufan_CV_CS.pdf'),
-    ('sv', 'Svenska', '🇸🇪', 'sv_SE', 'Mustafa_Tufan_CV_SV.pdf'),
-    ('bg', 'Български', '🇧🇬', 'bg_BG', 'Mustafa_Tufan_CV_BG.pdf'),
-    ('da', 'Dansk', '🇩🇰', 'da_DK', 'Mustafa_Tufan_CV_DA.pdf'),
-    ('fi', 'Suomi', '🇫🇮', 'fi_FI', 'Mustafa_Tufan_CV_FI.pdf'),
-    ('sk', 'Slovenčina', '🇸🇰', 'sk_SK', 'Mustafa_Tufan_CV_SK.pdf'),
-    ('hr', 'Hrvatski', '🇭🇷', 'hr_HR', 'Mustafa_Tufan_CV_HR.pdf'),
-    ('lt', 'Lietuvių', '🇱🇹', 'lt_LT', 'Mustafa_Tufan_CV_LT.pdf'),
-    ('sl', 'Slovenščina', '🇸🇮', 'sl_SI', 'Mustafa_Tufan_CV_SL.pdf'),
-    ('lv', 'Latviešu', '🇱🇻', 'lv_LV', 'Mustafa_Tufan_CV_LV.pdf'),
-    ('et', 'Eesti', '🇪🇪', 'et_EE', 'Mustafa_Tufan_CV_ET.pdf'),
-    ('ga', 'Gaeilge', '🇮🇪', 'ga_IE', 'Mustafa_Tufan_CV_GA.pdf'),
-    ('mt', 'Malti', '🇲🇹', 'mt_MT', 'Mustafa_Tufan_CV_MT.pdf'),
-    ('lb', 'Lëtzebuergesch', '🇱🇺', 'lb_LU', 'Mustafa_Tufan_CV_LB.pdf'),
+    ('de', 'Deutsch', 'de', 'de_DE', 'Mustafa_Tufan_Software_Entwickler_Lebenslauf.pdf'),
+    ('en', 'English', 'gb', 'en_GB', 'Mustafa_Tufan_Software_Engineer_Resume.pdf'),
+    ('es', 'Español', 'es', 'es_ES', 'Mustafa_Tufan_CV_ES.pdf'),
+    ('fr', 'Français', 'fr', 'fr_FR', 'Mustafa_Tufan_CV_FR.pdf'),
+    ('pt', 'Português', 'pt', 'pt_PT', 'Mustafa_Tufan_CV_PT.pdf'),
+    ('tr', 'Türkçe', 'tr', 'tr_TR', 'Mustafa_Tufan_CV_TR.pdf'),
+    ('it', 'Italiano', 'it', 'it_IT', 'Mustafa_Tufan_CV_IT.pdf'),
+    ('pl', 'Polski', 'pl', 'pl_PL', 'Mustafa_Tufan_CV_PL.pdf'),
+    ('nl', 'Nederlands', 'nl', 'nl_NL', 'Mustafa_Tufan_CV_NL.pdf'),
+    ('ro', 'Română', 'ro', 'ro_RO', 'Mustafa_Tufan_CV_RO.pdf'),
+    ('el', 'Ελληνικά', 'gr', 'el_GR', 'Mustafa_Tufan_CV_EL.pdf'),
+    ('hu', 'Magyar', 'hu', 'hu_HU', 'Mustafa_Tufan_CV_HU.pdf'),
+    ('cs', 'Čeština', 'cz', 'cs_CZ', 'Mustafa_Tufan_CV_CS.pdf'),
+    ('sv', 'Svenska', 'se', 'sv_SE', 'Mustafa_Tufan_CV_SV.pdf'),
+    ('bg', 'Български', 'bg', 'bg_BG', 'Mustafa_Tufan_CV_BG.pdf'),
+    ('da', 'Dansk', 'dk', 'da_DK', 'Mustafa_Tufan_CV_DA.pdf'),
+    ('fi', 'Suomi', 'fi', 'fi_FI', 'Mustafa_Tufan_CV_FI.pdf'),
+    ('sk', 'Slovenčina', 'sk', 'sk_SK', 'Mustafa_Tufan_CV_SK.pdf'),
+    ('hr', 'Hrvatski', 'hr', 'hr_HR', 'Mustafa_Tufan_CV_HR.pdf'),
+    ('lt', 'Lietuvių', 'lt', 'lt_LT', 'Mustafa_Tufan_CV_LT.pdf'),
+    ('sl', 'Slovenščina', 'si', 'sl_SI', 'Mustafa_Tufan_CV_SL.pdf'),
+    ('lv', 'Latviešu', 'lv', 'lv_LV', 'Mustafa_Tufan_CV_LV.pdf'),
+    ('et', 'Eesti', 'ee', 'et_EE', 'Mustafa_Tufan_CV_ET.pdf'),
+    ('ga', 'Gaeilge', 'ie', 'ga_IE', 'Mustafa_Tufan_CV_GA.pdf'),
+    ('mt', 'Malti', 'mt', 'mt_MT', 'Mustafa_Tufan_CV_MT.pdf'),
+    ('lb', 'Lëtzebuergesch', 'lu', 'lb_LU', 'Mustafa_Tufan_CV_LB.pdf'),
 ]
 PRIMARY = LANGS[0][0]
 # Languages with their own button. The rest go into the "more languages" menu.
@@ -66,6 +67,12 @@ PINNED = 2
 # In the menu the letters of a code stand in a box of one width, so the dots
 # and the flags line up although "FI" is half as wide as "GA".
 MENU_LETTERS = '<span class="lang-letters">%s</span>'
+# The flags are the icons of Flagpedia (flagpedia.net, public domain), fetched
+# once from https://flagcdn.com/h40/<country>.png and served by the site itself.
+FLAG = 'images/flags/%s.png'
+# Every flag is shown in one shape, three by two, whatever the proportions of
+# its file: width and height in CSS pixels, as the stylesheet sets them.
+FLAG_SHOWN = (18, 12)
 # Poppins has no Greek, no Cyrillic and no Maltese ħ. These pages are set in
 # the system face as a whole (class "system-face"), never in two faces.
 SYSTEM_FACE = {'el', 'bg', 'mt'}
@@ -251,26 +258,33 @@ def hreflang_links(page):
 def lang_switch(current, page, label):
     """A button for each pinned language and for the current one, each showing
     its two-letter code and its flag, and a menu with all the others."""
-    def mark(code, flag, letters='%s'):
+    root = '' if current == PRIMARY else '../'
+
+    def mark(code, country, letters='%s', lazy=''):
         # The dot and the flag are decoration: a screen reader reads the code only.
+        if not os.path.exists(os.path.join(ROOT, FLAG % country)):
+            sys.exit('Missing flag: ' + FLAG % country)
+        flag = '<img class="flag" src="%s%s" alt="" width="%d" height="%d"%s>' % (
+            (root, FLAG % country) + FLAG_SHOWN + (lazy,))
         return (letters + '<span aria-hidden="true"> · %s</span>') % (code.upper(), flag)
 
-    def button(code, name, flag):
+    def button(code, name, country):
         current_attr = ' aria-current="true"' if code == current else ''
         return '            <a class="mt-btn" href="%s" lang="%s" hreflang="%s" title="%s"%s><span>%s</span></a>' % (
-            rel(current, code, page), code, code, html.escape(name, quote=True), current_attr, mark(code, flag))
+            rel(current, code, page), code, code, html.escape(name, quote=True), current_attr, mark(code, country))
 
     more = LANGS[PINNED:]
     rest = [lang for lang in more if lang[0] != current]
     out = ['        <div class="mt-toolbar-group lang-switch">']
-    out += [button(code, name, flag) for code, name, flag, *_ in LANGS[:PINNED]]
-    out += [button(code, name, flag) for code, name, flag, *_ in more if code == current]
+    out += [button(code, name, country) for code, name, country, *_ in LANGS[:PINNED]]
+    out += [button(code, name, country) for code, name, country, *_ in more if code == current]
     out.append('            <details class="lang-more">')
     out.append('                <summary class="mt-btn" aria-label="%s">+%d</summary>' % (html.escape(label, quote=True), len(rest)))
     out.append('                <ul class="lang-menu">')
-    for code, name, flag, *_ in rest:
+    for code, name, country, *_ in rest:
+        # The menu is closed at first: its flags are fetched when it is opened.
         out.append('                    <li><a href="%s" lang="%s" hreflang="%s"><span class="lang-code">%s</span>%s</a></li>' % (
-            rel(current, code, page), code, code, mark(code, flag, MENU_LETTERS), name))
+            rel(current, code, page), code, code, mark(code, country, MENU_LETTERS, ' loading="lazy"'), name))
     out.append('                </ul>')
     out.append('            </details>')
     out.append('        </div>')
@@ -278,7 +292,7 @@ def lang_switch(current, page, label):
 
 
 def build_page(lang, page, texts, templates, sizes):
-    code, _name, _flag, locale, pdf_file = lang
+    code, _name, _country, locale, pdf_file = lang
     size = sizes.get(code, PRINT_SIZE)
     root = '' if code == PRIMARY else '../'
     face_attr = ' class="system-face"' if code in SYSTEM_FACE else ''

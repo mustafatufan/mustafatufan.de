@@ -21,7 +21,7 @@ The language menu shows German first, then English, then the other languages by 
 
 Spanish (`es`), French (`fr`), Portuguese (`pt`), Turkish (`tr`), Italian (`it`), Polish (`pl`), Dutch (`nl`), Romanian (`ro`), Greek (`el`), Hungarian (`hu`), Czech (`cs`), Swedish (`sv`), Bulgarian (`bg`), Danish (`da`), Finnish (`fi`), Slovak (`sk`), Croatian (`hr`), Lithuanian (`lt`), Slovene (`sl`), Latvian (`lv`), Estonian (`et`), Irish (`ga`), Maltese (`mt`), Luxembourgish (`lb`).
 
-- German and English each have a button of their own, showing the two-letter code, a middle dot and the flag (`DE · 🇩🇪`). The other languages are in the menu next to them, and the language of the page gets a button while it is open.
+- German and English each have a button of their own, showing the two-letter code, a middle dot and the flag. The flags are image files, not emoji, so they also show on Windows. The other languages are in the menu next to them, and the language of the page gets a button while it is open.
 - Each page names all its translations in the `hreflang` links of its `<head>`. `x-default` points to the German page.
 - All languages share the same stylesheet, script, images and icons.
 - Links that end up in the printed PDF are absolute (`https://mustafatufan.de/...`), because a PDF cannot resolve relative links.
@@ -59,7 +59,8 @@ A change to the structure of the page goes into the template once and reaches ev
 ### Adding a language
 1. Copy `src/i18n/en.json` to `src/i18n/<code>.json` and translate the values.
 2. Add the language to `LANGS` in `build.py`. Its position there is its position in the menu.
-3. Run `python3 build.py --pdf`.
+3. Put the flag of its country into `images/flags/<country>.png`, from `https://flagcdn.com/h40/<country>.png`. A missing flag stops the build with a message.
+4. Run `python3 build.py --pdf`.
 
 ## Design
 The design follows the brand kit in `mustafa-tufan-brand-kit/`: the business card at another size. Read its `README.md` and `Sites.md` before changing anything visual.
@@ -77,6 +78,7 @@ Poppins has no Greek, no Cyrillic and no Maltese `ħ`. The Greek, Bulgarian and 
 ## Tech Stack
 - Plain CSS, no framework
 - Poppins 4.004 served from `fonts/` (SIL Open Font License, see `fonts/OFL.txt`), Latin and Latin Extended subsets
+- Flag icons of [Flagpedia](https://flagpedia.net) (public domain) served from `images/flags/`. The files are 40px high and keep the proportions of each flag; the stylesheet shows them all in one shape, 18 by 12px
 - A few lines of vanilla JavaScript that close the language menu. The menu works without them
 - Python 3 for the build (standard library only)
 
