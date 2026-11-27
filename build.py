@@ -101,6 +101,16 @@ JOB_DATES = {
 }
 EN_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
+# The Google tag, in the <head> of every page: the Google Tag Manager container
+# that carries Google Analytics. It is kept as Google gives it out. It is the
+# only thing all pages load from another server.
+ANALYTICS = '''    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PNN2GWL6"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>'''
+
 # Markup that only one page gets, inserted at the top of its <head>.
 HEAD_EXTRA = {
     ('de', 'index'): '\n\t<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6507588368884912"\n'
@@ -307,6 +317,7 @@ def build_page(lang, page, texts, templates, sizes):
         'og_locale': locale,
         'pdf_file': pdf_file,
         'head_extra': HEAD_EXTRA.get((code, page), ''),
+        'analytics': ANALYTICS,
         'face_attr': face_attr,
         'html_attrs': face_attr + print_attr,
         'font_preload': '' if code in SYSTEM_FACE else FONT_PRELOAD.replace('{{root}}', root),

@@ -82,7 +82,7 @@ Poppins has no Greek, no Cyrillic and no Maltese `ħ`. The Greek, Bulgarian and 
 - A few lines of vanilla JavaScript that close the language menu. The menu works without them
 - Python 3 for the build (standard library only)
 
-The pages load nothing from other servers: no CDN, no web font service.
+Styles, fonts, flags and the script come from the site itself: no CDN, no web font service. Two things are loaded from Google: the Google tag on every page (Google Tag Manager, for Google Analytics; `ANALYTICS` in `build.py`) and the ad script on the German resume (`HEAD_EXTRA` in `build.py`).
 
 ## Rules
 - Printable
@@ -94,6 +94,8 @@ The pages load nothing from other servers: no CDN, no web font service.
 Fork and complete [Github Pages setup](https://help.github.com/en/articles/configuring-a-publishing-source-for-github-pages).
 
 Change information as yours: `/src/i18n/*.json`, then run `python3 build.py --pdf`
+
+Remove the Google tag and the ad script, or put in your own: `ANALYTICS` and `HEAD_EXTRA` in `build.py`. As they are, they report the visits of your copy to the accounts of this site.
 
 Change website icon: `/favicon.svg`, `/favicon-32.png`, `/apple-touch-icon.png` and the `icon-*.png` files named in `/site.webmanifest`
 
